@@ -1,46 +1,167 @@
 {
-  "updated_at": "2026-11-29T03:02:33.877977+00:00",
+  "updated_at": "2026-11-30T03:26:14.879656+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-iWEz6JZ35g0",
-      "title": "Pensions and benefits systems offline after ‘cyber attack’ on UK government | BBC Newscast",
-      "titleZh": "英国政府遭遇“网络攻击”，养老金和福利系统下线 | BBC Newscast",
+      "id": "video-UtaAuPVTN90",
+      "title": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
+      "titleZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
       "level": "B2",
-      "category": "TECHNOLOGY",
+      "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "minutes": 5,
-      "summary": "Today, we look at the latest cyber incident at the Department for Work and Pensions, amid a wider spate of cyber-attacks and major IT glitches over the past month. Tech journalist Will Guyatt joins us to explain what this could mean for your personal data, and how you can better protect yourself from hackers.\n\nPlus, Laura and Paddy discuss the row over influencer Max Balegde’s video filmed on the steps of Downing Street. Why has it caused such a stir, and is politicians’ reliance on alternative media really anything new?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Rodrigo Duterte promised to end the drug problem in the Philippines. Instead, his brutal anti-drug campaign left thousands dead and divided the country.\n \nNow, as the former president faces trial in The Hague, BBC Correspondent Jonathan Head returns to the communities most affected by the killings.\n \nHe meets families who lost children, speaks to former supporters who now regret backing Duterte, and asks what legacy the violent crackdown has left behind.\n \nWhy did so many people support the campaign? Did it work? And can victims finally get justice?\n \n#Philippines #Duterte #BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=iWEz6JZ35g0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/iWEz6JZ35g0",
-      "articleUrl": "https://www.youtube.com/watch?v=iWEz6JZ35g0",
+      "videoUrl": "https://www.youtube.com/watch?v=UtaAuPVTN90",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/UtaAuPVTN90",
+      "articleUrl": "https://www.youtube.com/watch?v=UtaAuPVTN90",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Today, we look at the latest cyber incident at the Department for Work and Pensions, amid a wider spate of cyber-attacks and major IT glitches over the past month.\n\nTech journalist Will Guyatt joins us to explain what this could mean for your personal data, and how you can better protect yourself from hackers.\n\nPlus, Laura and Paddy discuss the row over influencer Max Balegde’s video filmed on the steps of Downing Street.\n\nWhy has it caused such a stir, and is politicians’ reliance on alternative media really anything new?\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "今天，我们将关注英国工作与养老金部发生的最新一起网络事件，该事件发生在上个月一连串网络攻击和重大IT故障的背景下。\n\n科技记者Will Guyatt将与我们一起解释这对您的个人数据可能意味着什么，以及您如何更好地保护自己免受黑客的侵害。\n\n此外，Laura和Paddy还讨论了网红Max Balegde在唐宁街台阶上拍摄的视频引发的争议。\n\n为什么这件事会引起如此大的轰动？政客对另类媒体的依赖真的有什么新意吗？\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "readingText": "Rodrigo Duterte promised to end the drug problem in the Philippines.\n\nInstead, his brutal anti-drug campaign left thousands dead and divided the country.\n\nNow, as the former president faces trial in The Hague, BBC Correspondent Jonathan Head returns to the communities most affected by the killings.\n\nHe meets families who lost children, speaks to former supporters who now regret backing Duterte, and asks what legacy the violent crackdown has left behind.\n\nWhy did so many people support the campaign?\n\nDid it work?\n\nAnd can victims finally get justice?",
+      "readingTextZh": "罗德里戈·杜特尔特承诺要解决菲律宾的毒品问题。\n\n相反，他残暴的反毒品运动导致数千人丧生，并使国家陷入分裂。\n\n如今，随着这位前总统在海牙接受审判，英国广播公司记者乔纳森·海德（Jonathan Head）重返受屠杀影响最严重的社区。\n\n他与失去孩子的家庭见面，与如今后悔支持杜特尔特的昔日支持者交谈，并询问这场暴力镇压留下了怎样的影响。\n\n为什么有这么多人支持这场运动？\n\n好了吗？\n\n受害者最终能否伸张正义？",
       "sentences": [
         {
-          "en": "Today, we look at the latest cyber incident at the Department for Work and Pensions, amid a wider spate of cyber-attacks and major IT glitches over the past month.",
-          "zh": "今天，我们将关注英国工作与养老金部发生的最新一起网络事件，该事件发生在上个月一连串网络攻击和重大IT故障的背景下。",
+          "en": "Rodrigo Duterte promised to end the drug problem in the Philippines.",
+          "zh": "罗德里戈·杜特尔特承诺要解决菲律宾的毒品问题。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Tech journalist Will Guyatt joins us to explain what this could mean for your personal data, and how you can better protect yourself from hackers.",
-          "zh": "科技记者Will Guyatt将与我们一起解释这对您的个人数据可能意味着什么，以及您如何更好地保护自己免受黑客的侵害。",
+          "en": "Instead, his brutal anti-drug campaign left thousands dead and divided the country.",
+          "zh": "相反，他残暴的反毒品运动导致数千人丧生，并使国家陷入分裂。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Plus, Laura and Paddy discuss the row over influencer Max Balegde’s video filmed on the steps of Downing Street.",
-          "zh": "此外，Laura和Paddy还讨论了网红Max Balegde在唐宁街台阶上拍摄的视频引发的争议。",
+          "en": "Now, as the former president faces trial in The Hague, BBC Correspondent Jonathan Head returns to the communities most affected by the killings.",
+          "zh": "如今，随着这位前总统在海牙接受审判，英国广播公司记者乔纳森·海德（Jonathan Head）重返受屠杀影响最严重的社区。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Why has it caused such a stir, and is politicians’ reliance on alternative media really anything new?",
-          "zh": "为什么这件事会引起如此大的轰动？政客对另类媒体的依赖真的有什么新意吗？",
+          "en": "He meets families who lost children, speaks to former supporters who now regret backing Duterte, and asks what legacy the violent crackdown has left behind.",
+          "zh": "他与失去孩子的家庭见面，与如今后悔支持杜特尔特的昔日支持者交谈，并询问这场暴力镇压留下了怎样的影响。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Why did so many people support the campaign?",
+          "zh": "为什么有这么多人支持这场运动？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Did it work?",
+          "zh": "好了吗？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "And can victims finally get justice?",
+          "zh": "受害者最终能否伸张正义？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Philippines",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
+          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "President",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
+          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "finally",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
+          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "face",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
+          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-QOohGyMfHSc",
+      "title": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
+      "titleZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-11-29",
+      "minutes": 5,
+      "summary": "Spain’s right-wing People’s Party and the far-right Vox party are on course to form the country’s next government after winning a majority in parliamentary elections.\n\nThe People’s Party has declared that its leader Alberto Núñez Feijóo is going to be the next prime minister.  \n\nThe incumbent Socialist Prime Minister Pedro Sánchez has called Núñez Feijóo to concede defeat and congratulate him on his victory. He said it was a \"sad night\" but that the fight for social justice \"never ends\". \n\nWith more than 80% of votes counted, the People’s Party has secured at least 133 seats with the far-right Vox party winning at least 51 seats. \n\nVoter turnout is more than 78%, the highest level for decades. \n\nReeta Chakrabarti presents BBC News at Ten reporting by Nick Beake in Madrid. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=QOohGyMfHSc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/QOohGyMfHSc",
+      "articleUrl": "https://www.youtube.com/watch?v=QOohGyMfHSc",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Spain’s right-wing People’s Party and the far-right Vox party are on course to form the country’s next government after winning a majority in parliamentary elections.\n\nThe People’s Party has declared that its leader Alberto Núñez Feijóo is going to be the next prime minister.\n\nThe incumbent Socialist Prime Minister Pedro Sánchez has called Núñez Feijóo to concede defeat and congratulate him on his victory.\n\nHe said it was a \"sad night\" but that the fight for social justice \"never ends\".\n\nWith more than 80% of votes counted, the People’s Party has secured at least 133 seats with the far-right Vox party winning at least 51 seats.\n\nVoter turnout is more than 78%, the highest level for decades.\n\nReeta Chakrabarti presents BBC News at Ten reporting by Nick Beake in Madrid.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "西班牙的右翼人民党和极右翼的Vox党在议会选举中赢得多数席位，正着手组建该国下一届政府。\n\n人民党已宣布，其领袖阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）将成为下一任首相。\n\n现任社会党总理佩德罗·桑切斯（Pedro Sánchez）致电努涅斯·费约（Núñez Feijóo），承认败选并祝贺他获胜。\n\n他说这是一个“悲伤的夜晚”，但争取社会正义的斗争“永无止境”。\n\n在超过80%的选票已统计完毕的情况下，人民党已至少获得133个席位，而极右翼的Vox党至少获得了51个席位。\n\n投票率超过78%，是数十年来最高的。\n\nReeta Chakrabarti主持BBC《十点新闻》，报道来自马德里的Nick Beake。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Spain’s right-wing People’s Party and the far-right Vox party are on course to form the country’s next government after winning a majority in parliamentary elections.",
+          "zh": "西班牙的右翼人民党和极右翼的Vox党在议会选举中赢得多数席位，正着手组建该国下一届政府。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The People’s Party has declared that its leader Alberto Núñez Feijóo is going to be the next prime minister.",
+          "zh": "人民党已宣布，其领袖阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）将成为下一任首相。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The incumbent Socialist Prime Minister Pedro Sánchez has called Núñez Feijóo to concede defeat and congratulate him on his victory.",
+          "zh": "现任社会党总理佩德罗·桑切斯（Pedro Sánchez）致电努涅斯·费约（Núñez Feijóo），承认败选并祝贺他获胜。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "He said it was a \"sad night\" but that the fight for social justice \"never ends\".",
+          "zh": "他说这是一个“悲伤的夜晚”，但争取社会正义的斗争“永无止境”。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "With more than 80% of votes counted, the People’s Party has secured at least 133 seats with the far-right Vox party winning at least 51 seats.",
+          "zh": "在超过80%的选票已统计完毕的情况下，人民党已至少获得133个席位，而极右翼的Vox党至少获得了51个席位。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Voter turnout is more than 78%, the highest level for decades.",
+          "zh": "投票率超过78%，是数十年来最高的。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Reeta Chakrabarti presents BBC News at Ten reporting by Nick Beake in Madrid.",
+          "zh": "Reeta Chakrabarti主持BBC《十点新闻》，报道来自马德里的Nick Beake。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -51,39 +172,39 @@
       ],
       "vocab": [
         {
-          "word": "Pensions",
+          "word": "Victory",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Pensions and benefits systems offline after ‘cyber attack’ on UK government | BBC Newscast",
-          "exZh": "英国政府遭遇“网络攻击”，养老金和福利系统下线 | BBC Newscast",
+          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
+          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "benefits",
+          "word": "Spain",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Pensions and benefits systems offline after ‘cyber attack’ on UK government | BBC Newscast",
-          "exZh": "英国政府遭遇“网络攻击”，养老金和福利系统下线 | BBC Newscast",
+          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
+          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "systems",
+          "word": "Conservatives",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Pensions and benefits systems offline after ‘cyber attack’ on UK government | BBC Newscast",
-          "exZh": "英国政府遭遇“网络攻击”，养老金和福利系统下线 | BBC Newscast",
+          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
+          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "offline",
+          "word": "Socialists",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Pensions and benefits systems offline after ‘cyber attack’ on UK government | BBC Newscast",
-          "exZh": "英国政府遭遇“网络攻击”，养老金和福利系统下线 | BBC Newscast",
+          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
+          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -99,102 +220,92 @@
       ]
     },
     {
-      "id": "video-5UOrZM8FXXI",
-      "title": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
-      "titleZh": "阿根廷阻止福克兰群岛石油钻探的请求被驳回 | BBC新闻",
+      "id": "video-y8PkWn7Aj6c",
+      "title": "What's in Labour's new plans for UK schools? | BBC Newscast",
+      "titleZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "minutes": 5,
-      "summary": "Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal.\n \nThe Argentinian government had called for the Sea Lion venture to be halted as it claimed there was an ongoing dispute over the sovereignty of the Falklands, a British overseas territory. The UK has repeatedly rejected that claim.\n \nSpeaking on Saturday, the president of the International Tribunal for the Law of the Sea said it was the wrong court to rule on questions of sovereignty. \n \nAfter the ruling, Argentina's President Javier Milei said \"this decision is not the final word\" and declared \"the Falkland Islands are Argentine\".\n \nIn a joint statement, UK Foreign Secretary Ed Miliband and Attorney General Ellie Reeves said that Buenos Aires must \"respect the right of the Falkland Islanders to determine their own future\".\n \nThe case is the latest diplomatic row between the UK and Argentina, which fought a 74-day war over the islands in 1982.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#FalklandIslands #Argentina #UK #BBCNews",
+      "summary": "Today, the government reveals its plans to change the school curriculum in England.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nThe proposals include more freedom to study creative and technical subjects at GCSE, encouraging students to read for pleasure, and reducing the amount of content in the curriculum.\n\nLaura and Paddy discuss the details of the proposals - and why the Tories are accusing the government of 'dumbing down'.\n\nPlus, there are reports about potential changes to the BBC licence fee. The reported plans would see UK viewers pay the licence fee in order to use streaming services such as Netflix - even if they don't watch BBC content.\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n00:00 What are Labour's education reforms?\n14:45 How should we pay for the BBC?\n\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/5UOrZM8FXXI",
-      "articleUrl": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
+      "videoUrl": "https://www.youtube.com/watch?v=y8PkWn7Aj6c",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/y8PkWn7Aj6c",
+      "articleUrl": "https://www.youtube.com/watch?v=y8PkWn7Aj6c",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal.\n\nThe Argentinian government had called for the Sea Lion venture to be halted as it claimed there was an ongoing dispute over the sovereignty of the Falklands, a British overseas territory.\n\nThe UK has repeatedly rejected that claim.\n\nSpeaking on Saturday, the president of the International Tribunal for the Law of the Sea said it was the wrong court to rule on questions of sovereignty.\n\nAfter the ruling, Argentina's President Javier Milei said \"this decision is not the final word\" and declared \"the Falkland Islands are Argentine\".\n\nIn a joint statement, UK Foreign Secretary Ed Miliband and Attorney General Ellie Reeves said that Buenos Aires must \"respect the right of the Falkland Islanders to determine their own future\".\n\nThe case is the latest diplomatic row between the UK and Argentina, which fought a 74-day war over the islands in 1982.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "阿根廷试图阻止福克兰群岛附近一个石油勘探项目的请求被联合国支持的国际法庭驳回。\n\n阿根廷政府曾呼吁叫停“海狮”项目，声称目前正就福克兰群岛（英国海外领土）的主权问题进行争端。\n\n英国已多次驳斥这一说法。\n\n国际海洋法法庭庭长周六表示，该法庭不宜就主权问题作出裁决。\n\n裁决作出后，阿根廷总统哈维尔·米莱表示“这项裁决不是最终定论”，并宣称“福克兰群岛属于阿根廷”。\n\n英国外交大臣埃德·米利班德（Ed Miliband）和总检察长埃莉·里夫斯（Ellie Reeves）在一份联合声明中表示，布宜诺斯艾利斯必须“尊重福克兰群岛居民决定自己未来的权利”。\n\n该案是英国与阿根廷之间最新的外交争端，两国曾于1982年因该群岛爆发了长达74天的战争。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Today, the government reveals its plans to change the school curriculum in England.\n\nThe proposals include more freedom to study creative and technical subjects at GCSE, encouraging students to read for pleasure, and reducing the amount of content in the curriculum.\n\nLaura and Paddy discuss the details of the proposals - and why the Tories are accusing the government of 'dumbing down'.\n\nPlus, there are reports about potential changes to the BBC licence fee.\n\nThe reported plans would see UK viewers pay the licence fee in order to use streaming services such as Netflix - even if they don't watch BBC content.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "今天，政府公布了其改革英格兰学校课程的计划。\n\n这些建议包括在GCSE阶段提供更多学习创意和技术科目的自由，鼓励学生出于兴趣阅读，以及减少课程内容。\n\nLaura和Paddy讨论了提案的细节，以及为什么保守党指责政府“愚弄”选民。\n\n此外，还有关于BBC电视执照费可能发生变化的报道。\n\n据报道，根据该计划，英国观众将需要支付许可费才能使用Netflix等流媒体服务——即使他们不观看BBC的内容。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal.",
-          "zh": "阿根廷试图阻止福克兰群岛附近一个石油勘探项目的请求被联合国支持的国际法庭驳回。",
+          "en": "Today, the government reveals its plans to change the school curriculum in England.",
+          "zh": "今天，政府公布了其改革英格兰学校课程的计划。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The Argentinian government had called for the Sea Lion venture to be halted as it claimed there was an ongoing dispute over the sovereignty of the Falklands, a British overseas territory.",
-          "zh": "阿根廷政府曾呼吁叫停“海狮”项目，声称目前正就福克兰群岛（英国海外领土）的主权问题进行争端。",
+          "en": "The proposals include more freedom to study creative and technical subjects at GCSE, encouraging students to read for pleasure, and reducing the amount of content in the curriculum.",
+          "zh": "这些建议包括在GCSE阶段提供更多学习创意和技术科目的自由，鼓励学生出于兴趣阅读，以及减少课程内容。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The UK has repeatedly rejected that claim.",
-          "zh": "英国已多次驳斥这一说法。",
+          "en": "Laura and Paddy discuss the details of the proposals - and why the Tories are accusing the government of 'dumbing down'.",
+          "zh": "Laura和Paddy讨论了提案的细节，以及为什么保守党指责政府“愚弄”选民。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Speaking on Saturday, the president of the International Tribunal for the Law of the Sea said it was the wrong court to rule on questions of sovereignty.",
-          "zh": "国际海洋法法庭庭长周六表示，该法庭不宜就主权问题作出裁决。",
+          "en": "Plus, there are reports about potential changes to the BBC licence fee.",
+          "zh": "此外，还有关于BBC电视执照费可能发生变化的报道。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "After the ruling, Argentina's President Javier Milei said \"this decision is not the final word\" and declared \"the Falkland Islands are Argentine\".",
-          "zh": "裁决作出后，阿根廷总统哈维尔·米莱表示“这项裁决不是最终定论”，并宣称“福克兰群岛属于阿根廷”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In a joint statement, UK Foreign Secretary Ed Miliband and Attorney General Ellie Reeves said that Buenos Aires must \"respect the right of the Falkland Islanders to determine their own future\".",
-          "zh": "英国外交大臣埃德·米利班德（Ed Miliband）和总检察长埃莉·里夫斯（Ellie Reeves）在一份联合声明中表示，布宜诺斯艾利斯必须“尊重福克兰群岛居民决定自己未来的权利”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The case is the latest diplomatic row between the UK and Argentina, which fought a 74-day war over the islands in 1982.",
-          "zh": "该案是英国与阿根廷之间最新的外交争端，两国曾于1982年因该群岛爆发了长达74天的战争。",
+          "en": "The reported plans would see UK viewers pay the licence fee in order to use streaming services such as Netflix - even if they don't watch BBC content.",
+          "zh": "据报道，根据该计划，英国观众将需要支付许可费才能使用Netflix等流媒体服务——即使他们不观看BBC的内容。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
           "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Argentina's",
+          "word": "What's",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被驳回 | BBC新闻",
+          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
+          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "stop",
+          "word": "Labour's",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被驳回 | BBC新闻",
+          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
+          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Falkland",
+          "word": "plans",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被驳回 | BBC新闻",
+          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
+          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Islands",
+          "word": "schools",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被驳回 | BBC新闻",
+          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
+          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -210,67 +321,67 @@
       ]
     },
     {
-      "id": "video-oOn5wq-ZK44",
-      "title": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-      "titleZh": "阿根廷阻止福克兰群岛石油钻探的请求被国际法庭驳回。#BBC新闻",
-      "level": "B2",
+      "id": "video-Xp5VzyRtAko",
+      "title": "Why is Spain’s snap election so important? #BBCNews",
+      "titleZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=oOn5wq-ZK44",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/oOn5wq-ZK44",
-      "articleUrl": "https://www.youtube.com/watch?v=oOn5wq-ZK44",
+      "videoUrl": "https://www.youtube.com/watch?v=Xp5VzyRtAko",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Xp5VzyRtAko",
+      "articleUrl": "https://www.youtube.com/watch?v=Xp5VzyRtAko",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-      "readingTextZh": "阿根廷阻止福克兰群岛（Falklands）石油钻探的请求被国际法庭驳回。#BBC新闻",
+      "readingText": "Why is Spain’s snap election so important? #BBCNews",
+      "readingTextZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
       "sentences": [
         {
-          "en": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-          "zh": "阿根廷阻止福克兰群岛（Falklands）石油钻探的请求被国际法庭驳回。#BBC新闻",
+          "en": "Why is Spain’s snap election so important? #BBCNews",
+          "zh": "为什么西班牙的提前大选如此重要？#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Argentina's",
+          "word": "Spain",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被国际法庭驳回。#BBC新闻",
+          "ex": "Why is Spain’s snap election so important? #BBCNews",
+          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "block",
+          "word": "snap",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被国际法庭驳回。#BBC新闻",
+          "ex": "Why is Spain’s snap election so important? #BBCNews",
+          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Falklands",
+          "word": "election",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被国际法庭驳回。#BBC新闻",
+          "ex": "Why is Spain’s snap election so important? #BBCNews",
+          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "drilling",
+          "word": "important",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal. #BBCNews",
-          "exZh": "阿根廷阻止福克兰群岛石油钻探的请求被国际法庭驳回。#BBC新闻",
+          "ex": "Why is Spain’s snap election so important? #BBCNews",
+          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -286,316 +397,63 @@
       ]
     },
     {
-      "id": "video-Ua2wPh1XA24",
-      "title": "DWP pensions and benefits services still down after 'cyber incident' | BBC News",
-      "titleZh": "“网络事件”后，英国工作与养老金部（DWP）的养老金和福利服务仍处于瘫痪状态 | BBC新闻",
-      "level": "B2",
-      "category": "TECHNOLOGY",
-      "source": "BBC News · Official Video",
-      "date": "2026-11-28",
-      "minutes": 5,
-      "summary": "UK online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.\n \nThe Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.\n \nThe government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays. It is understood the department believes delays were not linked to the cyber incident.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#UK #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Ua2wPh1XA24",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ua2wPh1XA24",
-      "articleUrl": "https://www.youtube.com/watch?v=Ua2wPh1XA24",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "UK online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.\n\nThe Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.\n\nThe government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays.\n\nIt is understood the department believes delays were not linked to the cyber incident.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "在“网络事件”迫使英国政府将福利和养老金在线服务下线后，这些服务在周六上午仍处于瘫痪状态。\n\n英国工作与养老金部（DWP）未具体说明周四晚间关闭访问权限的原因，但未排除受到黑客攻击的可能性。\n\n在一些申领人报告出现延迟后，政府向福利金领取者和养老金领取者保证，将继续发放常规款项。\n\n据了解，该部门认为延误与网络事件无关。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "UK online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.",
-          "zh": "在“网络事件”迫使英国政府将福利和养老金在线服务下线后，这些服务在周六上午仍处于瘫痪状态。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.",
-          "zh": "英国工作与养老金部（DWP）未具体说明周四晚间关闭访问权限的原因，但未排除受到黑客攻击的可能性。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays.",
-          "zh": "在一些申领人报告出现延迟后，政府向福利金领取者和养老金领取者保证，将继续发放常规款项。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "It is understood the department believes delays were not linked to the cyber incident.",
-          "zh": "据了解，该部门认为延误与网络事件无关。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "pensions",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DWP pensions and benefits services still down after 'cyber incident' | BBC News",
-          "exZh": "“网络事件”后，英国工作与养老金部（DWP）的养老金和福利服务仍处于瘫痪状态 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "benefits",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DWP pensions and benefits services still down after 'cyber incident' | BBC News",
-          "exZh": "“网络事件”后，英国工作与养老金部（DWP）的养老金和福利服务仍处于瘫痪状态 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "services",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DWP pensions and benefits services still down after 'cyber incident' | BBC News",
-          "exZh": "“网络事件”后，英国工作与养老金部（DWP）的养老金和福利服务仍处于瘫痪状态 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "still",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DWP pensions and benefits services still down after 'cyber incident' | BBC News",
-          "exZh": "“网络事件”后，英国工作与养老金部（DWP）的养老金和福利服务仍处于瘫痪状态 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-qC_tygatwPU",
-      "title": "Are women less objectified in today’s Miss Universe?",
-      "titleZh": "在当今的环球小姐选美大赛中，女性是否较少被物化？",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-11-29",
-      "minutes": 5,
-      "summary": "Miss Universe now allows married women and mothers to compete in its pageants, but that change only came into effect a few years ago. \"Meanwhile in Asia\" discusses how the changing regulations reflect modern beauty standards.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=qC_tygatwPU",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/qC_tygatwPU",
-      "articleUrl": "https://www.youtube.com/watch?v=qC_tygatwPU",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Miss Universe now allows married women and mothers to compete in its pageants, but that change only came into effect a few years ago. \"Meanwhile in Asia\" discusses how the changing regulations reflect modern beauty standards.",
-      "readingTextZh": "环球小姐大赛现在允许已婚女性和有子女的女性参赛，但这一变化只是在几年前才开始实施。“与此同时，在亚洲”探讨了不断变化的选美规则如何反映现代审美标准。",
-      "sentences": [
-        {
-          "en": "Miss Universe now allows married women and mothers to compete in its pageants, but that change only came into effect a few years ago. \"Meanwhile in Asia\" discusses how the changing regulations reflect modern beauty standards.",
-          "zh": "环球小姐大赛现在允许已婚女性和有子女的女性参赛，但这一变化只是在几年前才开始实施。“与此同时，在亚洲”探讨了不断变化的选美规则如何反映现代审美标准。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "women",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Are women less objectified in today’s Miss Universe?",
-          "exZh": "在当今的环球小姐选美大赛中，女性是否较少被物化？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "less",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Are women less objectified in today’s Miss Universe?",
-          "exZh": "在当今的环球小姐选美大赛中，女性是否较少被物化？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "objectified",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Are women less objectified in today’s Miss Universe?",
-          "exZh": "在当今的环球小姐选美大赛中，女性是否较少被物化？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "today",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Are women less objectified in today’s Miss Universe?",
-          "exZh": "在当今的环球小姐选美大赛中，女性是否较少被物化？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-s2AtCtwCfN8",
-      "title": "Videos capture 5.0 earthquake across Los Angeles area",
-      "titleZh": "视频捕捉到洛杉矶地区发生5.0级地震",
+      "id": "video-k8uqeK6M8iY",
+      "title": "Trump's big week after Thanksgiving holiday",
+      "titleZh": "感恩节假期后的特朗普大周",
       "level": "A2",
-      "category": "SCIENCE",
-      "source": "CNN · Official Video",
-      "date": "2026-11-28",
-      "minutes": 5,
-      "summary": "The Los Angeles area experienced a preliminary 5.0 quake followed by a string of numerous aftershocks, but so far no injuries or damage have been reported.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=s2AtCtwCfN8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/s2AtCtwCfN8",
-      "articleUrl": "https://www.youtube.com/watch?v=s2AtCtwCfN8",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The Los Angeles area experienced a preliminary 5.0 quake followed by a string of numerous aftershocks, but so far no injuries or damage have been reported.",
-      "readingTextZh": "洛杉矶地区发生了一次初步震级为5.0级的地震，随后又发生了一系列多次余震，但迄今为止尚未有人员受伤或财产损失的报告。",
-      "sentences": [
-        {
-          "en": "The Los Angeles area experienced a preliminary 5.0 quake followed by a string of numerous aftershocks, but so far no injuries or damage have been reported.",
-          "zh": "洛杉矶地区发生了一次初步震级为5.0级的地震，随后又发生了一系列多次余震，但迄今为止尚未有人员受伤或财产损失的报告。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Videos",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Videos capture 5.0 earthquake across Los Angeles area",
-          "exZh": "视频捕捉到洛杉矶地区发生5.0级地震",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "capture",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Videos capture 5.0 earthquake across Los Angeles area",
-          "exZh": "视频捕捉到洛杉矶地区发生5.0级地震",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "earthquake",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Videos capture 5.0 earthquake across Los Angeles area",
-          "exZh": "视频捕捉到洛杉矶地区发生5.0级地震",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "across",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Videos capture 5.0 earthquake across Los Angeles area",
-          "exZh": "视频捕捉到洛杉矶地区发生5.0级地震",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-DVU2ZimBBMg",
-      "title": "Mariano Rivera joins holiday shoppers in New Jersey",
-      "titleZh": "Mariano Rivera与新泽西州的节日购物者同乐",
-      "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "minutes": 5,
-      "summary": "Shoppers at one of America’s biggest malls, American Dream in East Rutherford, New Jersey, kicked off their holiday shopping on the Saturday after Thanksgiving. Yankees legend Mariano Rivera also made a surprise appearance while promoting his hot sauce line. He talked to CNN’s Mark Morales about how he plans to help his home country of Panama, which was hit by a major earthquake in October, this holiday season.",
+      "summary": "President Trump returns to the White House after his Thanksgiving holiday in Palm Beach as Democrats prepare to take control of the legislative branch. CNN’s Betsy Klein reports.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=DVU2ZimBBMg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/DVU2ZimBBMg",
-      "articleUrl": "https://www.youtube.com/watch?v=DVU2ZimBBMg",
+      "videoUrl": "https://www.youtube.com/watch?v=k8uqeK6M8iY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/k8uqeK6M8iY",
+      "articleUrl": "https://www.youtube.com/watch?v=k8uqeK6M8iY",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Shoppers at one of America’s biggest malls, American Dream in East Rutherford, New Jersey, kicked off their holiday shopping on the Saturday after Thanksgiving.\n\nYankees legend Mariano Rivera also made a surprise appearance while promoting his hot sauce line.\n\nHe talked to CNN’s Mark Morales about how he plans to help his home country of Panama, which was hit by a major earthquake in October, this holiday season.",
-      "readingTextZh": "在新泽西州东卢瑟福市的美国最大购物中心之一“美国梦”购物中心，顾客们在感恩节后的周六开始了假日购物。\n\n洋基队传奇人物马里亚诺·里维拉（Mariano Rivera）也在宣传他的辣酱系列时惊喜亮相。\n\n他向CNN的Mark Morales讲述了他计划在这个节日季如何帮助他的祖国巴拿马，该国在10月遭受了一场大地震。",
+      "readingText": "President Trump returns to the White House after his Thanksgiving holiday in Palm Beach as Democrats prepare to take control of the legislative branch.\n\nCNN’s Betsy Klein reports.",
+      "readingTextZh": "特朗普总统在棕榈滩度过感恩节假期后返回白宫，而民主党正准备掌控立法部门。\n\nCNN的Betsy Klein报道。",
       "sentences": [
         {
-          "en": "Shoppers at one of America’s biggest malls, American Dream in East Rutherford, New Jersey, kicked off their holiday shopping on the Saturday after Thanksgiving.",
-          "zh": "在新泽西州东卢瑟福市的美国最大购物中心之一“美国梦”购物中心，顾客们在感恩节后的周六开始了假日购物。",
+          "en": "President Trump returns to the White House after his Thanksgiving holiday in Palm Beach as Democrats prepare to take control of the legislative branch.",
+          "zh": "特朗普总统在棕榈滩度过感恩节假期后返回白宫，而民主党正准备掌控立法部门。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Yankees legend Mariano Rivera also made a surprise appearance while promoting his hot sauce line.",
-          "zh": "洋基队传奇人物马里亚诺·里维拉（Mariano Rivera）也在宣传他的辣酱系列时惊喜亮相。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He talked to CNN’s Mark Morales about how he plans to help his home country of Panama, which was hit by a major earthquake in October, this holiday season.",
-          "zh": "他向CNN的Mark Morales讲述了他计划在这个节日季如何帮助他的祖国巴拿马，该国在10月遭受了一场大地震。",
+          "en": "CNN’s Betsy Klein reports.",
+          "zh": "CNN的Betsy Klein报道。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Mariano",
+          "word": "Trump's",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mariano Rivera joins holiday shoppers in New Jersey",
-          "exZh": "Mariano Rivera与新泽西州的节日购物者同乐",
+          "ex": "Trump's big week after Thanksgiving holiday",
+          "exZh": "感恩节假期后的特朗普大周",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Rivera",
+          "word": "week",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mariano Rivera joins holiday shoppers in New Jersey",
-          "exZh": "Mariano Rivera与新泽西州的节日购物者同乐",
+          "ex": "Trump's big week after Thanksgiving holiday",
+          "exZh": "感恩节假期后的特朗普大周",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "joins",
+          "word": "Thanksgiving",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mariano Rivera joins holiday shoppers in New Jersey",
-          "exZh": "Mariano Rivera与新泽西州的节日购物者同乐",
+          "ex": "Trump's big week after Thanksgiving holiday",
+          "exZh": "感恩节假期后的特朗普大周",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -603,8 +461,8 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mariano Rivera joins holiday shoppers in New Jersey",
-          "exZh": "Mariano Rivera与新泽西州的节日购物者同乐",
+          "ex": "Trump's big week after Thanksgiving holiday",
+          "exZh": "感恩节假期后的特朗普大周",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -620,54 +478,259 @@
       ]
     },
     {
-      "id": "video-1OoTV60zixg",
-      "title": "See earthquake aftermath at LAX",
-      "titleZh": "查看洛杉矶国际机场 (LAX) 的地震灾后情况",
-      "level": "A2",
-      "category": "SCIENCE",
+      "id": "video-5cNHJzPCnSQ",
+      "title": "After eight years of PM Sánchez, conservatives win in Spain",
+      "titleZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+      "level": "B1",
+      "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "minutes": 5,
-      "summary": "Saturday’s earthquake measured at a preliminary 5.0 according to the United States Geological Survey, and it shook LAX enough to cause ceiling tiles to fall to the ground. CNN’s Sara Sidner reports.",
+      "summary": "Spain’s conservative People’s Party (PP) is set to win the most seats in an election, but it will need the support of the far-right party Vox to form a majority government. CNN’s Vasco Cotovio reports.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=1OoTV60zixg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/1OoTV60zixg",
-      "articleUrl": "https://www.youtube.com/watch?v=1OoTV60zixg",
+      "videoUrl": "https://www.youtube.com/watch?v=5cNHJzPCnSQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/5cNHJzPCnSQ",
+      "articleUrl": "https://www.youtube.com/watch?v=5cNHJzPCnSQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Saturday’s earthquake measured at a preliminary 5.0 according to the United States Geological Survey, and it shook LAX enough to cause ceiling tiles to fall to the ground.\n\nCNN’s Sara Sidner reports.",
-      "readingTextZh": "据美国地质调查局称，周六的地震初步测定为5.0级，震动洛杉矶国际机场（LAX）的强度足以导致天花板瓷砖掉落到地面。\n\nCNN的Sara Sidner报道。",
+      "readingText": "Spain’s conservative People’s Party (PP) is set to win the most seats in an election, but it will need the support of the far-right party Vox to form a majority government.\n\nCNN’s Vasco Cotovio reports.",
+      "readingTextZh": "西班牙的保守派人民党（PP）有望在选举中赢得最多席位，但它需要极右翼政党Vox的支持才能组建多数派政府。\n\nCNN的Vasco Cotovio报道。",
       "sentences": [
         {
-          "en": "Saturday’s earthquake measured at a preliminary 5.0 according to the United States Geological Survey, and it shook LAX enough to cause ceiling tiles to fall to the ground.",
-          "zh": "据美国地质调查局称，周六的地震初步测定为5.0级，震动洛杉矶国际机场（LAX）的强度足以导致天花板瓷砖掉落到地面。",
+          "en": "Spain’s conservative People’s Party (PP) is set to win the most seats in an election, but it will need the support of the far-right party Vox to form a majority government.",
+          "zh": "西班牙的保守派人民党（PP）有望在选举中赢得最多席位，但它需要极右翼政党Vox的支持才能组建多数派政府。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Sara Sidner reports.",
-          "zh": "CNN的Sara Sidner报道。",
+          "en": "CNN’s Vasco Cotovio reports.",
+          "zh": "CNN的Vasco Cotovio报道。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "earthquake",
+          "word": "eight",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "See earthquake aftermath at LAX",
-          "exZh": "查看洛杉矶国际机场 (LAX) 的地震灾后情况",
+          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
+          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "aftermath",
+          "word": "years",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "See earthquake aftermath at LAX",
-          "exZh": "查看洛杉矶国际机场 (LAX) 的地震灾后情况",
+          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
+          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "nchez",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
+          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "conservatives",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
+          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Y0IA-KZcdG0",
+      "title": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
+      "titleZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
+      "level": "B2",
+      "category": "TECHNOLOGY",
+      "source": "CNN · Official Video",
+      "date": "2026-11-30",
+      "minutes": 5,
+      "summary": "Here are CNN host Fareed Zakaria’s takes from the month of November: starting with the opportunity the American political center has this election cycle, to what needs to be done to improve cybersecurity in the wake of recent tech outages.\n\n0:00 American politics is in flux, giving the center an opportunity (November 1)\n5:46 Democrats won by becoming the “anti-party party”(November 15)\n11:39 After outages, here’s how cybersecurity must change (November 22)\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #Tech #Politics",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Y0IA-KZcdG0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Y0IA-KZcdG0",
+      "articleUrl": "https://www.youtube.com/watch?v=Y0IA-KZcdG0",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Here are CNN host Fareed Zakaria’s takes from the month of November: starting with the opportunity the American political center has this election cycle, to what needs to be done to improve cybersecurity in the wake of recent tech outages.",
+      "readingTextZh": "以下是CNN主持人法里德·扎卡利亚（Fareed Zakaria）11月份的观点：首先是美国政治中间派在本轮选举中面临的机会，然后是近期技术中断后为改善网络安全需要采取的措施。",
+      "sentences": [
+        {
+          "en": "Here are CNN host Fareed Zakaria’s takes from the month of November: starting with the opportunity the American political center has this election cycle, to what needs to be done to improve cybersecurity in the wake of recent tech outages.",
+          "zh": "以下是CNN主持人法里德·扎卡利亚（Fareed Zakaria）11月份的观点：首先是美国政治中间派在本轮选举中面临的机会，然后是近期技术中断后为改善网络安全需要采取的措施。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Fareed",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
+          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "unpacks",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
+          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "pendulum",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
+          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "politics",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
+          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-XuyLSwEShOM",
+      "title": "Inside the Alaska town you can only reach by plane | United Shades of America",
+      "titleZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-11-29",
+      "minutes": 5,
+      "summary": "Meet the people of Barrow, Alaska, a town 320 miles north of the Arctic Circle that’s only accessible by plane. Follow comedian and political gadfly W. Kamau Bell as he explores the far corners of our country and its various groups and subcultures. \n\nIn Barrow, Kamau spends time with Inuit residents working to preserve their traditions and their community’s deep ties to whaling, as well as people from all over the country who have now made the remote town their home. Along the way, he gets an Arctic taste of the wild and goes in search of Alaska’s polar bears.\n\nOriginally broadcast in June 2016.\n\nStream all episodes of United Shades of America on CNN now with an All Access subscription: https://cnn.it/4BJHQIZ And watch 24/7 live news on CNN whenever you want.\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n0:00 Bell travels to Anchorage, Alaska\n4:38 …and arrives in remote Barrow\n6:47 Bell visits the local National Weather Service station\n10:26 Barrow locals talk about what’s it like to live there (and the cold)\n15:39 Bell goes dog sledding\n21:00 Keeping native Inupiaq customs alive\n24:05 Chasing for polar bears at the northernmost point in the US\n27:50 Trying whale blubber\n31:02 Meeting a young whaler and witnessing a sacred tradition\n37:41 Bell reflects on his last night in Barrow\n\n#News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=XuyLSwEShOM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/XuyLSwEShOM",
+      "articleUrl": "https://www.youtube.com/watch?v=XuyLSwEShOM",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Meet the people of Barrow, Alaska, a town 320 miles north of the Arctic Circle that’s only accessible by plane.\n\nFollow comedian and political gadfly W.\n\nKamau Bell as he explores the far corners of our country and its various groups and subcultures.\n\nIn Barrow, Kamau spends time with Inuit residents working to preserve their traditions and their community’s deep ties to whaling, as well as people from all over the country who have now made the remote town their home.\n\nAlong the way, he gets an Arctic taste of the wild and goes in search of Alaska’s polar bears.\n\nOriginally broadcast in June 2016.\n\nStream all episodes of United Shades of America on CNN now with an All Access subscription:  And watch 24/7 live news on CNN whenever you want.\n\nStream more on CNN with an All Access subscription:",
+      "readingTextZh": "认识一下阿拉斯加州巴罗镇的居民，这座小镇位于北极圈以北 320 英里（约 515 公里）处，只能乘飞机抵达。\n\n关注喜剧演员兼政治讽刺家W.\n\nKamau Bell探索我们国家的遥远角落及其各种群体和亚文化。\n\n在巴罗，Kamau与因纽特居民共度时光，他们致力于传承自己的传统，以及社区与捕鲸业的深厚渊源。他还与来自全国各地的居民相处，他们如今已将这座偏远小镇视作自己的家园。\n\n一路上，他体验了北极的野性，并踏上了寻找阿拉斯加北极熊的旅程。\n\n最初于2016年6月播出。\n\n立即使用全方位订阅观看CNN的《美国万花筒》所有集数： 随时观看CNN的24小时全天候直播新闻。\n\n订阅全方位通行证，在 CNN 上观看更多内容：",
+      "sentences": [
+        {
+          "en": "Meet the people of Barrow, Alaska, a town 320 miles north of the Arctic Circle that’s only accessible by plane.",
+          "zh": "认识一下阿拉斯加州巴罗镇的居民，这座小镇位于北极圈以北 320 英里（约 515 公里）处，只能乘飞机抵达。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Follow comedian and political gadfly W.",
+          "zh": "关注喜剧演员兼政治讽刺家W.",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Kamau Bell as he explores the far corners of our country and its various groups and subcultures.",
+          "zh": "Kamau Bell探索我们国家的遥远角落及其各种群体和亚文化。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "In Barrow, Kamau spends time with Inuit residents working to preserve their traditions and their community’s deep ties to whaling, as well as people from all over the country who have now made the remote town their home.",
+          "zh": "在巴罗，Kamau与因纽特居民共度时光，他们致力于传承自己的传统，以及社区与捕鲸业的深厚渊源。他还与来自全国各地的居民相处，他们如今已将这座偏远小镇视作自己的家园。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Along the way, he gets an Arctic taste of the wild and goes in search of Alaska’s polar bears.",
+          "zh": "一路上，他体验了北极的野性，并踏上了寻找阿拉斯加北极熊的旅程。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Originally broadcast in June 2016.",
+          "zh": "最初于2016年6月播出。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Stream all episodes of United Shades of America on CNN now with an All Access subscription:  And watch 24/7 live news on CNN whenever you want.",
+          "zh": "立即使用全方位订阅观看CNN的《美国万花筒》所有集数： 随时观看CNN的24小时全天候直播新闻。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Stream more on CNN with an All Access subscription:",
+          "zh": "订阅全方位通行证，在 CNN 上观看更多内容：",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Inside",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
+          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Alaska",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
+          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "town",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
+          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "only",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
+          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
