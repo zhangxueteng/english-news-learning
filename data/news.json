@@ -1,387 +1,69 @@
 {
-  "updated_at": "2026-11-30T03:26:14.879656+00:00",
+  "updated_at": "2026-12-01T10:52:07.906672+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-UtaAuPVTN90",
-      "title": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
-      "titleZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
+      "id": "video-Rz3loQB5fO4",
+      "title": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+      "titleZh": "英国文化大臣誓言通过新立法“严惩”票贩子。#BBC新闻",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-11-30",
-      "minutes": 5,
-      "summary": "Rodrigo Duterte promised to end the drug problem in the Philippines. Instead, his brutal anti-drug campaign left thousands dead and divided the country.\n \nNow, as the former president faces trial in The Hague, BBC Correspondent Jonathan Head returns to the communities most affected by the killings.\n \nHe meets families who lost children, speaks to former supporters who now regret backing Duterte, and asks what legacy the violent crackdown has left behind.\n \nWhy did so many people support the campaign? Did it work? And can victims finally get justice?\n \n#Philippines #Duterte #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=UtaAuPVTN90",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/UtaAuPVTN90",
-      "articleUrl": "https://www.youtube.com/watch?v=UtaAuPVTN90",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Rodrigo Duterte promised to end the drug problem in the Philippines.\n\nInstead, his brutal anti-drug campaign left thousands dead and divided the country.\n\nNow, as the former president faces trial in The Hague, BBC Correspondent Jonathan Head returns to the communities most affected by the killings.\n\nHe meets families who lost children, speaks to former supporters who now regret backing Duterte, and asks what legacy the violent crackdown has left behind.\n\nWhy did so many people support the campaign?\n\nDid it work?\n\nAnd can victims finally get justice?",
-      "readingTextZh": "罗德里戈·杜特尔特承诺要解决菲律宾的毒品问题。\n\n相反，他残暴的反毒品运动导致数千人丧生，并使国家陷入分裂。\n\n如今，随着这位前总统在海牙接受审判，英国广播公司记者乔纳森·海德（Jonathan Head）重返受屠杀影响最严重的社区。\n\n他与失去孩子的家庭见面，与如今后悔支持杜特尔特的昔日支持者交谈，并询问这场暴力镇压留下了怎样的影响。\n\n为什么有这么多人支持这场运动？\n\n好了吗？\n\n受害者最终能否伸张正义？",
-      "sentences": [
-        {
-          "en": "Rodrigo Duterte promised to end the drug problem in the Philippines.",
-          "zh": "罗德里戈·杜特尔特承诺要解决菲律宾的毒品问题。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Instead, his brutal anti-drug campaign left thousands dead and divided the country.",
-          "zh": "相反，他残暴的反毒品运动导致数千人丧生，并使国家陷入分裂。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Now, as the former president faces trial in The Hague, BBC Correspondent Jonathan Head returns to the communities most affected by the killings.",
-          "zh": "如今，随着这位前总统在海牙接受审判，英国广播公司记者乔纳森·海德（Jonathan Head）重返受屠杀影响最严重的社区。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He meets families who lost children, speaks to former supporters who now regret backing Duterte, and asks what legacy the violent crackdown has left behind.",
-          "zh": "他与失去孩子的家庭见面，与如今后悔支持杜特尔特的昔日支持者交谈，并询问这场暴力镇压留下了怎样的影响。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Why did so many people support the campaign?",
-          "zh": "为什么有这么多人支持这场运动？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Did it work?",
-          "zh": "好了吗？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "And can victims finally get justice?",
-          "zh": "受害者最终能否伸张正义？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Philippines",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
-          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "President",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
-          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "finally",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
-          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "face",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News",
-          "exZh": "菲律宾前总统最终是否会因其致命的毒品战争而受到法律制裁？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-QOohGyMfHSc",
-      "title": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
-      "titleZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-11-29",
-      "minutes": 5,
-      "summary": "Spain’s right-wing People’s Party and the far-right Vox party are on course to form the country’s next government after winning a majority in parliamentary elections.\n\nThe People’s Party has declared that its leader Alberto Núñez Feijóo is going to be the next prime minister.  \n\nThe incumbent Socialist Prime Minister Pedro Sánchez has called Núñez Feijóo to concede defeat and congratulate him on his victory. He said it was a \"sad night\" but that the fight for social justice \"never ends\". \n\nWith more than 80% of votes counted, the People’s Party has secured at least 133 seats with the far-right Vox party winning at least 51 seats. \n\nVoter turnout is more than 78%, the highest level for decades. \n\nReeta Chakrabarti presents BBC News at Ten reporting by Nick Beake in Madrid. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=QOohGyMfHSc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/QOohGyMfHSc",
-      "articleUrl": "https://www.youtube.com/watch?v=QOohGyMfHSc",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Spain’s right-wing People’s Party and the far-right Vox party are on course to form the country’s next government after winning a majority in parliamentary elections.\n\nThe People’s Party has declared that its leader Alberto Núñez Feijóo is going to be the next prime minister.\n\nThe incumbent Socialist Prime Minister Pedro Sánchez has called Núñez Feijóo to concede defeat and congratulate him on his victory.\n\nHe said it was a \"sad night\" but that the fight for social justice \"never ends\".\n\nWith more than 80% of votes counted, the People’s Party has secured at least 133 seats with the far-right Vox party winning at least 51 seats.\n\nVoter turnout is more than 78%, the highest level for decades.\n\nReeta Chakrabarti presents BBC News at Ten reporting by Nick Beake in Madrid.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "西班牙的右翼人民党和极右翼的Vox党在议会选举中赢得多数席位，正着手组建该国下一届政府。\n\n人民党已宣布，其领袖阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）将成为下一任首相。\n\n现任社会党总理佩德罗·桑切斯（Pedro Sánchez）致电努涅斯·费约（Núñez Feijóo），承认败选并祝贺他获胜。\n\n他说这是一个“悲伤的夜晚”，但争取社会正义的斗争“永无止境”。\n\n在超过80%的选票已统计完毕的情况下，人民党已至少获得133个席位，而极右翼的Vox党至少获得了51个席位。\n\n投票率超过78%，是数十年来最高的。\n\nReeta Chakrabarti主持BBC《十点新闻》，报道来自马德里的Nick Beake。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Spain’s right-wing People’s Party and the far-right Vox party are on course to form the country’s next government after winning a majority in parliamentary elections.",
-          "zh": "西班牙的右翼人民党和极右翼的Vox党在议会选举中赢得多数席位，正着手组建该国下一届政府。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The People’s Party has declared that its leader Alberto Núñez Feijóo is going to be the next prime minister.",
-          "zh": "人民党已宣布，其领袖阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）将成为下一任首相。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The incumbent Socialist Prime Minister Pedro Sánchez has called Núñez Feijóo to concede defeat and congratulate him on his victory.",
-          "zh": "现任社会党总理佩德罗·桑切斯（Pedro Sánchez）致电努涅斯·费约（Núñez Feijóo），承认败选并祝贺他获胜。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He said it was a \"sad night\" but that the fight for social justice \"never ends\".",
-          "zh": "他说这是一个“悲伤的夜晚”，但争取社会正义的斗争“永无止境”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "With more than 80% of votes counted, the People’s Party has secured at least 133 seats with the far-right Vox party winning at least 51 seats.",
-          "zh": "在超过80%的选票已统计完毕的情况下，人民党已至少获得133个席位，而极右翼的Vox党至少获得了51个席位。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Voter turnout is more than 78%, the highest level for decades.",
-          "zh": "投票率超过78%，是数十年来最高的。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Reeta Chakrabarti presents BBC News at Ten reporting by Nick Beake in Madrid.",
-          "zh": "Reeta Chakrabarti主持BBC《十点新闻》，报道来自马德里的Nick Beake。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Victory",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
-          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Spain",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
-          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Conservatives",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
-          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Socialists",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Victory for Spain’s Conservatives as Socialists concede election defeat | BBC News",
-          "exZh": "西班牙保守派获胜，社会党承认选举失利 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-y8PkWn7Aj6c",
-      "title": "What's in Labour's new plans for UK schools? | BBC Newscast",
-      "titleZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-11-29",
-      "minutes": 5,
-      "summary": "Today, the government reveals its plans to change the school curriculum in England.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nThe proposals include more freedom to study creative and technical subjects at GCSE, encouraging students to read for pleasure, and reducing the amount of content in the curriculum.\n\nLaura and Paddy discuss the details of the proposals - and why the Tories are accusing the government of 'dumbing down'.\n\nPlus, there are reports about potential changes to the BBC licence fee. The reported plans would see UK viewers pay the licence fee in order to use streaming services such as Netflix - even if they don't watch BBC content.\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n00:00 What are Labour's education reforms?\n14:45 How should we pay for the BBC?\n\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=y8PkWn7Aj6c",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/y8PkWn7Aj6c",
-      "articleUrl": "https://www.youtube.com/watch?v=y8PkWn7Aj6c",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Today, the government reveals its plans to change the school curriculum in England.\n\nThe proposals include more freedom to study creative and technical subjects at GCSE, encouraging students to read for pleasure, and reducing the amount of content in the curriculum.\n\nLaura and Paddy discuss the details of the proposals - and why the Tories are accusing the government of 'dumbing down'.\n\nPlus, there are reports about potential changes to the BBC licence fee.\n\nThe reported plans would see UK viewers pay the licence fee in order to use streaming services such as Netflix - even if they don't watch BBC content.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "今天，政府公布了其改革英格兰学校课程的计划。\n\n这些建议包括在GCSE阶段提供更多学习创意和技术科目的自由，鼓励学生出于兴趣阅读，以及减少课程内容。\n\nLaura和Paddy讨论了提案的细节，以及为什么保守党指责政府“愚弄”选民。\n\n此外，还有关于BBC电视执照费可能发生变化的报道。\n\n据报道，根据该计划，英国观众将需要支付许可费才能使用Netflix等流媒体服务——即使他们不观看BBC的内容。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Today, the government reveals its plans to change the school curriculum in England.",
-          "zh": "今天，政府公布了其改革英格兰学校课程的计划。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The proposals include more freedom to study creative and technical subjects at GCSE, encouraging students to read for pleasure, and reducing the amount of content in the curriculum.",
-          "zh": "这些建议包括在GCSE阶段提供更多学习创意和技术科目的自由，鼓励学生出于兴趣阅读，以及减少课程内容。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Laura and Paddy discuss the details of the proposals - and why the Tories are accusing the government of 'dumbing down'.",
-          "zh": "Laura和Paddy讨论了提案的细节，以及为什么保守党指责政府“愚弄”选民。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Plus, there are reports about potential changes to the BBC licence fee.",
-          "zh": "此外，还有关于BBC电视执照费可能发生变化的报道。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The reported plans would see UK viewers pay the licence fee in order to use streaming services such as Netflix - even if they don't watch BBC content.",
-          "zh": "据报道，根据该计划，英国观众将需要支付许可费才能使用Netflix等流媒体服务——即使他们不观看BBC的内容。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "What's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
-          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Labour's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
-          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "plans",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
-          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "schools",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What's in Labour's new plans for UK schools? | BBC Newscast",
-          "exZh": "工党对英国学校的新计划有哪些内容？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Xp5VzyRtAko",
-      "title": "Why is Spain’s snap election so important? #BBCNews",
-      "titleZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Xp5VzyRtAko",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Xp5VzyRtAko",
-      "articleUrl": "https://www.youtube.com/watch?v=Xp5VzyRtAko",
+      "videoUrl": "https://www.youtube.com/watch?v=Rz3loQB5fO4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Rz3loQB5fO4",
+      "articleUrl": "https://www.youtube.com/watch?v=Rz3loQB5fO4",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Why is Spain’s snap election so important? #BBCNews",
-      "readingTextZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+      "readingText": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+      "readingTextZh": "英国文化大臣誓言通过新立法“严厉打击”票贩子。#BBC新闻",
       "sentences": [
         {
-          "en": "Why is Spain’s snap election so important? #BBCNews",
-          "zh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+          "en": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+          "zh": "英国文化大臣誓言通过新立法“严厉打击”票贩子。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Spain",
+          "word": "culture",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why is Spain’s snap election so important? #BBCNews",
-          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+          "ex": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+          "exZh": "英国文化大臣誓言通过新立法“严惩”票贩子。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "snap",
+          "word": "secretary",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why is Spain’s snap election so important? #BBCNews",
-          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+          "ex": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+          "exZh": "英国文化大臣誓言通过新立法“严惩”票贩子。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "election",
+          "word": "vows",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why is Spain’s snap election so important? #BBCNews",
-          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+          "ex": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+          "exZh": "英国文化大臣誓言通过新立法“严惩”票贩子。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "important",
+          "word": "after'",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why is Spain’s snap election so important? #BBCNews",
-          "exZh": "为什么西班牙的提前大选如此重要？#BBC新闻",
+          "ex": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
+          "exZh": "英国文化大臣誓言通过新立法“严惩”票贩子。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -397,72 +79,82 @@
       ]
     },
     {
-      "id": "video-k8uqeK6M8iY",
-      "title": "Trump's big week after Thanksgiving holiday",
-      "titleZh": "感恩节假期后的特朗普大周",
-      "level": "A2",
+      "id": "video-iprDpsX9-kM",
+      "title": "Kim Jong Un arrives in Beijing for first state visit to China | BBC News",
+      "titleZh": "金正恩抵达北京，开启对中国的首次国事访问 | BBC新闻",
+      "level": "B2",
       "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-11-30",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-01",
       "minutes": 5,
-      "summary": "President Trump returns to the White House after his Thanksgiving holiday in Palm Beach as Democrats prepare to take control of the legislative branch. CNN’s Betsy Klein reports.",
+      "summary": "North Korean leader Kim Jong Un has arrived in Beijing by armoured train at the invitation of Chinese leader Xi Jinping, for his first \"state visit\" to China. \n \nPrevious trips were termed \"working visits\", and often kept secret until he returned home.\n \nSome analysts believe China may be positioning itself as a go-between for Washington and Pyongyang, particularly as Xi prepares to travel to Florida for another meeting with US President Donald Trump.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#KimJongUn #NorthKorea #China #BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=k8uqeK6M8iY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/k8uqeK6M8iY",
-      "articleUrl": "https://www.youtube.com/watch?v=k8uqeK6M8iY",
+      "videoUrl": "https://www.youtube.com/watch?v=iprDpsX9-kM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/iprDpsX9-kM",
+      "articleUrl": "https://www.youtube.com/watch?v=iprDpsX9-kM",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Trump returns to the White House after his Thanksgiving holiday in Palm Beach as Democrats prepare to take control of the legislative branch.\n\nCNN’s Betsy Klein reports.",
-      "readingTextZh": "特朗普总统在棕榈滩度过感恩节假期后返回白宫，而民主党正准备掌控立法部门。\n\nCNN的Betsy Klein报道。",
+      "readingText": "North Korean leader Kim Jong Un has arrived in Beijing by armoured train at the invitation of Chinese leader Xi Jinping, for his first \"state visit\" to China.\n\nPrevious trips were termed \"working visits\", and often kept secret until he returned home.\n\nSome analysts believe China may be positioning itself as a go-between for Washington and Pyongyang, particularly as Xi prepares to travel to Florida for another meeting with US President Donald Trump.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "应中国国家主席习近平的邀请，朝鲜最高领导人金正恩乘坐专列抵达北京，开启其首次对中国的“国事访问”。\n\n此前的出访被称为“工作访问”，通常要等到他回国后才会对外公布。\n\n一些分析人士认为，中国可能正在把自己定位为华盛顿和平壤之间的中间人，特别是习近平正准备前往佛罗里达州与美国总统唐纳德·特朗普再次会晤。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "President Trump returns to the White House after his Thanksgiving holiday in Palm Beach as Democrats prepare to take control of the legislative branch.",
-          "zh": "特朗普总统在棕榈滩度过感恩节假期后返回白宫，而民主党正准备掌控立法部门。",
+          "en": "North Korean leader Kim Jong Un has arrived in Beijing by armoured train at the invitation of Chinese leader Xi Jinping, for his first \"state visit\" to China.",
+          "zh": "应中国国家主席习近平的邀请，朝鲜最高领导人金正恩乘坐专列抵达北京，开启其首次对中国的“国事访问”。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Betsy Klein reports.",
-          "zh": "CNN的Betsy Klein报道。",
+          "en": "Previous trips were termed \"working visits\", and often kept secret until he returned home.",
+          "zh": "此前的出访被称为“工作访问”，通常要等到他回国后才会对外公布。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Some analysts believe China may be positioning itself as a go-between for Washington and Pyongyang, particularly as Xi prepares to travel to Florida for another meeting with US President Donald Trump.",
+          "zh": "一些分析人士认为，中国可能正在把自己定位为华盛顿和平壤之间的中间人，特别是习近平正准备前往佛罗里达州与美国总统唐纳德·特朗普再次会晤。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Trump's",
+          "word": "Jong",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump's big week after Thanksgiving holiday",
-          "exZh": "感恩节假期后的特朗普大周",
+          "ex": "Kim Jong Un arrives in Beijing for first state visit to China | BBC News",
+          "exZh": "金正恩抵达北京，开启对中国的首次国事访问 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "week",
+          "word": "arrives",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump's big week after Thanksgiving holiday",
-          "exZh": "感恩节假期后的特朗普大周",
+          "ex": "Kim Jong Un arrives in Beijing for first state visit to China | BBC News",
+          "exZh": "金正恩抵达北京，开启对中国的首次国事访问 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Thanksgiving",
+          "word": "Beijing",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump's big week after Thanksgiving holiday",
-          "exZh": "感恩节假期后的特朗普大周",
+          "ex": "Kim Jong Un arrives in Beijing for first state visit to China | BBC News",
+          "exZh": "金正恩抵达北京，开启对中国的首次国事访问 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "holiday",
+          "word": "first",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump's big week after Thanksgiving holiday",
-          "exZh": "感恩节假期后的特朗普大周",
+          "ex": "Kim Jong Un arrives in Beijing for first state visit to China | BBC News",
+          "exZh": "金正恩抵达北京，开启对中国的首次国事访问 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -478,72 +170,224 @@
       ]
     },
     {
-      "id": "video-5cNHJzPCnSQ",
-      "title": "After eight years of PM Sánchez, conservatives win in Spain",
-      "titleZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+      "id": "video-Gs7fiaSap_Q",
+      "title": "North Korea's Kim Jong Un arrives in Beijing by armoured train. #NorthKorea #China #BBCNews",
+      "titleZh": "朝鲜的金正恩乘坐装甲列车抵达北京。#朝鲜#中国#BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-01",
+      "minutes": 5,
+      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Gs7fiaSap_Q",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Gs7fiaSap_Q",
+      "articleUrl": "https://www.youtube.com/watch?v=Gs7fiaSap_Q",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "North",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea's Kim Jong Un arrives in Beijing by armoured train. #NorthKorea #China #BBCNews",
+          "exZh": "朝鲜的金正恩乘坐装甲列车抵达北京。#朝鲜#中国#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Korea's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea's Kim Jong Un arrives in Beijing by armoured train. #NorthKorea #China #BBCNews",
+          "exZh": "朝鲜的金正恩乘坐装甲列车抵达北京。#朝鲜#中国#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Jong",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea's Kim Jong Un arrives in Beijing by armoured train. #NorthKorea #China #BBCNews",
+          "exZh": "朝鲜的金正恩乘坐装甲列车抵达北京。#朝鲜#中国#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "arrives",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea's Kim Jong Un arrives in Beijing by armoured train. #NorthKorea #China #BBCNews",
+          "exZh": "朝鲜的金正恩乘坐装甲列车抵达北京。#朝鲜#中国#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video--sLFKEoWMz8",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+      "titleZh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-01",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=-sLFKEoWMz8",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/-sLFKEoWMz8",
+      "articleUrl": "https://www.youtube.com/watch?v=-sLFKEoWMz8",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+      "readingTextZh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+          "zh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Pregnant",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+          "exZh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "inmate",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+          "exZh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "took",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+          "exZh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "police",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+          "exZh": "在新墨西哥州被重新抓获的孕妇囚犯曾乘坐警车逃跑。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-9IjI2y8OR70",
+      "title": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+      "titleZh": "据信载有金正恩的火车抵达北京",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "minutes": 5,
-      "summary": "Spain’s conservative People’s Party (PP) is set to win the most seats in an election, but it will need the support of the far-right party Vox to form a majority government. CNN’s Vasco Cotovio reports.",
+      "summary": "A train believed to be carrying North Korean leader Kim Jong Un has arrived in Beijing for his first state visit to China. He was pictured by North Korean state media leaving the country on his personal armored train Monday evening.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=5cNHJzPCnSQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/5cNHJzPCnSQ",
-      "articleUrl": "https://www.youtube.com/watch?v=5cNHJzPCnSQ",
+      "videoUrl": "https://www.youtube.com/watch?v=9IjI2y8OR70",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/9IjI2y8OR70",
+      "articleUrl": "https://www.youtube.com/watch?v=9IjI2y8OR70",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Spain’s conservative People’s Party (PP) is set to win the most seats in an election, but it will need the support of the far-right party Vox to form a majority government.\n\nCNN’s Vasco Cotovio reports.",
-      "readingTextZh": "西班牙的保守派人民党（PP）有望在选举中赢得最多席位，但它需要极右翼政党Vox的支持才能组建多数派政府。\n\nCNN的Vasco Cotovio报道。",
+      "readingText": "A train believed to be carrying North Korean leader Kim Jong Un has arrived in Beijing for his first state visit to China.\n\nHe was pictured by North Korean state media leaving the country on his personal armored train Monday evening.",
+      "readingTextZh": "一列据信载有朝鲜最高领导人金正恩的火车已抵达北京，这是他首次对中国进行国事访问。\n\n周一晚，朝鲜官方媒体拍到他乘坐私人装甲列车离开朝鲜的照片。",
       "sentences": [
         {
-          "en": "Spain’s conservative People’s Party (PP) is set to win the most seats in an election, but it will need the support of the far-right party Vox to form a majority government.",
-          "zh": "西班牙的保守派人民党（PP）有望在选举中赢得最多席位，但它需要极右翼政党Vox的支持才能组建多数派政府。",
+          "en": "A train believed to be carrying North Korean leader Kim Jong Un has arrived in Beijing for his first state visit to China.",
+          "zh": "一列据信载有朝鲜最高领导人金正恩的火车已抵达北京，这是他首次对中国进行国事访问。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Vasco Cotovio reports.",
-          "zh": "CNN的Vasco Cotovio报道。",
+          "en": "He was pictured by North Korean state media leaving the country on his personal armored train Monday evening.",
+          "zh": "周一晚，朝鲜官方媒体拍到他乘坐私人装甲列车离开朝鲜的照片。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "eight",
+          "word": "Train",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
-          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "ex": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+          "exZh": "据信载有金正恩的火车抵达北京",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "years",
+          "word": "believed",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
-          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "ex": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+          "exZh": "据信载有金正恩的火车抵达北京",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "nchez",
+          "word": "carrying",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
-          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "ex": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+          "exZh": "据信载有金正恩的火车抵达北京",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "conservatives",
+          "word": "Jong",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "After eight years of PM Sánchez, conservatives win in Spain",
-          "exZh": "在桑切斯总理执政八年后，保守派在西班牙赢得大选",
+          "ex": "Train believed to be carrying Kim Jong Un arrives in Beijing",
+          "exZh": "据信载有金正恩的火车抵达北京",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -559,178 +403,219 @@
       ]
     },
     {
-      "id": "video-Y0IA-KZcdG0",
-      "title": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
-      "titleZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
-      "level": "B2",
-      "category": "TECHNOLOGY",
-      "source": "CNN · Official Video",
-      "date": "2026-11-30",
-      "minutes": 5,
-      "summary": "Here are CNN host Fareed Zakaria’s takes from the month of November: starting with the opportunity the American political center has this election cycle, to what needs to be done to improve cybersecurity in the wake of recent tech outages.\n\n0:00 American politics is in flux, giving the center an opportunity (November 1)\n5:46 Democrats won by becoming the “anti-party party”(November 15)\n11:39 After outages, here’s how cybersecurity must change (November 22)\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #Tech #Politics",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Y0IA-KZcdG0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Y0IA-KZcdG0",
-      "articleUrl": "https://www.youtube.com/watch?v=Y0IA-KZcdG0",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Here are CNN host Fareed Zakaria’s takes from the month of November: starting with the opportunity the American political center has this election cycle, to what needs to be done to improve cybersecurity in the wake of recent tech outages.",
-      "readingTextZh": "以下是CNN主持人法里德·扎卡利亚（Fareed Zakaria）11月份的观点：首先是美国政治中间派在本轮选举中面临的机会，然后是近期技术中断后为改善网络安全需要采取的措施。",
-      "sentences": [
-        {
-          "en": "Here are CNN host Fareed Zakaria’s takes from the month of November: starting with the opportunity the American political center has this election cycle, to what needs to be done to improve cybersecurity in the wake of recent tech outages.",
-          "zh": "以下是CNN主持人法里德·扎卡利亚（Fareed Zakaria）11月份的观点：首先是美国政治中间派在本轮选举中面临的机会，然后是近期技术中断后为改善网络安全需要采取的措施。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Fareed",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
-          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "unpacks",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
-          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "pendulum",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
-          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "politics",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fareed unpacks pendulum politics, US cybersecurity's fatal flaw & more | Fareed’s Take Roundup",
-          "exZh": "法里德解读“钟摆政治”、美国网络安全的致命缺陷等 | 法里德观点综述",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-XuyLSwEShOM",
-      "title": "Inside the Alaska town you can only reach by plane | United Shades of America",
-      "titleZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
-      "level": "B2",
+      "id": "video-os92Pd7oAD0",
+      "title": "Los Angeles mayor urges residents to stay home during storms",
+      "titleZh": "洛杉矶市长敦促居民在暴风雨期间待在家中",
+      "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "minutes": 5,
-      "summary": "Meet the people of Barrow, Alaska, a town 320 miles north of the Arctic Circle that’s only accessible by plane. Follow comedian and political gadfly W. Kamau Bell as he explores the far corners of our country and its various groups and subcultures. \n\nIn Barrow, Kamau spends time with Inuit residents working to preserve their traditions and their community’s deep ties to whaling, as well as people from all over the country who have now made the remote town their home. Along the way, he gets an Arctic taste of the wild and goes in search of Alaska’s polar bears.\n\nOriginally broadcast in June 2016.\n\nStream all episodes of United Shades of America on CNN now with an All Access subscription: https://cnn.it/4BJHQIZ And watch 24/7 live news on CNN whenever you want.\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n0:00 Bell travels to Anchorage, Alaska\n4:38 …and arrives in remote Barrow\n6:47 Bell visits the local National Weather Service station\n10:26 Barrow locals talk about what’s it like to live there (and the cold)\n15:39 Bell goes dog sledding\n21:00 Keeping native Inupiaq customs alive\n24:05 Chasing for polar bears at the northernmost point in the US\n27:50 Trying whale blubber\n31:02 Meeting a young whaler and witnessing a sacred tradition\n37:41 Bell reflects on his last night in Barrow\n\n#News",
+      "summary": "Los Angeles Mayor Karen Bass is urging the city's residents to stay home and off the roads while the area is under threat of flash flooding.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=XuyLSwEShOM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/XuyLSwEShOM",
-      "articleUrl": "https://www.youtube.com/watch?v=XuyLSwEShOM",
+      "videoUrl": "https://www.youtube.com/watch?v=os92Pd7oAD0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/os92Pd7oAD0",
+      "articleUrl": "https://www.youtube.com/watch?v=os92Pd7oAD0",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Meet the people of Barrow, Alaska, a town 320 miles north of the Arctic Circle that’s only accessible by plane.\n\nFollow comedian and political gadfly W.\n\nKamau Bell as he explores the far corners of our country and its various groups and subcultures.\n\nIn Barrow, Kamau spends time with Inuit residents working to preserve their traditions and their community’s deep ties to whaling, as well as people from all over the country who have now made the remote town their home.\n\nAlong the way, he gets an Arctic taste of the wild and goes in search of Alaska’s polar bears.\n\nOriginally broadcast in June 2016.\n\nStream all episodes of United Shades of America on CNN now with an All Access subscription:  And watch 24/7 live news on CNN whenever you want.\n\nStream more on CNN with an All Access subscription:",
-      "readingTextZh": "认识一下阿拉斯加州巴罗镇的居民，这座小镇位于北极圈以北 320 英里（约 515 公里）处，只能乘飞机抵达。\n\n关注喜剧演员兼政治讽刺家W.\n\nKamau Bell探索我们国家的遥远角落及其各种群体和亚文化。\n\n在巴罗，Kamau与因纽特居民共度时光，他们致力于传承自己的传统，以及社区与捕鲸业的深厚渊源。他还与来自全国各地的居民相处，他们如今已将这座偏远小镇视作自己的家园。\n\n一路上，他体验了北极的野性，并踏上了寻找阿拉斯加北极熊的旅程。\n\n最初于2016年6月播出。\n\n立即使用全方位订阅观看CNN的《美国万花筒》所有集数： 随时观看CNN的24小时全天候直播新闻。\n\n订阅全方位通行证，在 CNN 上观看更多内容：",
+      "readingText": "Los Angeles Mayor Karen Bass is urging the city's residents to stay home and off the roads while the area is under threat of flash flooding.",
+      "readingTextZh": "洛杉矶市长凯伦·巴斯（Karen Bass）敦促该市居民在该地区面临山洪威胁时待在家中，不要上路。",
       "sentences": [
         {
-          "en": "Meet the people of Barrow, Alaska, a town 320 miles north of the Arctic Circle that’s only accessible by plane.",
-          "zh": "认识一下阿拉斯加州巴罗镇的居民，这座小镇位于北极圈以北 320 英里（约 515 公里）处，只能乘飞机抵达。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Follow comedian and political gadfly W.",
-          "zh": "关注喜剧演员兼政治讽刺家W.",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Kamau Bell as he explores the far corners of our country and its various groups and subcultures.",
-          "zh": "Kamau Bell探索我们国家的遥远角落及其各种群体和亚文化。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In Barrow, Kamau spends time with Inuit residents working to preserve their traditions and their community’s deep ties to whaling, as well as people from all over the country who have now made the remote town their home.",
-          "zh": "在巴罗，Kamau与因纽特居民共度时光，他们致力于传承自己的传统，以及社区与捕鲸业的深厚渊源。他还与来自全国各地的居民相处，他们如今已将这座偏远小镇视作自己的家园。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Along the way, he gets an Arctic taste of the wild and goes in search of Alaska’s polar bears.",
-          "zh": "一路上，他体验了北极的野性，并踏上了寻找阿拉斯加北极熊的旅程。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Originally broadcast in June 2016.",
-          "zh": "最初于2016年6月播出。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Stream all episodes of United Shades of America on CNN now with an All Access subscription:  And watch 24/7 live news on CNN whenever you want.",
-          "zh": "立即使用全方位订阅观看CNN的《美国万花筒》所有集数： 随时观看CNN的24小时全天候直播新闻。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Stream more on CNN with an All Access subscription:",
-          "zh": "订阅全方位通行证，在 CNN 上观看更多内容：",
+          "en": "Los Angeles Mayor Karen Bass is urging the city's residents to stay home and off the roads while the area is under threat of flash flooding.",
+          "zh": "洛杉矶市长凯伦·巴斯（Karen Bass）敦促该市居民在该地区面临山洪威胁时待在家中，不要上路。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Inside",
+          "word": "Angeles",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
-          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "ex": "Los Angeles mayor urges residents to stay home during storms",
+          "exZh": "洛杉矶市长敦促居民在暴风雨期间待在家中",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Alaska",
+          "word": "mayor",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
-          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "ex": "Los Angeles mayor urges residents to stay home during storms",
+          "exZh": "洛杉矶市长敦促居民在暴风雨期间待在家中",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "town",
+          "word": "urges",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
-          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "ex": "Los Angeles mayor urges residents to stay home during storms",
+          "exZh": "洛杉矶市长敦促居民在暴风雨期间待在家中",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "only",
+          "word": "residents",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Alaska town you can only reach by plane | United Shades of America",
-          "exZh": "只能乘飞机抵达的阿拉斯加小镇 | 《美国的万千色彩》",
+          "ex": "Los Angeles mayor urges residents to stay home during storms",
+          "exZh": "洛杉矶市长敦促居民在暴风雨期间待在家中",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-K7K41zwIgv4",
+      "title": "Debris falls from church after 6.8 quake hits southern Mexico",
+      "titleZh": "6.8级地震袭击墨西哥南部，教堂掉落碎片",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-01",
+      "minutes": 5,
+      "summary": "A 6.8-magnitude earthquake shook southern Mexico, according to the US Geological Survey, with tremors causing debris to fall from buildings.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=K7K41zwIgv4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/K7K41zwIgv4",
+      "articleUrl": "https://www.youtube.com/watch?v=K7K41zwIgv4",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "A 6.8-magnitude earthquake shook southern Mexico, according to the US Geological Survey, with tremors causing debris to fall from buildings.",
+      "readingTextZh": "据美国地质调查局称，墨西哥南部发生6.8级地震，震动导致建筑物掉落碎片。",
+      "sentences": [
+        {
+          "en": "A 6.8-magnitude earthquake shook southern Mexico, according to the US Geological Survey, with tremors causing debris to fall from buildings.",
+          "zh": "据美国地质调查局称，墨西哥南部发生6.8级地震，震动导致建筑物掉落碎片。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Debris",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Debris falls from church after 6.8 quake hits southern Mexico",
+          "exZh": "6.8级地震袭击墨西哥南部，教堂掉落碎片",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "falls",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Debris falls from church after 6.8 quake hits southern Mexico",
+          "exZh": "6.8级地震袭击墨西哥南部，教堂掉落碎片",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "church",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Debris falls from church after 6.8 quake hits southern Mexico",
+          "exZh": "6.8级地震袭击墨西哥南部，教堂掉落碎片",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "quake",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Debris falls from church after 6.8 quake hits southern Mexico",
+          "exZh": "6.8级地震袭击墨西哥南部，教堂掉落碎片",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-iiEWA27rr5E",
+      "title": "Officials warn LA storm will be ‘life-threatening’",
+      "titleZh": "官员警告称，洛杉矶风暴将“危及生命”",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-01",
+      "minutes": 5,
+      "summary": "City officials in Los Angeles issued a stark warning to residents late Monday about the imminent danger from an unusually strong, El Niño-fueled storm about to hit Southern California.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=iiEWA27rr5E",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/iiEWA27rr5E",
+      "articleUrl": "https://www.youtube.com/watch?v=iiEWA27rr5E",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "City officials in Los Angeles issued a stark warning to residents late Monday about the imminent danger from an unusually strong, El Niño-fueled storm about to hit Southern California.",
+      "readingTextZh": "周一晚间，洛杉矶市政府官员向居民发出严厉警告，称一场受厄尔尼诺现象影响的异常强劲风暴即将袭击南加州，带来迫在眉睫的危险。",
+      "sentences": [
+        {
+          "en": "City officials in Los Angeles issued a stark warning to residents late Monday about the imminent danger from an unusually strong, El Niño-fueled storm about to hit Southern California.",
+          "zh": "周一晚间，洛杉矶市政府官员向居民发出严厉警告，称一场受厄尔尼诺现象影响的异常强劲风暴即将袭击南加州，带来迫在眉睫的危险。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Officials",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Officials warn LA storm will be ‘life-threatening’",
+          "exZh": "官员警告称，洛杉矶风暴将“危及生命”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "warn",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Officials warn LA storm will be ‘life-threatening’",
+          "exZh": "官员警告称，洛杉矶风暴将“危及生命”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "storm",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Officials warn LA storm will be ‘life-threatening’",
+          "exZh": "官员警告称，洛杉矶风暴将“危及生命”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "life",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Officials warn LA storm will be ‘life-threatening’",
+          "exZh": "官员警告称，洛杉矶风暴将“危及生命”",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
