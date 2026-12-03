@@ -1,46 +1,238 @@
 {
-  "updated_at": "2026-12-02T17:26:42.834761+00:00",
+  "updated_at": "2026-12-03T21:32:58.615739+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-U-fLpedhTbw",
-      "title": "Why won't the North Korean leader fly to meet one of his closest allies? | BBC News",
-      "titleZh": "为什么朝鲜领导人不坐飞机去见他最亲密的盟友之一？|英国广播公司新闻",
-      "level": "C1",
+      "id": "video-pbhny0HlwyM",
+      "title": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+      "titleZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "minutes": 5,
-      "summary": "North Korean leader Kim Jong Un, who's in Beijing for a state visit, says his country is focused on developing \"the most special, sincere and durable strategic relations\" with China, according to North Korean state media.\n\nIn bilateral talks, Kim and Chinese President Xi Jinping agreed to further political and economic collaboration, the state-run Korean Central News Agency said on Wednesday.\n\nKim's rare state visit - the first for a North Korean leader since 1982 - comes as Pyongyang and Beijing rekindle a long-standing friendship that has at times proven fraught.\n\nSo why the warm welcome now? In this video...\n\n0:00 - Intro\n1:26 - Why did Kim Jong Un take a train to Beijing?\n2:04 - Why did China give Kim a state visit now?\n3:39 - What does North Korea want?\n5:35 - What does China get out of the meeting?\n6:45 - Is China worried about North Korea's ties to Russia?\n8:09 - Is China laying the groundwork for a Kim-Trump summit?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#China #NorthKorea #Trump #BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=U-fLpedhTbw",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/U-fLpedhTbw",
-      "articleUrl": "https://www.youtube.com/watch?v=U-fLpedhTbw",
+      "videoUrl": "https://www.youtube.com/watch?v=pbhny0HlwyM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/pbhny0HlwyM",
+      "articleUrl": "https://www.youtube.com/watch?v=pbhny0HlwyM",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "North Korean leader Kim Jong Un, who's in Beijing for a state visit, says his country is focused on developing \"the most special, sincere and durable strategic relations\" with China, according to North Korean state media.\n\nIn bilateral talks, Kim and Chinese President Xi Jinping agreed to further political and economic collaboration, the state-run Korean Central News Agency said on Wednesday.\n\nKim's rare state visit - the first for a North Korean leader since 1982 - comes as Pyongyang and Beijing rekindle a long-standing friendship that has at times proven fraught.\n\nSo why the warm welcome now?\n\nIn this video...",
-      "readingTextZh": "据朝鲜官方媒体报道，正在北京进行国事访问的朝鲜领导人金正恩表示，朝鲜正致力于与中国发展“最特殊、最真诚、最持久的战略关系”。\n\n朝鲜中央通讯社周三报道称，在双边会谈中，金正恩与中国国家主席习近平商定进一步开展政治和经济合作。\n\n金正恩的此次国事访问十分罕见——这是自1982年以来朝鲜领导人首次进行国事访问——正值平壤与北京重燃长期友谊之际，这段友谊有时也显得岌岌可危。\n\n那为什么现在受到热烈欢迎呢？\n\n在这个视频中",
+      "readingText": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+      "readingTextZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
       "sentences": [
         {
-          "en": "North Korean leader Kim Jong Un, who's in Beijing for a state visit, says his country is focused on developing \"the most special, sincere and durable strategic relations\" with China, according to North Korean state media.",
-          "zh": "据朝鲜官方媒体报道，正在北京进行国事访问的朝鲜领导人金正恩表示，朝鲜正致力于与中国发展“最特殊、最真诚、最持久的战略关系”。",
+          "en": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+          "zh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Senators",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "question",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Jensen",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Huang's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-EPid6kWSmL4",
+      "title": "North Korea’s deadly succession story | BBC News",
+      "titleZh": "朝鲜的致命权力交接故事 | BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-03",
+      "minutes": 5,
+      "summary": "Who will be the next leader of North Korea?\n\nSouth Korean intelligence believes Kim Jong Un has chosen his daughter, 13-year-old Kim Ju Ae, as his heir. But the Kim dynasty has seen decades of murder, betrayals and power struggles, and some North Korea experts think there are other possible candidates to be the next leader of one of the world’s most repressive countries. \n\nHere we explore the behind-the-scenes story and ask why this family’s future might not be settled.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n00:00 Who is Kim Jong Un's daughter Kim Ju Ae?\n00:57 How the Kim family took power in North Korea\n02:19 Kim Jong Il's secret families and heirs\n02:52 Kim Jong Nam and the Disneyland Japan scandal\n03:11 How Kim Jong Un became leader of North Korea\n04:00 The execution of Kim Jong Un's uncle, Chang Song Thaek\n04:38 The nerve agent assassination of Kim Jong-nam\n05:16 Kim Jong Un’s sister Kim Yo Jong \n06:28 Is 13-year-old Kim Ju Ae really the next leader of North Korea?\n07:27 Why Dennis Rodman is our only source for Kim Ju Ae’s name\n08:20 Other possible future leaders in North Korea \n08:56 Does Kim Jong Un have a secret son?\n\n#BBCNews #NorthKorea #KimJungUn #KimJuAe",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=EPid6kWSmL4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/EPid6kWSmL4",
+      "articleUrl": "https://www.youtube.com/watch?v=EPid6kWSmL4",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Who will be the next leader of North Korea?\n\nSouth Korean intelligence believes Kim Jong Un has chosen his daughter, 13-year-old Kim Ju Ae, as his heir.\n\nBut the Kim dynasty has seen decades of murder, betrayals and power struggles, and some North Korea experts think there are other possible candidates to be the next leader of one of the world’s most repressive countries.\n\nHere we explore the behind-the-scenes story and ask why this family’s future might not be settled.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "谁将成为朝鲜的下一任领导人？\n\n韩国情报部门认为，金正恩已选定13岁的女儿金朱爱作为接班人。\n\n但金氏王朝经历了数十年的谋杀、背叛和权力斗争，一些朝鲜问题专家认为，还有其他可能的人选会成为这个世界上最压迫性国家之一的下一任领导人。\n\n在这里，我们将探索幕后的故事，并探究为什么这个家庭的未来可能仍未尘埃落定。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Who will be the next leader of North Korea?",
+          "zh": "谁将成为朝鲜的下一任领导人？",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "In bilateral talks, Kim and Chinese President Xi Jinping agreed to further political and economic collaboration, the state-run Korean Central News Agency said on Wednesday.",
-          "zh": "朝鲜中央通讯社周三报道称，在双边会谈中，金正恩与中国国家主席习近平商定进一步开展政治和经济合作。",
+          "en": "South Korean intelligence believes Kim Jong Un has chosen his daughter, 13-year-old Kim Ju Ae, as his heir.",
+          "zh": "韩国情报部门认为，金正恩已选定13岁的女儿金朱爱作为接班人。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Kim's rare state visit - the first for a North Korean leader since 1982 - comes as Pyongyang and Beijing rekindle a long-standing friendship that has at times proven fraught.",
-          "zh": "金正恩的此次国事访问十分罕见——这是自1982年以来朝鲜领导人首次进行国事访问——正值平壤与北京重燃长期友谊之际，这段友谊有时也显得岌岌可危。",
+          "en": "But the Kim dynasty has seen decades of murder, betrayals and power struggles, and some North Korea experts think there are other possible candidates to be the next leader of one of the world’s most repressive countries.",
+          "zh": "但金氏王朝经历了数十年的谋杀、背叛和权力斗争，一些朝鲜问题专家认为，还有其他可能的人选会成为这个世界上最压迫性国家之一的下一任领导人。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "So why the warm welcome now?",
-          "zh": "那为什么现在受到热烈欢迎呢？",
+          "en": "Here we explore the behind-the-scenes story and ask why this family’s future might not be settled.",
+          "zh": "在这里，我们将探索幕后的故事，并探究为什么这个家庭的未来可能仍未尘埃落定。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "North",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea’s deadly succession story | BBC News",
+          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Korea",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea’s deadly succession story | BBC News",
+          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "deadly",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea’s deadly succession story | BBC News",
+          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "succession",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "North Korea’s deadly succession story | BBC News",
+          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-0k76HFDY3vY",
+      "title": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
+      "titleZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
+      "level": "C1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-03",
+      "minutes": 5,
+      "summary": "Time is running out for Nidal Hasan, the former US army major sentenced to death for killing 13 unarmed soldiers at Fort Hood military base in 2009. A court has cleared him to be executed by firing squad on Saturday. His lawyers are now racing to challenge his sentence before the US Supreme Court. \n\nSecretary of Defence Pete Hegseth initially announced that Hasan's execution would be livestreamed, but President Donald Trump scrapped that plan after widespread backlash. We hear what Hasan's victims and their families make of his case, and what his lawyers say. \n\nAlso in this podcast, nearly 4,000 people listed as missing after catastrophic floods in Nepal this year have now been declared dead. Most are Nepali, though citizens of India, the UK and US are also among the casualties. And the UN's World Meteorological Organization has said that the strongest El Niño weather phenomenon ever recorded is expected to intensify in the coming weeks.\n\nIn this video...\n\n00:00 Introduction\n01:10 Survivor calls for Hasan's death by firing squad \n01:51 Victim's daughter says death penalty \"changes nothing\"\n02:22 Hasan appeals his execution to Supreme Court \n04:32 Nepal declares 4,000 more dead after floods\n05:47 El Nino predicted to intensify\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\nThe Global News Podcast brings you the best of the BBC’s news coverage and analysis from around the world. \n\nNew audio episodes of the Global News Podcast are published twice a day. You can listen here: https://link.mgln.ai/GNP-YT \n\nAnd you can find more of our YouTube episodes here: https://bbc.in/GlobalNewsPodcast \n\nIf you would like to get in touch, you can email us at globalpodcast@bbc.co.uk. \n\nSubscribe to our channel here: https://bbc.in/bbcnews \n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=0k76HFDY3vY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/0k76HFDY3vY",
+      "articleUrl": "https://www.youtube.com/watch?v=0k76HFDY3vY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Time is running out for Nidal Hasan, the former US army major sentenced to death for killing 13 unarmed soldiers at Fort Hood military base in 2009.\n\nA court has cleared him to be executed by firing squad on Saturday.\n\nHis lawyers are now racing to challenge his sentence before the US Supreme Court.\n\nSecretary of Defence Pete Hegseth initially announced that Hasan's execution would be livestreamed, but President Donald Trump scrapped that plan after widespread backlash.\n\nWe hear what Hasan's victims and their families make of his case, and what his lawyers say.\n\nAlso in this podcast, nearly 4,000 people listed as missing after catastrophic floods in Nepal this year have now been declared dead.\n\nMost are Nepali, though citizens of India, the UK and US are also among the casualties.\n\nAnd the UN's World Meteorological Organization has said that the strongest El Niño weather phenomenon ever recorded is expected to intensify in the coming weeks.\n\nIn this video...",
+      "readingTextZh": "尼达尔·哈桑（Nidal Hasan）的时间不多了，这位美国陆军前少校因2009年在胡德堡军事基地杀害13名手无寸铁的士兵而被判处死刑。\n\n法院已批准于周六对其执行枪决。\n\n他的律师们正争分夺秒地在美国最高法院对他的判决提出质疑。\n\n国防部长皮特·赫格塞斯最初宣布，哈桑的处决将进行直播，但在遭到普遍强烈反对后，唐纳德·特朗普总统取消了该计划。\n\n我们听取了哈桑的受害者及其家人对该案的看法，以及他的律师所说的话。\n\n此外，在本期播客中，尼泊尔今年遭遇特大洪灾后，近4000名失踪人员现已被宣布死亡。\n\n大多数遇难者是尼泊尔人，但印度、英国和美国的公民也在遇难者之列。\n\n联合国世界气象组织表示，有记录以来最强烈的厄尔尼诺天气现象预计将在未来几周内进一步加剧。\n\n在这个视频中",
+      "sentences": [
+        {
+          "en": "Time is running out for Nidal Hasan, the former US army major sentenced to death for killing 13 unarmed soldiers at Fort Hood military base in 2009.",
+          "zh": "尼达尔·哈桑（Nidal Hasan）的时间不多了，这位美国陆军前少校因2009年在胡德堡军事基地杀害13名手无寸铁的士兵而被判处死刑。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "A court has cleared him to be executed by firing squad on Saturday.",
+          "zh": "法院已批准于周六对其执行枪决。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "His lawyers are now racing to challenge his sentence before the US Supreme Court.",
+          "zh": "他的律师们正争分夺秒地在美国最高法院对他的判决提出质疑。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Secretary of Defence Pete Hegseth initially announced that Hasan's execution would be livestreamed, but President Donald Trump scrapped that plan after widespread backlash.",
+          "zh": "国防部长皮特·赫格塞斯最初宣布，哈桑的处决将进行直播，但在遭到普遍强烈反对后，唐纳德·特朗普总统取消了该计划。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "We hear what Hasan's victims and their families make of his case, and what his lawyers say.",
+          "zh": "我们听取了哈桑的受害者及其家人对该案的看法，以及他的律师所说的话。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Also in this podcast, nearly 4,000 people listed as missing after catastrophic floods in Nepal this year have now been declared dead.",
+          "zh": "此外，在本期播客中，尼泊尔今年遭遇特大洪灾后，近4000名失踪人员现已被宣布死亡。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Most are Nepali, though citizens of India, the UK and US are also among the casualties.",
+          "zh": "大多数遇难者是尼泊尔人，但印度、英国和美国的公民也在遇难者之列。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "And the UN's World Meteorological Organization has said that the strongest El Niño weather phenomenon ever recorded is expected to intensify in the coming weeks.",
+          "zh": "联合国世界气象组织表示，有记录以来最强烈的厄尔尼诺天气现象预计将在未来几周内进一步加剧。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -51,39 +243,39 @@
       ],
       "vocab": [
         {
-          "word": "won't",
+          "word": "Supreme",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why won't the North Korean leader fly to meet one of his closest allies? | BBC News",
-          "exZh": "为什么朝鲜领导人不坐飞机去见他最亲密的盟友之一？|英国广播公司新闻",
+          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
+          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "North",
+          "word": "Court",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why won't the North Korean leader fly to meet one of his closest allies? | BBC News",
-          "exZh": "为什么朝鲜领导人不坐飞机去见他最亲密的盟友之一？|英国广播公司新闻",
+          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
+          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Korean",
+          "word": "stop",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why won't the North Korean leader fly to meet one of his closest allies? | BBC News",
-          "exZh": "为什么朝鲜领导人不坐飞机去见他最亲密的盟友之一？|英国广播公司新闻",
+          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
+          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "leader",
+          "word": "firing",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why won't the North Korean leader fly to meet one of his closest allies? | BBC News",
-          "exZh": "为什么朝鲜领导人不坐飞机去见他最亲密的盟友之一？|英国广播公司新闻",
+          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
+          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -99,67 +291,67 @@
       ]
     },
     {
-      "id": "video-v9DP0UgZrJQ",
-      "title": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-      "titleZh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+      "id": "video-oxtZPJLm-UQ",
+      "title": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+      "titleZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=v9DP0UgZrJQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/v9DP0UgZrJQ",
-      "articleUrl": "https://www.youtube.com/watch?v=v9DP0UgZrJQ",
+      "videoUrl": "https://www.youtube.com/watch?v=oxtZPJLm-UQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/oxtZPJLm-UQ",
+      "articleUrl": "https://www.youtube.com/watch?v=oxtZPJLm-UQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-      "readingTextZh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+      "readingText": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+      "readingTextZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
       "sentences": [
         {
-          "en": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-          "zh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+          "en": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+          "zh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Rubio",
+          "word": "wave",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-          "exZh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "very",
+          "word": "Russian",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-          "exZh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "concerned",
+          "word": "attacks",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-          "exZh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Ukraine",
+          "word": "causes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio “very concerned” about Ukraine war spreading. #BBCNews",
-          "exZh": "鲁比奥“非常担心”乌克兰战争蔓延。#BBC新闻",
+          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
+          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -175,249 +367,234 @@
       ]
     },
     {
-      "id": "video-BAXhGmJ0i1g",
-      "title": "El Salvador mass trial begins for more than 560 alleged gang members | BBC News",
-      "titleZh": "萨尔瓦多对560多名涉嫌帮派成员的群体审判开始 | BBC新闻",
+      "id": "video-ZCSZBU-AKeU",
+      "title": "How the global refinery shortage is driving inflation",
+      "titleZh": "全球炼油厂短缺如何推高通胀",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-03",
+      "minutes": 5,
+      "summary": "The Iran war has cost the average US household more than $2,100 in extra costs since it started, according to Moody’s Analytics. CNN’s Matt Egan explains how problems with oil refineries, both abroad and in the US, are at the center of this squeeze.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=ZCSZBU-AKeU",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZCSZBU-AKeU",
+      "articleUrl": "https://www.youtube.com/watch?v=ZCSZBU-AKeU",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "The Iran war has cost the average US household more than $2,100 in extra costs since it started, according to Moody’s Analytics.\n\nCNN’s Matt Egan explains how problems with oil refineries, both abroad and in the US, are at the center of this squeeze.",
+      "readingTextZh": "据穆迪分析公司称，自伊朗战争爆发以来，美国普通家庭的额外开支已超过2100美元。\n\nCNN的Matt Egan解释了海外和美国炼油厂的问题如何成为这场挤压的核心。",
+      "sentences": [
+        {
+          "en": "The Iran war has cost the average US household more than $2,100 in extra costs since it started, according to Moody’s Analytics.",
+          "zh": "据穆迪分析公司称，自伊朗战争爆发以来，美国普通家庭的额外开支已超过2100美元。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Matt Egan explains how problems with oil refineries, both abroad and in the US, are at the center of this squeeze.",
+          "zh": "CNN的Matt Egan解释了海外和美国炼油厂的问题如何成为这场挤压的核心。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "global",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How the global refinery shortage is driving inflation",
+          "exZh": "全球炼油厂短缺如何推高通胀",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "refinery",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How the global refinery shortage is driving inflation",
+          "exZh": "全球炼油厂短缺如何推高通胀",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "shortage",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How the global refinery shortage is driving inflation",
+          "exZh": "全球炼油厂短缺如何推高通胀",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "driving",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How the global refinery shortage is driving inflation",
+          "exZh": "全球炼油厂短缺如何推高通胀",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-DArdRV_kDYU",
+      "title": "Is an AI 'kill switch' even possible?",
+      "titleZh": "人工智能的“紧急停止开关”是否真的可行？",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-03",
+      "minutes": 5,
+      "summary": "Jensen Huang is getting grilled and Anthropic is delaying the release of its latest AI models. CNN’s Phil Mattingly asks Hadas Gold and Clare Duffy if it’s time to build emergency AI guardrails.\n\n0:00 Is an AI 'kill switch' possible? \n0:18 Change your locks: Why AI is outpacing security \n9:07 Anthropic hits the brakes on its new AI model \n15:20 Who holds the AI kill switch? \n19:48 Nvidia's Jensen Huang and the AI regulation debate\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#ai #nvidia #News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=DArdRV_kDYU",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/DArdRV_kDYU",
+      "articleUrl": "https://www.youtube.com/watch?v=DArdRV_kDYU",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Jensen Huang is getting grilled and Anthropic is delaying the release of its latest AI models.\n\nCNN’s Phil Mattingly asks Hadas Gold and Clare Duffy if it’s time to build emergency AI guardrails.",
+      "readingTextZh": "Jensen Huang 正在接受严厉拷问，而 Anthropic 则推迟了最新 AI 模型的发布。\n\nCNN的Phil Mattingly询问Hadas Gold和Clare Duffy，现在是否是建立紧急人工智能防护措施的时候了。",
+      "sentences": [
+        {
+          "en": "Jensen Huang is getting grilled and Anthropic is delaying the release of its latest AI models.",
+          "zh": "Jensen Huang 正在接受严厉拷问，而 Anthropic 则推迟了最新 AI 模型的发布。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Phil Mattingly asks Hadas Gold and Clare Duffy if it’s time to build emergency AI guardrails.",
+          "zh": "CNN的Phil Mattingly询问Hadas Gold和Clare Duffy，现在是否是建立紧急人工智能防护措施的时候了。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "'kill",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Is an AI 'kill switch' even possible?",
+          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "switch'",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Is an AI 'kill switch' even possible?",
+          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "even",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Is an AI 'kill switch' even possible?",
+          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "possible",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Is an AI 'kill switch' even possible?",
+          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-fzYc0xUWRbc",
+      "title": "Inside the Iranian school turned into a memorial after deadly missile strike",
+      "titleZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
       "level": "B2",
       "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-02",
-      "minutes": 5,
-      "summary": "A mass trial of more than 560 alleged members of a criminal gang, the Barrio 18 group, has started in El Salvador.\n \nThey are accused of more than 14,000 alleged crimes dating back to 2012, including charges such as homicide and extortion.\n \nMany of the defendants have been held for years in prison without charge and without evidence being presented against them.\n \nThe mass trial is the second of its kind in El Salvador this year. United Nations experts have criticised the use of mass trials, saying that they \"undermine the exercise of the right to defence and the presumption of innocence of detainees\".\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#ElSalvador #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=BAXhGmJ0i1g",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/BAXhGmJ0i1g",
-      "articleUrl": "https://www.youtube.com/watch?v=BAXhGmJ0i1g",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A mass trial of more than 560 alleged members of a criminal gang, the Barrio 18 group, has started in El Salvador.\n\nThey are accused of more than 14,000 alleged crimes dating back to 2012, including charges such as homicide and extortion.\n\nMany of the defendants have been held for years in prison without charge and without evidence being presented against them.\n\nThe mass trial is the second of its kind in El Salvador this year.\n\nUnited Nations experts have criticised the use of mass trials, saying that they \"undermine the exercise of the right to defence and the presumption of innocence of detainees\".\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "萨尔瓦多已开始对560多名涉嫌属于犯罪团伙“巴里奥18”的成员进行大规模审判。\n\n他们被指控犯有1.4万多项罪行，最早可追溯至2012年，包括谋杀和敲诈勒索等罪名。\n\n许多被告被关押多年，既未被起诉，也没有针对他们的证据。\n\n这是萨尔瓦多今年举行的第二场群体审判。\n\n联合国专家批评使用大规模审判的做法，称其“损害了被拘留者行使辩护权和无罪推定权”。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "A mass trial of more than 560 alleged members of a criminal gang, the Barrio 18 group, has started in El Salvador.",
-          "zh": "萨尔瓦多已开始对560多名涉嫌属于犯罪团伙“巴里奥18”的成员进行大规模审判。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "They are accused of more than 14,000 alleged crimes dating back to 2012, including charges such as homicide and extortion.",
-          "zh": "他们被指控犯有1.4万多项罪行，最早可追溯至2012年，包括谋杀和敲诈勒索等罪名。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-          "zh": "许多被告被关押多年，既未被起诉，也没有针对他们的证据。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The mass trial is the second of its kind in El Salvador this year.",
-          "zh": "这是萨尔瓦多今年举行的第二场群体审判。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "United Nations experts have criticised the use of mass trials, saying that they \"undermine the exercise of the right to defence and the presumption of innocence of detainees\".",
-          "zh": "联合国专家批评使用大规模审判的做法，称其“损害了被拘留者行使辩护权和无罪推定权”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Salvador",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "El Salvador mass trial begins for more than 560 alleged gang members | BBC News",
-          "exZh": "萨尔瓦多对560多名涉嫌帮派成员的群体审判开始 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "mass",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "El Salvador mass trial begins for more than 560 alleged gang members | BBC News",
-          "exZh": "萨尔瓦多对560多名涉嫌帮派成员的群体审判开始 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "trial",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "El Salvador mass trial begins for more than 560 alleged gang members | BBC News",
-          "exZh": "萨尔瓦多对560多名涉嫌帮派成员的群体审判开始 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "begins",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "El Salvador mass trial begins for more than 560 alleged gang members | BBC News",
-          "exZh": "萨尔瓦多对560多名涉嫌帮派成员的群体审判开始 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-mYiINtkg2z4",
-      "title": "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews",
-      "titleZh": "中国美食被列入联合国教科文组织文化遗产名录。#中国 #联合国教科文组织 #BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-02",
-      "minutes": 5,
-      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=mYiINtkg2z4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/mYiINtkg2z4",
-      "articleUrl": "https://www.youtube.com/watch?v=mYiINtkg2z4",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Chinese",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews",
-          "exZh": "中国美食被列入联合国教科文组织文化遗产名录。#中国 #联合国教科文组织 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "cuisine",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews",
-          "exZh": "中国美食被列入联合国教科文组织文化遗产名录。#中国 #联合国教科文组织 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "gains",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews",
-          "exZh": "中国美食被列入联合国教科文组织文化遗产名录。#中国 #联合国教科文组织 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Unesco",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews",
-          "exZh": "中国美食被列入联合国教科文组织文化遗产名录。#中国 #联合国教科文组织 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-BPW1dI7OD50",
-      "title": "Live: Politics, markets & madness! Enten, Berman & Griffin Q&A",
-      "titleZh": "直播：政治、市场与疯狂！Enten、Berman 和 Griffin 问答环节",
-      "level": "B1",
-      "category": "BUSINESS",
       "source": "CNN · Official Video",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "minutes": 5,
-      "summary": "CNN’s John Berman, Harry Enten and Alyssa Farah Griffin answer your questions on market turmoil and political upheaval.\n\nSubmit your questions now on CNN with an All Access subscription. https://cnn.it/4eEVByD\n\n#News #politics #markets",
+      "summary": "CNN's Fred Pleitgen goes inside an Iranian school that was destroyed by a deadly missile strike earlier this year, believed to be carried out by the US. CNN operates in Iran only with the permission of the government, but maintains full editorial control of its reports.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=BPW1dI7OD50",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/BPW1dI7OD50",
-      "articleUrl": "https://www.youtube.com/watch?v=BPW1dI7OD50",
+      "videoUrl": "https://www.youtube.com/watch?v=fzYc0xUWRbc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/fzYc0xUWRbc",
+      "articleUrl": "https://www.youtube.com/watch?v=fzYc0xUWRbc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN’s John Berman, Harry Enten and Alyssa Farah Griffin answer your questions on market turmoil and political upheaval.\n\nSubmit your questions now on CNN with an All Access subscription.",
-      "readingTextZh": "CNN的John Berman、Harry Enten和Alyssa Farah Griffin回答您关于市场动荡和政治动荡的问题。\n\n立即通过CNN的全方位访问订阅提交您的问题。",
+      "readingText": "CNN's Fred Pleitgen goes inside an Iranian school that was destroyed by a deadly missile strike earlier this year, believed to be carried out by the US.\n\nCNN operates in Iran only with the permission of the government, but maintains full editorial control of its reports.",
+      "readingTextZh": "CNN的弗雷德·普莱特根（Fred Pleitgen）走进了一所今年早些时候被致命导弹袭击摧毁的伊朗学校，人们认为这次袭击是由美国发动的。\n\nCNN 仅在获得伊朗政府许可的情况下在该国开展业务，但对其报道享有完全的编辑控制权。",
       "sentences": [
         {
-          "en": "CNN’s John Berman, Harry Enten and Alyssa Farah Griffin answer your questions on market turmoil and political upheaval.",
-          "zh": "CNN的John Berman、Harry Enten和Alyssa Farah Griffin回答您关于市场动荡和政治动荡的问题。",
+          "en": "CNN's Fred Pleitgen goes inside an Iranian school that was destroyed by a deadly missile strike earlier this year, believed to be carried out by the US.",
+          "zh": "CNN的弗雷德·普莱特根（Fred Pleitgen）走进了一所今年早些时候被致命导弹袭击摧毁的伊朗学校，人们认为这次袭击是由美国发动的。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Submit your questions now on CNN with an All Access subscription.",
-          "zh": "立即通过CNN的全方位访问订阅提交您的问题。",
+          "en": "CNN operates in Iran only with the permission of the government, but maintains full editorial control of its reports.",
+          "zh": "CNN 仅在获得伊朗政府许可的情况下在该国开展业务，但对其报道享有完全的编辑控制权。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Live",
+          "word": "Inside",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Politics, markets & madness! Enten, Berman & Griffin Q&A",
-          "exZh": "直播：政治、市场与疯狂！Enten、Berman 和 Griffin 问答环节",
+          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
+          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Politics",
+          "word": "Iranian",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Politics, markets & madness! Enten, Berman & Griffin Q&A",
-          "exZh": "直播：政治、市场与疯狂！Enten、Berman 和 Griffin 问答环节",
+          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
+          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "markets",
+          "word": "school",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Politics, markets & madness! Enten, Berman & Griffin Q&A",
-          "exZh": "直播：政治、市场与疯狂！Enten、Berman 和 Griffin 问答环节",
+          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
+          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "madness",
+          "word": "turned",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Politics, markets & madness! Enten, Berman & Griffin Q&A",
-          "exZh": "直播：政治、市场与疯狂！Enten、Berman 和 Griffin 问答环节",
+          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
+          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -433,247 +610,33 @@
       ]
     },
     {
-      "id": "video-PXdhmE20jMc",
-      "title": "Rubio warns about Ukraine war spreading to other countries",
-      "titleZh": "鲁比奥警告乌克兰战争可能蔓延至其他国家",
-      "level": "B1",
+      "id": "video-LUN57eWfNk0",
+      "title": "What is El Niño?",
+      "titleZh": "什么是厄尔尼诺现象？",
+      "level": "A2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "minutes": 5,
-      "summary": "US Secretary of State Marco Rubio has warned that the conflict in Ukraine spreading to other countries poses “unimaginable” dangers, as he stressed the importance of ending the war on the sidelines of a NATO summit on Wednesday. \n\nRussian missiles have violated Polish airspace in recent weeks while Ukraine sank a Russian warship harbored in Libya. \n\nCNN's Clare Sebastian reports and CNN's Rosemary Church has details about Jared Kushner's classified briefing to the Senate Foreign Relations Committee. Also, CNN global affairs analyst Kim Dozier breaks down the latest developments in the Ukraine war.  \n\n0:00 Marco Rubio speaks out about \"very dangerous\" possibility of the Ukraine war spreading \n1:06 CNN's Clare Sebastian details European concerns over Russian aggression \n3:25 The latest on attacks in Ukraine & Jared Kushner's classified Congressional briefing \n5:52 CNN global affairs analyst on what lawmakers were saying after Kushner's briefing \n8:33 Why are Patriot interceptors being delayed from delivery to Ukraine? \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Russia #Ukraine #News",
+      "summary": "CNN’s Bill Weir explains El Niño, a weather pattern characterized by hotter-than-average ocean temperatures in the central and eastern tropical Pacific, and how the phenomenon affects people’s daily lives.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=PXdhmE20jMc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/PXdhmE20jMc",
-      "articleUrl": "https://www.youtube.com/watch?v=PXdhmE20jMc",
+      "videoUrl": "https://www.youtube.com/watch?v=LUN57eWfNk0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/LUN57eWfNk0",
+      "articleUrl": "https://www.youtube.com/watch?v=LUN57eWfNk0",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "US Secretary of State Marco Rubio has warned that the conflict in Ukraine spreading to other countries poses “unimaginable” dangers, as he stressed the importance of ending the war on the sidelines of a NATO summit on Wednesday.\n\nRussian missiles have violated Polish airspace in recent weeks while Ukraine sank a Russian warship harbored in Libya.\n\nCNN's Clare Sebastian reports and CNN's Rosemary Church has details about Jared Kushner's classified briefing to the Senate Foreign Relations Committee.\n\nAlso, CNN global affairs analyst Kim Dozier breaks down the latest developments in the Ukraine war.",
-      "readingTextZh": "美国国务卿马可·卢比奥警告称，乌克兰冲突蔓延至其他国家将带来“难以想象”的危险，他在周三北约峰会间隙强调了结束这场战争的重要性。\n\n近几周，俄罗斯导弹侵犯了波兰领空，而乌克兰则击沉了一艘停泊在利比亚的俄罗斯军舰。\n\nCNN的Clare Sebastian带来报道，CNN的Rosemary Church将详细介绍贾里德·库什纳（Jared Kushner）向参议院外交关系委员会所作的机密通报。\n\n此外，CNN全球事务分析师Kim Dozier将详细解读乌克兰战争的最新动态。",
+      "readingText": "CNN’s Bill Weir explains El Niño, a weather pattern characterized by hotter-than-average ocean temperatures in the central and eastern tropical Pacific, and how the phenomenon affects people’s daily lives.",
+      "readingTextZh": "CNN的Bill Weir解释了厄尔尼诺现象，这是一种以中太平洋和东太平洋热带地区海水温度高于平均水平为特征的天气模式，以及这种现象如何影响人们的日常生活。",
       "sentences": [
         {
-          "en": "US Secretary of State Marco Rubio has warned that the conflict in Ukraine spreading to other countries poses “unimaginable” dangers, as he stressed the importance of ending the war on the sidelines of a NATO summit on Wednesday.",
-          "zh": "美国国务卿马可·卢比奥警告称，乌克兰冲突蔓延至其他国家将带来“难以想象”的危险，他在周三北约峰会间隙强调了结束这场战争的重要性。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Russian missiles have violated Polish airspace in recent weeks while Ukraine sank a Russian warship harbored in Libya.",
-          "zh": "近几周，俄罗斯导弹侵犯了波兰领空，而乌克兰则击沉了一艘停泊在利比亚的俄罗斯军舰。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN's Clare Sebastian reports and CNN's Rosemary Church has details about Jared Kushner's classified briefing to the Senate Foreign Relations Committee.",
-          "zh": "CNN的Clare Sebastian带来报道，CNN的Rosemary Church将详细介绍贾里德·库什纳（Jared Kushner）向参议院外交关系委员会所作的机密通报。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Also, CNN global affairs analyst Kim Dozier breaks down the latest developments in the Ukraine war.",
-          "zh": "此外，CNN全球事务分析师Kim Dozier将详细解读乌克兰战争的最新动态。",
+          "en": "CNN’s Bill Weir explains El Niño, a weather pattern characterized by hotter-than-average ocean temperatures in the central and eastern tropical Pacific, and how the phenomenon affects people’s daily lives.",
+          "zh": "CNN的Bill Weir解释了厄尔尼诺现象，这是一种以中太平洋和东太平洋热带地区海水温度高于平均水平为特征的天气模式，以及这种现象如何影响人们的日常生活。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
-      "vocab": [
-        {
-          "word": "Rubio",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio warns about Ukraine war spreading to other countries",
-          "exZh": "鲁比奥警告乌克兰战争可能蔓延至其他国家",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "warns",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio warns about Ukraine war spreading to other countries",
-          "exZh": "鲁比奥警告乌克兰战争可能蔓延至其他国家",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Ukraine",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio warns about Ukraine war spreading to other countries",
-          "exZh": "鲁比奥警告乌克兰战争可能蔓延至其他国家",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "spreading",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rubio warns about Ukraine war spreading to other countries",
-          "exZh": "鲁比奥警告乌克兰战争可能蔓延至其他国家",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-2ePA5sAr1VE",
-      "title": "Rep. Thomas Massie holds press conference on Epstein files",
-      "titleZh": "众议员托马斯·马西召开关于爱泼斯坦档案的新闻发布会",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-02",
-      "minutes": 5,
-      "summary": "Outgoing Kentucky Republican Rep. Thomas Massie holds a press conference alongside Jeffrey Epstein survivors and other officials to discuss the House passage of the Epstein Files Transparency Act.\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#epsteinfiles #congress #News",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=2ePA5sAr1VE",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/2ePA5sAr1VE",
-      "articleUrl": "https://www.youtube.com/watch?v=2ePA5sAr1VE",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Outgoing Kentucky Republican Rep.\n\nThomas Massie holds a press conference alongside Jeffrey Epstein survivors and other officials to discuss the House passage of the Epstein Files Transparency Act.\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-      "readingTextZh": "即将卸任的肯塔基州共和党众议员\n\n托马斯·马西与杰弗里·爱泼斯坦的幸存者和其他官员一起举行新闻发布会，讨论众议院通过的《爱泼斯坦档案透明法案》。\n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
-      "sentences": [
-        {
-          "en": "Outgoing Kentucky Republican Rep.",
-          "zh": "即将卸任的肯塔基州共和党众议员",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Thomas Massie holds a press conference alongside Jeffrey Epstein survivors and other officials to discuss the House passage of the Epstein Files Transparency Act.",
-          "zh": "托马斯·马西与杰弗里·爱泼斯坦的幸存者和其他官员一起举行新闻发布会，讨论众议院通过的《爱泼斯坦档案透明法案》。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Watch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-          "zh": "通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Thomas",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rep. Thomas Massie holds press conference on Epstein files",
-          "exZh": "众议员托马斯·马西召开关于爱泼斯坦档案的新闻发布会",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Massie",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rep. Thomas Massie holds press conference on Epstein files",
-          "exZh": "众议员托马斯·马西召开关于爱泼斯坦档案的新闻发布会",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "holds",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rep. Thomas Massie holds press conference on Epstein files",
-          "exZh": "众议员托马斯·马西召开关于爱泼斯坦档案的新闻发布会",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "press",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rep. Thomas Massie holds press conference on Epstein files",
-          "exZh": "众议员托马斯·马西召开关于爱泼斯坦档案的新闻发布会",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-_BJXu4Nf3RE",
-      "title": "Former Swiss fire station moved in just over 6 hours",
-      "titleZh": "一座前瑞士消防站仅用6个多小时就完成了搬迁",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-02",
-      "minutes": 5,
-      "summary": "A 510-metric-ton Swiss building was relocated in Bern, Switzerland, to preserve its architectural heritage and allow for a new building to be constructed on the original site.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=_BJXu4Nf3RE",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/_BJXu4Nf3RE",
-      "articleUrl": "https://www.youtube.com/watch?v=_BJXu4Nf3RE",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A 510-metric-ton Swiss building was relocated in Bern, Switzerland, to preserve its architectural heritage and allow for a new building to be constructed on the original site.",
-      "readingTextZh": "一栋重达510吨的瑞士建筑在瑞士伯尔尼被整体搬迁，以保护其建筑遗产，并在原址上建造新建筑。",
-      "sentences": [
-        {
-          "en": "A 510-metric-ton Swiss building was relocated in Bern, Switzerland, to preserve its architectural heritage and allow for a new building to be constructed on the original site.",
-          "zh": "一栋重达510吨的瑞士建筑在瑞士伯尔尼被整体搬迁，以保护其建筑遗产，并在原址上建造新建筑。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Former",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Former Swiss fire station moved in just over 6 hours",
-          "exZh": "一座前瑞士消防站仅用6个多小时就完成了搬迁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Swiss",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Former Swiss fire station moved in just over 6 hours",
-          "exZh": "一座前瑞士消防站仅用6个多小时就完成了搬迁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "fire",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Former Swiss fire station moved in just over 6 hours",
-          "exZh": "一座前瑞士消防站仅用6个多小时就完成了搬迁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "station",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Former Swiss fire station moved in just over 6 hours",
-          "exZh": "一座前瑞士消防站仅用6个多小时就完成了搬迁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
+      "vocab": [],
       "grammar": [
         {
           "title": "听力训练建议",
