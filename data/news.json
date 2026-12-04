@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-03T21:32:58.615739+00:00",
+  "updated_at": "2026-12-04T11:02:55.474887+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-pbhny0HlwyM",
-      "title": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-      "titleZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
-      "level": "B1",
+      "id": "video-JSnh0rOBPco",
+      "title": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+      "titleZh": "我们追踪了被盗包裹，看看它们去了哪里。#包裹 #盗窃 #BBC新闻",
+      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=pbhny0HlwyM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/pbhny0HlwyM",
-      "articleUrl": "https://www.youtube.com/watch?v=pbhny0HlwyM",
+      "videoUrl": "https://www.youtube.com/watch?v=JSnh0rOBPco",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/JSnh0rOBPco",
+      "articleUrl": "https://www.youtube.com/watch?v=JSnh0rOBPco",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-      "readingTextZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+      "readingText": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+      "readingTextZh": "我们追踪了被盗包裹，以了解它们的去向。#包裹 #盗窃 #BBC新闻",
       "sentences": [
         {
-          "en": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-          "zh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "en": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+          "zh": "我们追踪了被盗包裹，以了解它们的去向。#包裹 #盗窃 #BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Senators",
+          "word": "tracked",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "ex": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+          "exZh": "我们追踪了被盗包裹，看看它们去了哪里。#包裹 #盗窃 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "question",
+          "word": "stolen",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "ex": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+          "exZh": "我们追踪了被盗包裹，看看它们去了哪里。#包裹 #盗窃 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Jensen",
+          "word": "parcels",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "ex": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+          "exZh": "我们追踪了被盗包裹，看看它们去了哪里。#包裹 #盗窃 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Huang's",
+          "word": "went",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-          "exZh": "参议员质询黄仁勋与疑似中国间谍的婚外情。#BBC新闻",
+          "ex": "We tracked stolen parcels to see where they went. #Parcels #Theft #BBCNews",
+          "exZh": "我们追踪了被盗包裹，看看它们去了哪里。#包裹 #盗窃 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -79,44 +79,206 @@
       ]
     },
     {
-      "id": "video-EPid6kWSmL4",
-      "title": "North Korea’s deadly succession story | BBC News",
-      "titleZh": "朝鲜的致命权力交接故事 | BBC新闻",
+      "id": "video-j3PxLo962mQ",
+      "title": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+      "titleZh": "包裹盗窃正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "minutes": 5,
-      "summary": "Who will be the next leader of North Korea?\n\nSouth Korean intelligence believes Kim Jong Un has chosen his daughter, 13-year-old Kim Ju Ae, as his heir. But the Kim dynasty has seen decades of murder, betrayals and power struggles, and some North Korea experts think there are other possible candidates to be the next leader of one of the world’s most repressive countries. \n\nHere we explore the behind-the-scenes story and ask why this family’s future might not be settled.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n00:00 Who is Kim Jong Un's daughter Kim Ju Ae?\n00:57 How the Kim family took power in North Korea\n02:19 Kim Jong Il's secret families and heirs\n02:52 Kim Jong Nam and the Disneyland Japan scandal\n03:11 How Kim Jong Un became leader of North Korea\n04:00 The execution of Kim Jong Un's uncle, Chang Song Thaek\n04:38 The nerve agent assassination of Kim Jong-nam\n05:16 Kim Jong Un’s sister Kim Yo Jong \n06:28 Is 13-year-old Kim Ju Ae really the next leader of North Korea?\n07:27 Why Dennis Rodman is our only source for Kim Ju Ae’s name\n08:20 Other possible future leaders in North Korea \n08:56 Does Kim Jong Un have a secret son?\n\n#BBCNews #NorthKorea #KimJungUn #KimJuAe",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=EPid6kWSmL4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/EPid6kWSmL4",
-      "articleUrl": "https://www.youtube.com/watch?v=EPid6kWSmL4",
+      "videoUrl": "https://www.youtube.com/watch?v=j3PxLo962mQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/j3PxLo962mQ",
+      "articleUrl": "https://www.youtube.com/watch?v=j3PxLo962mQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Who will be the next leader of North Korea?\n\nSouth Korean intelligence believes Kim Jong Un has chosen his daughter, 13-year-old Kim Ju Ae, as his heir.\n\nBut the Kim dynasty has seen decades of murder, betrayals and power struggles, and some North Korea experts think there are other possible candidates to be the next leader of one of the world’s most repressive countries.\n\nHere we explore the behind-the-scenes story and ask why this family’s future might not be settled.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "谁将成为朝鲜的下一任领导人？\n\n韩国情报部门认为，金正恩已选定13岁的女儿金朱爱作为接班人。\n\n但金氏王朝经历了数十年的谋杀、背叛和权力斗争，一些朝鲜问题专家认为，还有其他可能的人选会成为这个世界上最压迫性国家之一的下一任领导人。\n\n在这里，我们将探索幕后的故事，并探究为什么这个家庭的未来可能仍未尘埃落定。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "readingText": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+      "readingTextZh": "包裹被盗正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
       "sentences": [
         {
-          "en": "Who will be the next leader of North Korea?",
-          "zh": "谁将成为朝鲜的下一任领导人？",
+          "en": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+          "zh": "包裹被盗正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Parcel",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+          "exZh": "包裹盗窃正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "thefts",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+          "exZh": "包裹盗窃正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "driving",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+          "exZh": "包裹盗窃正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "people",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
+          "exZh": "包裹盗窃正迫使人们采取极端措施。#快递 #盗窃 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-BE8X8jPQbMI",
+      "title": "Could railway tracks be the future of solar energy? | BBC News",
+      "titleZh": "铁路轨道会是太阳能的未来吗？| BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-04",
+      "minutes": 5,
+      "summary": "Reducing carbon emissions requires a major shift toward renewable energy, yet large-scale solar farms often demand huge amounts of land. To solve this, a Swiss startup called Sun-Ways is testing a new approach: installing removable solar panels directly in the unused space between active railway tracks.\n \nTech Now's Yasmin Morgan-Griffiths travels to the Swiss town of Buttes to see the three-year, 100-metre pilot project in action. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#SolarEnergy #Switzerland #RenewableEnergy #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=BE8X8jPQbMI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/BE8X8jPQbMI",
+      "articleUrl": "https://www.youtube.com/watch?v=BE8X8jPQbMI",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Reducing carbon emissions requires a major shift toward renewable energy, yet large-scale solar farms often demand huge amounts of land.\n\nTo solve this, a Swiss startup called Sun-Ways is testing a new approach: installing removable solar panels directly in the unused space between active railway tracks.\n\nTech Now's Yasmin Morgan-Griffiths travels to the Swiss town of Buttes to see the three-year, 100-metre pilot project in action.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "减少碳排放需要向可再生能源进行重大转变，但大型太阳能发电场通常需要大片土地。\n\n为了解决这个问题，一家名为Sun-Ways的瑞士初创公司正在测试一种新方法：直接在正在使用的铁轨之间未被利用的空间安装可拆卸的太阳能电池板。\n\nTech Now的Yasmin Morgan-Griffiths前往瑞士小镇比特斯（Buttes），实地考察这个为期三年、长达100米的试点项目。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Reducing carbon emissions requires a major shift toward renewable energy, yet large-scale solar farms often demand huge amounts of land.",
+          "zh": "减少碳排放需要向可再生能源进行重大转变，但大型太阳能发电场通常需要大片土地。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "South Korean intelligence believes Kim Jong Un has chosen his daughter, 13-year-old Kim Ju Ae, as his heir.",
-          "zh": "韩国情报部门认为，金正恩已选定13岁的女儿金朱爱作为接班人。",
+          "en": "To solve this, a Swiss startup called Sun-Ways is testing a new approach: installing removable solar panels directly in the unused space between active railway tracks.",
+          "zh": "为了解决这个问题，一家名为Sun-Ways的瑞士初创公司正在测试一种新方法：直接在正在使用的铁轨之间未被利用的空间安装可拆卸的太阳能电池板。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "But the Kim dynasty has seen decades of murder, betrayals and power struggles, and some North Korea experts think there are other possible candidates to be the next leader of one of the world’s most repressive countries.",
-          "zh": "但金氏王朝经历了数十年的谋杀、背叛和权力斗争，一些朝鲜问题专家认为，还有其他可能的人选会成为这个世界上最压迫性国家之一的下一任领导人。",
+          "en": "Tech Now's Yasmin Morgan-Griffiths travels to the Swiss town of Buttes to see the three-year, 100-metre pilot project in action.",
+          "zh": "Tech Now的Yasmin Morgan-Griffiths前往瑞士小镇比特斯（Buttes），实地考察这个为期三年、长达100米的试点项目。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Here we explore the behind-the-scenes story and ask why this family’s future might not be settled.",
-          "zh": "在这里，我们将探索幕后的故事，并探究为什么这个家庭的未来可能仍未尘埃落定。",
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "railway",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Could railway tracks be the future of solar energy? | BBC News",
+          "exZh": "铁路轨道会是太阳能的未来吗？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "tracks",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Could railway tracks be the future of solar energy? | BBC News",
+          "exZh": "铁路轨道会是太阳能的未来吗？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "future",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Could railway tracks be the future of solar energy? | BBC News",
+          "exZh": "铁路轨道会是太阳能的未来吗？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "solar",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Could railway tracks be the future of solar energy? | BBC News",
+          "exZh": "铁路轨道会是太阳能的未来吗？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-BOZmuaTDEBQ",
+      "title": "Alix Wilton Regan on playing Lara Croft as Tomb Raider turns 30 | BBC News",
+      "titleZh": "《古墓丽影》上映30周年之际，Alix Wilton Regan谈到扮演劳拉·克劳馥的感受 | BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-04",
+      "minutes": 5,
+      "summary": "The Tomb Raider series is turning 30 and fans are celebrating where it all began in Derby, England, with a museum takeover and hundreds of cosplayers.\n \nReporting for Tech Now, Andrew Rogers catches up with Alix Wilton Regan, the latest actor to voice the iconic video game hero. She opens up about stepping into \"very big boots,\" drawing inspiration from Angelina Jolie, and how Lara Croft has evolved since 1996 ahead of the next game in the series, Tomb Raider: Legacy of Atlantis, launching in early 2027.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#TombRaider #LaraCroft #LegacyOfAtlantis #BBCGaming #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=BOZmuaTDEBQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/BOZmuaTDEBQ",
+      "articleUrl": "https://www.youtube.com/watch?v=BOZmuaTDEBQ",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "The Tomb Raider series is turning 30 and fans are celebrating where it all began in Derby, England, with a museum takeover and hundreds of cosplayers.\n\nReporting for Tech Now, Andrew Rogers catches up with Alix Wilton Regan, the latest actor to voice the iconic video game hero.\n\nShe opens up about stepping into \"very big boots,\" drawing inspiration from Angelina Jolie, and how Lara Croft has evolved since 1996 ahead of the next game in the series, Tomb Raider: Legacy of Atlantis, launching in early 2027.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "《古墓丽影》系列即将迎来30周年，粉丝们正在英国德比庆祝这个系列的发源地，那里举办了一场博物馆接管活动，吸引了数百名角色扮演者。\n\n在《科技快讯》的报道中，Andrew Rogers采访了Alix Wilton Regan，她是最新为这位标志性电子游戏英雄配音的演员。\n\n在系列下一部游戏《古墓丽影：亚特兰蒂斯的遗产》（Tomb Raider: Legacy of Atlantis）将于2027年初发布之际，她敞开心扉，谈论自己如何“接过重任”，如何从安吉丽娜·朱莉（Angelina Jolie）那里汲取灵感，以及自1996年以来劳拉·克劳馥（Lara Croft）是如何演变的。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "The Tomb Raider series is turning 30 and fans are celebrating where it all began in Derby, England, with a museum takeover and hundreds of cosplayers.",
+          "zh": "《古墓丽影》系列即将迎来30周年，粉丝们正在英国德比庆祝这个系列的发源地，那里举办了一场博物馆接管活动，吸引了数百名角色扮演者。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Reporting for Tech Now, Andrew Rogers catches up with Alix Wilton Regan, the latest actor to voice the iconic video game hero.",
+          "zh": "在《科技快讯》的报道中，Andrew Rogers采访了Alix Wilton Regan，她是最新为这位标志性电子游戏英雄配音的演员。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "She opens up about stepping into \"very big boots,\" drawing inspiration from Angelina Jolie, and how Lara Croft has evolved since 1996 ahead of the next game in the series, Tomb Raider: Legacy of Atlantis, launching in early 2027.",
+          "zh": "在系列下一部游戏《古墓丽影：亚特兰蒂斯的遗产》（Tomb Raider: Legacy of Atlantis）将于2027年初发布之际，她敞开心扉，谈论自己如何“接过重任”，如何从安吉丽娜·朱莉（Angelina Jolie）那里汲取灵感，以及自1996年以来劳拉·克劳馥（Lara Croft）是如何演变的。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -127,155 +289,39 @@
       ],
       "vocab": [
         {
-          "word": "North",
+          "word": "Alix",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "North Korea’s deadly succession story | BBC News",
-          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "ex": "Alix Wilton Regan on playing Lara Croft as Tomb Raider turns 30 | BBC News",
+          "exZh": "《古墓丽影》上映30周年之际，Alix Wilton Regan谈到扮演劳拉·克劳馥的感受 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Korea",
+          "word": "Wilton",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "North Korea’s deadly succession story | BBC News",
-          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "ex": "Alix Wilton Regan on playing Lara Croft as Tomb Raider turns 30 | BBC News",
+          "exZh": "《古墓丽影》上映30周年之际，Alix Wilton Regan谈到扮演劳拉·克劳馥的感受 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "deadly",
+          "word": "Regan",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "North Korea’s deadly succession story | BBC News",
-          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
+          "ex": "Alix Wilton Regan on playing Lara Croft as Tomb Raider turns 30 | BBC News",
+          "exZh": "《古墓丽影》上映30周年之际，Alix Wilton Regan谈到扮演劳拉·克劳馥的感受 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "succession",
+          "word": "playing",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "North Korea’s deadly succession story | BBC News",
-          "exZh": "朝鲜的致命权力交接故事 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-0k76HFDY3vY",
-      "title": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
-      "titleZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-03",
-      "minutes": 5,
-      "summary": "Time is running out for Nidal Hasan, the former US army major sentenced to death for killing 13 unarmed soldiers at Fort Hood military base in 2009. A court has cleared him to be executed by firing squad on Saturday. His lawyers are now racing to challenge his sentence before the US Supreme Court. \n\nSecretary of Defence Pete Hegseth initially announced that Hasan's execution would be livestreamed, but President Donald Trump scrapped that plan after widespread backlash. We hear what Hasan's victims and their families make of his case, and what his lawyers say. \n\nAlso in this podcast, nearly 4,000 people listed as missing after catastrophic floods in Nepal this year have now been declared dead. Most are Nepali, though citizens of India, the UK and US are also among the casualties. And the UN's World Meteorological Organization has said that the strongest El Niño weather phenomenon ever recorded is expected to intensify in the coming weeks.\n\nIn this video...\n\n00:00 Introduction\n01:10 Survivor calls for Hasan's death by firing squad \n01:51 Victim's daughter says death penalty \"changes nothing\"\n02:22 Hasan appeals his execution to Supreme Court \n04:32 Nepal declares 4,000 more dead after floods\n05:47 El Nino predicted to intensify\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\nThe Global News Podcast brings you the best of the BBC’s news coverage and analysis from around the world. \n\nNew audio episodes of the Global News Podcast are published twice a day. You can listen here: https://link.mgln.ai/GNP-YT \n\nAnd you can find more of our YouTube episodes here: https://bbc.in/GlobalNewsPodcast \n\nIf you would like to get in touch, you can email us at globalpodcast@bbc.co.uk. \n\nSubscribe to our channel here: https://bbc.in/bbcnews \n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=0k76HFDY3vY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/0k76HFDY3vY",
-      "articleUrl": "https://www.youtube.com/watch?v=0k76HFDY3vY",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Time is running out for Nidal Hasan, the former US army major sentenced to death for killing 13 unarmed soldiers at Fort Hood military base in 2009.\n\nA court has cleared him to be executed by firing squad on Saturday.\n\nHis lawyers are now racing to challenge his sentence before the US Supreme Court.\n\nSecretary of Defence Pete Hegseth initially announced that Hasan's execution would be livestreamed, but President Donald Trump scrapped that plan after widespread backlash.\n\nWe hear what Hasan's victims and their families make of his case, and what his lawyers say.\n\nAlso in this podcast, nearly 4,000 people listed as missing after catastrophic floods in Nepal this year have now been declared dead.\n\nMost are Nepali, though citizens of India, the UK and US are also among the casualties.\n\nAnd the UN's World Meteorological Organization has said that the strongest El Niño weather phenomenon ever recorded is expected to intensify in the coming weeks.\n\nIn this video...",
-      "readingTextZh": "尼达尔·哈桑（Nidal Hasan）的时间不多了，这位美国陆军前少校因2009年在胡德堡军事基地杀害13名手无寸铁的士兵而被判处死刑。\n\n法院已批准于周六对其执行枪决。\n\n他的律师们正争分夺秒地在美国最高法院对他的判决提出质疑。\n\n国防部长皮特·赫格塞斯最初宣布，哈桑的处决将进行直播，但在遭到普遍强烈反对后，唐纳德·特朗普总统取消了该计划。\n\n我们听取了哈桑的受害者及其家人对该案的看法，以及他的律师所说的话。\n\n此外，在本期播客中，尼泊尔今年遭遇特大洪灾后，近4000名失踪人员现已被宣布死亡。\n\n大多数遇难者是尼泊尔人，但印度、英国和美国的公民也在遇难者之列。\n\n联合国世界气象组织表示，有记录以来最强烈的厄尔尼诺天气现象预计将在未来几周内进一步加剧。\n\n在这个视频中",
-      "sentences": [
-        {
-          "en": "Time is running out for Nidal Hasan, the former US army major sentenced to death for killing 13 unarmed soldiers at Fort Hood military base in 2009.",
-          "zh": "尼达尔·哈桑（Nidal Hasan）的时间不多了，这位美国陆军前少校因2009年在胡德堡军事基地杀害13名手无寸铁的士兵而被判处死刑。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "A court has cleared him to be executed by firing squad on Saturday.",
-          "zh": "法院已批准于周六对其执行枪决。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "His lawyers are now racing to challenge his sentence before the US Supreme Court.",
-          "zh": "他的律师们正争分夺秒地在美国最高法院对他的判决提出质疑。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Secretary of Defence Pete Hegseth initially announced that Hasan's execution would be livestreamed, but President Donald Trump scrapped that plan after widespread backlash.",
-          "zh": "国防部长皮特·赫格塞斯最初宣布，哈桑的处决将进行直播，但在遭到普遍强烈反对后，唐纳德·特朗普总统取消了该计划。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "We hear what Hasan's victims and their families make of his case, and what his lawyers say.",
-          "zh": "我们听取了哈桑的受害者及其家人对该案的看法，以及他的律师所说的话。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Also in this podcast, nearly 4,000 people listed as missing after catastrophic floods in Nepal this year have now been declared dead.",
-          "zh": "此外，在本期播客中，尼泊尔今年遭遇特大洪灾后，近4000名失踪人员现已被宣布死亡。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Most are Nepali, though citizens of India, the UK and US are also among the casualties.",
-          "zh": "大多数遇难者是尼泊尔人，但印度、英国和美国的公民也在遇难者之列。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "And the UN's World Meteorological Organization has said that the strongest El Niño weather phenomenon ever recorded is expected to intensify in the coming weeks.",
-          "zh": "联合国世界气象组织表示，有记录以来最强烈的厄尔尼诺天气现象预计将在未来几周内进一步加剧。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In this video...",
-          "zh": "在这个视频中",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Supreme",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
-          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Court",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
-          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "stop",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
-          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "firing",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the US Supreme Court stop firing squad execution of the Fort Hood killer? | Global News Podcast",
-          "exZh": "美国最高法院能否阻止对“胡德堡枪击案”凶手的枪决？|全球新闻播客",
+          "ex": "Alix Wilton Regan on playing Lara Croft as Tomb Raider turns 30 | BBC News",
+          "exZh": "《古墓丽影》上映30周年之际，Alix Wilton Regan谈到扮演劳拉·克劳馥的感受 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -291,58 +337,126 @@
       ]
     },
     {
-      "id": "video-oxtZPJLm-UQ",
-      "title": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-      "titleZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+      "id": "video-46ojFmWr4Wk",
+      "title": "Two people and a dog pulled from car submerged in floodwater",
+      "titleZh": "两人和一只狗从淹没在洪水中的汽车中被救出",
       "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-03",
+      "category": "SCIENCE",
+      "source": "CNN · Official Video",
+      "date": "2026-12-04",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "Two people and a dog were safely rescued from a car that had been swept away by flood water at the Shangri-La low-water crossing in Oak Creek Canyon, Arizona.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=oxtZPJLm-UQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/oxtZPJLm-UQ",
-      "articleUrl": "https://www.youtube.com/watch?v=oxtZPJLm-UQ",
+      "videoUrl": "https://www.youtube.com/watch?v=46ojFmWr4Wk",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/46ojFmWr4Wk",
+      "articleUrl": "https://www.youtube.com/watch?v=46ojFmWr4Wk",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-      "readingTextZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+      "readingText": "Two people and a dog were safely rescued from a car that had been swept away by flood water at the Shangri-La low-water crossing in Oak Creek Canyon, Arizona.",
+      "readingTextZh": "在亚利桑那州橡树溪峡谷的香格里拉浅水涉水点，两名人员和一只狗从被洪水冲走的汽车中安全获救。",
       "sentences": [
         {
-          "en": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-          "zh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+          "en": "Two people and a dog were safely rescued from a car that had been swept away by flood water at the Shangri-La low-water crossing in Oak Creek Canyon, Arizona.",
+          "zh": "在亚利桑那州橡树溪峡谷的香格里拉浅水涉水点，两名人员和一只狗从被洪水冲走的汽车中安全获救。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "wave",
+          "word": "people",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+          "ex": "Two people and a dog pulled from car submerged in floodwater",
+          "exZh": "两人和一只狗从淹没在洪水中的汽车中被救出",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Russian",
+          "word": "pulled",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+          "ex": "Two people and a dog pulled from car submerged in floodwater",
+          "exZh": "两人和一只狗从淹没在洪水中的汽车中被救出",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "attacks",
+          "word": "submerged",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+          "ex": "Two people and a dog pulled from car submerged in floodwater",
+          "exZh": "两人和一只狗从淹没在洪水中的汽车中被救出",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "floodwater",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Two people and a dog pulled from car submerged in floodwater",
+          "exZh": "两人和一只狗从淹没在洪水中的汽车中被救出",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-1DxguY8mMRc",
+      "title": "Snow causes low visibility on California roads",
+      "titleZh": "降雪导致加州道路能见度低",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-04",
+      "minutes": 5,
+      "summary": "Heavy snowfall in Donner Pass, California, on Thursday made for low visibility on some roads. Videos show snowplows clearing roads and authorities responding to accidents that slowed down the flow of traffic. It is not known whether any injuries have been reported.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=1DxguY8mMRc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/1DxguY8mMRc",
+      "articleUrl": "https://www.youtube.com/watch?v=1DxguY8mMRc",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Heavy snowfall in Donner Pass, California, on Thursday made for low visibility on some roads.\n\nVideos show snowplows clearing roads and authorities responding to accidents that slowed down the flow of traffic.\n\nIt is not known whether any injuries have been reported.",
+      "readingTextZh": "周四，加利福尼亚州多纳山口（Donner Pass）大雪纷飞，导致部分道路能见度较低。\n\n视频显示，雪铲正在清理道路，当局正在应对导致交通流量减缓的事故。\n\n目前尚不清楚是否有人员受伤的报告。",
+      "sentences": [
+        {
+          "en": "Heavy snowfall in Donner Pass, California, on Thursday made for low visibility on some roads.",
+          "zh": "周四，加利福尼亚州多纳山口（Donner Pass）大雪纷飞，导致部分道路能见度较低。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Videos show snowplows clearing roads and authorities responding to accidents that slowed down the flow of traffic.",
+          "zh": "视频显示，雪铲正在清理道路，当局正在应对导致交通流量减缓的事故。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "It is not known whether any injuries have been reported.",
+          "zh": "目前尚不清楚是否有人员受伤的报告。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Snow",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Snow causes low visibility on California roads",
+          "exZh": "降雪导致加州道路能见度低",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -350,8 +464,26 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A wave of Russian attacks causes chaos in Kyiv. #BBCNews",
-          "exZh": "一波俄罗斯袭击在基辅造成混乱。#BBC新闻",
+          "ex": "Snow causes low visibility on California roads",
+          "exZh": "降雪导致加州道路能见度低",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "visibility",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Snow causes low visibility on California roads",
+          "exZh": "降雪导致加州道路能见度低",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "California",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Snow causes low visibility on California roads",
+          "exZh": "降雪导致加州道路能见度低",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -367,72 +499,72 @@
       ]
     },
     {
-      "id": "video-ZCSZBU-AKeU",
-      "title": "How the global refinery shortage is driving inflation",
-      "titleZh": "全球炼油厂短缺如何推高通胀",
+      "id": "video-JwCQnkgTXcU",
+      "title": "Jensen Huang was praised by tech leaders, then grilled by senators",
+      "titleZh": "黄仁勋受到科技界领袖的赞誉，随后又遭到参议员的严厉质询",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "minutes": 5,
-      "summary": "The Iran war has cost the average US household more than $2,100 in extra costs since it started, according to Moody’s Analytics. CNN’s Matt Egan explains how problems with oil refineries, both abroad and in the US, are at the center of this squeeze.",
+      "summary": "Nvidia CEO Jensen Huang got a warm welcome at the company’s big tech conference. A day later, senators from both parties grilled him over chip smuggling and past denials. #cnn, #news",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ZCSZBU-AKeU",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZCSZBU-AKeU",
-      "articleUrl": "https://www.youtube.com/watch?v=ZCSZBU-AKeU",
+      "videoUrl": "https://www.youtube.com/watch?v=JwCQnkgTXcU",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/JwCQnkgTXcU",
+      "articleUrl": "https://www.youtube.com/watch?v=JwCQnkgTXcU",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The Iran war has cost the average US household more than $2,100 in extra costs since it started, according to Moody’s Analytics.\n\nCNN’s Matt Egan explains how problems with oil refineries, both abroad and in the US, are at the center of this squeeze.",
-      "readingTextZh": "据穆迪分析公司称，自伊朗战争爆发以来，美国普通家庭的额外开支已超过2100美元。\n\nCNN的Matt Egan解释了海外和美国炼油厂的问题如何成为这场挤压的核心。",
+      "readingText": "Nvidia CEO Jensen Huang got a warm welcome at the company’s big tech conference.\n\nA day later, senators from both parties grilled him over chip smuggling and past denials. #cnn, #news",
+      "readingTextZh": "英伟达首席执行官黄仁勋在公司的大型科技大会上受到了热烈欢迎。\n\n一天后，两党的参议员就芯片走私和此前的否认对他进行了严厉质询。#cnn，#新闻",
       "sentences": [
         {
-          "en": "The Iran war has cost the average US household more than $2,100 in extra costs since it started, according to Moody’s Analytics.",
-          "zh": "据穆迪分析公司称，自伊朗战争爆发以来，美国普通家庭的额外开支已超过2100美元。",
+          "en": "Nvidia CEO Jensen Huang got a warm welcome at the company’s big tech conference.",
+          "zh": "英伟达首席执行官黄仁勋在公司的大型科技大会上受到了热烈欢迎。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Matt Egan explains how problems with oil refineries, both abroad and in the US, are at the center of this squeeze.",
-          "zh": "CNN的Matt Egan解释了海外和美国炼油厂的问题如何成为这场挤压的核心。",
+          "en": "A day later, senators from both parties grilled him over chip smuggling and past denials. #cnn, #news",
+          "zh": "一天后，两党的参议员就芯片走私和此前的否认对他进行了严厉质询。#cnn，#新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "global",
+          "word": "Jensen",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How the global refinery shortage is driving inflation",
-          "exZh": "全球炼油厂短缺如何推高通胀",
+          "ex": "Jensen Huang was praised by tech leaders, then grilled by senators",
+          "exZh": "黄仁勋受到科技界领袖的赞誉，随后又遭到参议员的严厉质询",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "refinery",
+          "word": "Huang",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How the global refinery shortage is driving inflation",
-          "exZh": "全球炼油厂短缺如何推高通胀",
+          "ex": "Jensen Huang was praised by tech leaders, then grilled by senators",
+          "exZh": "黄仁勋受到科技界领袖的赞誉，随后又遭到参议员的严厉质询",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "shortage",
+          "word": "praised",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How the global refinery shortage is driving inflation",
-          "exZh": "全球炼油厂短缺如何推高通胀",
+          "ex": "Jensen Huang was praised by tech leaders, then grilled by senators",
+          "exZh": "黄仁勋受到科技界领袖的赞誉，随后又遭到参议员的严厉质询",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "driving",
+          "word": "tech",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How the global refinery shortage is driving inflation",
-          "exZh": "全球炼油厂短缺如何推高通胀",
+          "ex": "Jensen Huang was praised by tech leaders, then grilled by senators",
+          "exZh": "黄仁勋受到科技界领袖的赞誉，随后又遭到参议员的严厉质询",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -448,195 +580,85 @@
       ]
     },
     {
-      "id": "video-DArdRV_kDYU",
-      "title": "Is an AI 'kill switch' even possible?",
-      "titleZh": "人工智能的“紧急停止开关”是否真的可行？",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-03",
-      "minutes": 5,
-      "summary": "Jensen Huang is getting grilled and Anthropic is delaying the release of its latest AI models. CNN’s Phil Mattingly asks Hadas Gold and Clare Duffy if it’s time to build emergency AI guardrails.\n\n0:00 Is an AI 'kill switch' possible? \n0:18 Change your locks: Why AI is outpacing security \n9:07 Anthropic hits the brakes on its new AI model \n15:20 Who holds the AI kill switch? \n19:48 Nvidia's Jensen Huang and the AI regulation debate\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#ai #nvidia #News",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=DArdRV_kDYU",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/DArdRV_kDYU",
-      "articleUrl": "https://www.youtube.com/watch?v=DArdRV_kDYU",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Jensen Huang is getting grilled and Anthropic is delaying the release of its latest AI models.\n\nCNN’s Phil Mattingly asks Hadas Gold and Clare Duffy if it’s time to build emergency AI guardrails.",
-      "readingTextZh": "Jensen Huang 正在接受严厉拷问，而 Anthropic 则推迟了最新 AI 模型的发布。\n\nCNN的Phil Mattingly询问Hadas Gold和Clare Duffy，现在是否是建立紧急人工智能防护措施的时候了。",
-      "sentences": [
-        {
-          "en": "Jensen Huang is getting grilled and Anthropic is delaying the release of its latest AI models.",
-          "zh": "Jensen Huang 正在接受严厉拷问，而 Anthropic 则推迟了最新 AI 模型的发布。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Phil Mattingly asks Hadas Gold and Clare Duffy if it’s time to build emergency AI guardrails.",
-          "zh": "CNN的Phil Mattingly询问Hadas Gold和Clare Duffy，现在是否是建立紧急人工智能防护措施的时候了。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "'kill",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is an AI 'kill switch' even possible?",
-          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "switch'",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is an AI 'kill switch' even possible?",
-          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "even",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is an AI 'kill switch' even possible?",
-          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "possible",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is an AI 'kill switch' even possible?",
-          "exZh": "人工智能的“紧急停止开关”是否真的可行？",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-fzYc0xUWRbc",
-      "title": "Inside the Iranian school turned into a memorial after deadly missile strike",
-      "titleZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
+      "id": "video-txwce7g1554",
+      "title": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+      "titleZh": "香港名媛惨遭杀害，前夫和姻亲被判有罪",
       "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "minutes": 5,
-      "summary": "CNN's Fred Pleitgen goes inside an Iranian school that was destroyed by a deadly missile strike earlier this year, believed to be carried out by the US. CNN operates in Iran only with the permission of the government, but maintains full editorial control of its reports.",
+      "summary": "Three years ago, the gruesome murder of socialite Abby Choi shocked Hong Kong, where homicides and violent crimes are rare. She was dismembered in a remote village house, and only some of her remains were ever recovered. Today, a jury finally delivered a verdict in the case. CNN’s Ivan Watson reports.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=fzYc0xUWRbc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/fzYc0xUWRbc",
-      "articleUrl": "https://www.youtube.com/watch?v=fzYc0xUWRbc",
+      "videoUrl": "https://www.youtube.com/watch?v=txwce7g1554",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/txwce7g1554",
+      "articleUrl": "https://www.youtube.com/watch?v=txwce7g1554",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN's Fred Pleitgen goes inside an Iranian school that was destroyed by a deadly missile strike earlier this year, believed to be carried out by the US.\n\nCNN operates in Iran only with the permission of the government, but maintains full editorial control of its reports.",
-      "readingTextZh": "CNN的弗雷德·普莱特根（Fred Pleitgen）走进了一所今年早些时候被致命导弹袭击摧毁的伊朗学校，人们认为这次袭击是由美国发动的。\n\nCNN 仅在获得伊朗政府许可的情况下在该国开展业务，但对其报道享有完全的编辑控制权。",
+      "readingText": "Three years ago, the gruesome murder of socialite Abby Choi shocked Hong Kong, where homicides and violent crimes are rare.\n\nShe was dismembered in a remote village house, and only some of her remains were ever recovered.\n\nToday, a jury finally delivered a verdict in the case.\n\nCNN’s Ivan Watson reports.",
+      "readingTextZh": "三年前，名媛Abby Choi惨遭谋杀，震惊了凶杀和暴力犯罪罕见的香港。\n\n她在偏远村庄的一栋房屋里被肢解，人们只找到她的一些遗骸。\n\n今天，陪审团终于对该案作出了裁决。\n\nCNN的Ivan Watson报道。",
       "sentences": [
         {
-          "en": "CNN's Fred Pleitgen goes inside an Iranian school that was destroyed by a deadly missile strike earlier this year, believed to be carried out by the US.",
-          "zh": "CNN的弗雷德·普莱特根（Fred Pleitgen）走进了一所今年早些时候被致命导弹袭击摧毁的伊朗学校，人们认为这次袭击是由美国发动的。",
+          "en": "Three years ago, the gruesome murder of socialite Abby Choi shocked Hong Kong, where homicides and violent crimes are rare.",
+          "zh": "三年前，名媛Abby Choi惨遭谋杀，震惊了凶杀和暴力犯罪罕见的香港。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN operates in Iran only with the permission of the government, but maintains full editorial control of its reports.",
-          "zh": "CNN 仅在获得伊朗政府许可的情况下在该国开展业务，但对其报道享有完全的编辑控制权。",
+          "en": "She was dismembered in a remote village house, and only some of her remains were ever recovered.",
+          "zh": "她在偏远村庄的一栋房屋里被肢解，人们只找到她的一些遗骸。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Today, a jury finally delivered a verdict in the case.",
+          "zh": "今天，陪审团终于对该案作出了裁决。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Ivan Watson reports.",
+          "zh": "CNN的Ivan Watson报道。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Inside",
+          "word": "husband",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
-          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
+          "ex": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+          "exZh": "香港名媛惨遭杀害，前夫和姻亲被判有罪",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Iranian",
+          "word": "laws",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
-          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
+          "ex": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+          "exZh": "香港名媛惨遭杀害，前夫和姻亲被判有罪",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "school",
+          "word": "found",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
-          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
+          "ex": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+          "exZh": "香港名媛惨遭杀害，前夫和姻亲被判有罪",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "turned",
+          "word": "guilty",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Inside the Iranian school turned into a memorial after deadly missile strike",
-          "exZh": "伊朗一所学校在遭遇致命导弹袭击后被改造成纪念馆，内部景象。",
+          "ex": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+          "exZh": "香港名媛惨遭杀害，前夫和姻亲被判有罪",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-LUN57eWfNk0",
-      "title": "What is El Niño?",
-      "titleZh": "什么是厄尔尼诺现象？",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-03",
-      "minutes": 5,
-      "summary": "CNN’s Bill Weir explains El Niño, a weather pattern characterized by hotter-than-average ocean temperatures in the central and eastern tropical Pacific, and how the phenomenon affects people’s daily lives.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=LUN57eWfNk0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/LUN57eWfNk0",
-      "articleUrl": "https://www.youtube.com/watch?v=LUN57eWfNk0",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN’s Bill Weir explains El Niño, a weather pattern characterized by hotter-than-average ocean temperatures in the central and eastern tropical Pacific, and how the phenomenon affects people’s daily lives.",
-      "readingTextZh": "CNN的Bill Weir解释了厄尔尼诺现象，这是一种以中太平洋和东太平洋热带地区海水温度高于平均水平为特征的天气模式，以及这种现象如何影响人们的日常生活。",
-      "sentences": [
-        {
-          "en": "CNN’s Bill Weir explains El Niño, a weather pattern characterized by hotter-than-average ocean temperatures in the central and eastern tropical Pacific, and how the phenomenon affects people’s daily lives.",
-          "zh": "CNN的Bill Weir解释了厄尔尼诺现象，这是一种以中太平洋和东太平洋热带地区海水温度高于平均水平为特征的天气模式，以及这种现象如何影响人们的日常生活。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [],
       "grammar": [
         {
           "title": "听力训练建议",
