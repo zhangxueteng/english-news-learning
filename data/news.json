@@ -1,167 +1,41 @@
 {
-  "updated_at": "2026-12-07T03:27:46.941880+00:00",
+  "updated_at": "2026-12-08T07:40:35.070430+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-kk7zf4MCago",
-      "title": "Eisenkot says he's ready to form Israeli government | BBC News",
-      "titleZh": "艾森科特表示他已准备好组建以色列政府 | BBC新闻",
-      "level": "B1",
+      "id": "video-LuRjJYCKVIo",
+      "title": "Can a £20m project protect a village from the sea? | BBC News",
+      "titleZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
+      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.\n \nThe former military chief and centrist Yashar party leader said he had \"no choice\" but to form an \"emergency government\" before continuing negotiating with other parties to broaden his coalition.\n \nEisenkot's declaration, hours before a deadline to gather the necessary support was due to expire, puts him on a path to forming a minority government, after days of talks with the ultra-Orthodox United Torah Judaism party did not result in a coalition deal.\n \nA confidence vote must now be held in the Israeli parliament in the coming seven days, in which Eisenkot needs a simple majority.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Communities across England are under pressure from flooding as the number of properties at risk increases. \n\nAs work starts on a £20m project to protect a Devon village from the sea after winter storms caused widespread damage, BBC analysis reveals the scale of flood risk facing homes and infrastructure nationwide.  \n\nThe Environment Agency says it is protecting more properties than ever and investing £10.5bn, but some say more needs to be done to prevent the “devastating impact” flooding can have on people's lives.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=kk7zf4MCago",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/kk7zf4MCago",
-      "articleUrl": "https://www.youtube.com/watch?v=kk7zf4MCago",
+      "videoUrl": "https://www.youtube.com/watch?v=LuRjJYCKVIo",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/LuRjJYCKVIo",
+      "articleUrl": "https://www.youtube.com/watch?v=LuRjJYCKVIo",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.\n\nThe former military chief and centrist Yashar party leader said he had \"no choice\" but to form an \"emergency government\" before continuing negotiating with other parties to broaden his coalition.\n\nEisenkot's declaration, hours before a deadline to gather the necessary support was due to expire, puts him on a path to forming a minority government, after days of talks with the ultra-Orthodox United Torah Judaism party did not result in a coalition deal.\n\nA confidence vote must now be held in the Israeli parliament in the coming seven days, in which Eisenkot needs a simple majority.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "加迪·艾森科特已向以色列总统表示，他已准备好组建政府，这使他离接替本雅明·内塔尼亚胡担任总理又近了一步。\n\n这位前军方首脑兼中间派Yashar党领袖表示，他“别无选择”，只能先组建一个“紧急政府”，然后再继续与其他政党谈判，以扩大其执政联盟。\n\n在获得必要支持的最后期限即将到期前数小时，艾森科特发表了声明，这使他走上了组建少数派政府的道路。此前，他与极端正统派的统一犹太教-托拉党进行了多日谈判，但未能达成联合执政协议。\n\n以色列议会现在必须在未来七天内举行信任投票，艾森科特需要获得简单多数票。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Communities across England are under pressure from flooding as the number of properties at risk increases.\n\nAs work starts on a £20m project to protect a Devon village from the sea after winter storms caused widespread damage, BBC analysis reveals the scale of flood risk facing homes and infrastructure nationwide.\n\nThe Environment Agency says it is protecting more properties than ever and investing £10.5bn, but some say more needs to be done to prevent the “devastating impact” flooding can have on people's lives.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "随着面临风险的房产数量增加，英格兰各地的社区正承受着洪水的压力。\n\n在冬季风暴造成大范围破坏后，一项耗资2000万英镑的项目已启动，旨在保护德文郡的一个村庄免受海水侵袭。BBC的分析显示了全国范围内房屋和基础设施面临的洪灾风险的规模。\n\n环境署表示，该机构正在保护比以往任何时候都更多的财产，并投入了105亿英镑，但有人认为，还需要做更多工作，以防止洪灾对人们的生活造成“毁灭性影响”。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Gadi Eisenkot has told Israel's president he is ready to form a government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.",
-          "zh": "加迪·艾森科特已向以色列总统表示，他已准备好组建政府，这使他离接替本雅明·内塔尼亚胡担任总理又近了一步。",
+          "en": "Communities across England are under pressure from flooding as the number of properties at risk increases.",
+          "zh": "随着面临风险的房产数量增加，英格兰各地的社区正承受着洪水的压力。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The former military chief and centrist Yashar party leader said he had \"no choice\" but to form an \"emergency government\" before continuing negotiating with other parties to broaden his coalition.",
-          "zh": "这位前军方首脑兼中间派Yashar党领袖表示，他“别无选择”，只能先组建一个“紧急政府”，然后再继续与其他政党谈判，以扩大其执政联盟。",
+          "en": "As work starts on a £20m project to protect a Devon village from the sea after winter storms caused widespread damage, BBC analysis reveals the scale of flood risk facing homes and infrastructure nationwide.",
+          "zh": "在冬季风暴造成大范围破坏后，一项耗资2000万英镑的项目已启动，旨在保护德文郡的一个村庄免受海水侵袭。BBC的分析显示了全国范围内房屋和基础设施面临的洪灾风险的规模。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Eisenkot's declaration, hours before a deadline to gather the necessary support was due to expire, puts him on a path to forming a minority government, after days of talks with the ultra-Orthodox United Torah Judaism party did not result in a coalition deal.",
-          "zh": "在获得必要支持的最后期限即将到期前数小时，艾森科特发表了声明，这使他走上了组建少数派政府的道路。此前，他与极端正统派的统一犹太教-托拉党进行了多日谈判，但未能达成联合执政协议。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "A confidence vote must now be held in the Israeli parliament in the coming seven days, in which Eisenkot needs a simple majority.",
-          "zh": "以色列议会现在必须在未来七天内举行信任投票，艾森科特需要获得简单多数票。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Eisenkot",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot says he's ready to form Israeli government | BBC News",
-          "exZh": "艾森科特表示他已准备好组建以色列政府 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "he's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot says he's ready to form Israeli government | BBC News",
-          "exZh": "艾森科特表示他已准备好组建以色列政府 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "ready",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot says he's ready to form Israeli government | BBC News",
-          "exZh": "艾森科特表示他已准备好组建以色列政府 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "form",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot says he's ready to form Israeli government | BBC News",
-          "exZh": "艾森科特表示他已准备好组建以色列政府 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-yzQ_J3BsU3o",
-      "title": "Top Manchester City bosses approved the club’s sham finances says Premier League report | BBC News",
-      "titleZh": "英超联赛报告称，曼城高层批准了俱乐部的虚假财务数据 | BBC新闻",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-06",
-      "minutes": 5,
-      "summary": "The Premier League’s full report into the Manchester City funding scandal says that leading figures at the football club, including the Chairman and Chief Executive, knew and approved the fake funding practices that amounted to a serious breach of financial rules. \n\nThe full report by an independent commission panel, released by the Premier League, says that the club’s chairman Khaldoon Al Mubarak and chief executive Ferran Soriano, had “knowledge and approval” of the plan.\n\n“While the circle of individuals within the club who knew of the disguised funding scheme was not wide, the disguised funding scheme was known about and approved at the highest levels within the club,” the panel said.\n\nIt names City board member Simon Pearce as unreliable witness who the panel believes was one of the architects in putting the disguised funding scheme into practice.\n\nHowever the panel found no direct evidence that Manchester City’s owner, Sheikh Mansour, was aware of the scheme, and so so concluded that it was operated without his knowledge.\n\nThe independent commission’s investigation concluded that the club arranged \"sham contracts\" with a number of commercial partners between 2009-10 and 2017-18.  It meant that Manchester City were able to overspend on players by hundreds of millions of pounds.\n\nThe report says that City “made concerted efforts to stop and frustrate the Premier League investigation” and found that “none of the matters raised by the club provided it with a defence to any of the charges”.\n\nThe release of the panel's full findings comes ahead of an appeal by Manchester City, which the Premier League says will take place shortly. The club continues to deny any wrongdoing\n\nReeta Chakrabarti presents BBC News at Ten reporting by Dan Roan.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=yzQ_J3BsU3o",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/yzQ_J3BsU3o",
-      "articleUrl": "https://www.youtube.com/watch?v=yzQ_J3BsU3o",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The Premier League’s full report into the Manchester City funding scandal says that leading figures at the football club, including the Chairman and Chief Executive, knew and approved the fake funding practices that amounted to a serious breach of financial rules.\n\nThe full report by an independent commission panel, released by the Premier League, says that the club’s chairman Khaldoon Al Mubarak and chief executive Ferran Soriano, had “knowledge and approval” of the plan.\n\n“While the circle of individuals within the club who knew of the disguised funding scheme was not wide, the disguised funding scheme was known about and approved at the highest levels within the club,” the panel said.\n\nIt names City board member Simon Pearce as unreliable witness who the panel believes was one of the architects in putting the disguised funding scheme into practice.\n\nHowever the panel found no direct evidence that Manchester City’s owner, Sheikh Mansour, was aware of the scheme, and so so concluded that it was operated without his knowledge.\n\nThe independent commission’s investigation concluded that the club arranged \"sham contracts\" with a number of commercial partners between 2009-10 and 2017-18.\n\nIt meant that Manchester City were able to overspend on players by hundreds of millions of pounds.\n\nThe report says that City “made concerted efforts to stop and frustrate the Premier League investigation” and found that “none of the matters raised by the club provided it with a defence to any of the charges”.\n\nThe release of the panel's full findings comes ahead of an appeal by Manchester City, which the Premier League says will take place shortly.\n\nThe club continues to deny any wrongdoing\n\nReeta Chakrabarti presents BBC News at Ten reporting by Dan Roan.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "英超联赛关于曼城俱乐部资金丑闻的完整报告指出，包括俱乐部主席和首席执行官在内的主要负责人知晓并批准了虚假资金运作，这构成对财务规则的严重违反。\n\n英超联赛发布的一个独立委员会小组的完整报告称，俱乐部主席Khaldoon Al Mubarak和首席执行官Ferran Soriano“知悉并批准”了该计划。\n\n“虽然俱乐部内部知晓隐蔽性资金计划的人员范围并不广，但该计划在俱乐部内部最高层得到了知悉和批准。”委员会表示。\n\n报告将市政委员会成员西蒙·皮尔斯（Simon Pearce）列为不可靠的证人，小组认为他是将隐蔽性资助计划付诸实施的策划者之一。\n\n然而，调查小组未发现任何直接证据表明曼城的老板谢赫·曼苏尔（Sheikh Mansour）知晓该计划，因此得出结论认为该计划是在他不知情的情况下实施的。\n\n独立委员会的调查得出结论，俱乐部在2009-10赛季至2017-18赛季期间与多家商业合作伙伴签订了“虚假合同”。\n\n这意味着曼城得以在球员身上超支数亿英镑。\n\n该报告指出，曼城“为阻止和阻挠英超联赛的调查作出了协同努力”，并认定“俱乐部提出的所有事项均未为其提供任何一项指控的辩护理由”。\n\n在曼城提出上诉之前，该委员会的完整调查结果已经公布，英超联赛表示上诉将于近期进行。\n\n俱乐部继续否认存在任何不当行为\n\nReeta Chakrabarti主持BBC《十点新闻》，报道由Dan Roan完成。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "The Premier League’s full report into the Manchester City funding scandal says that leading figures at the football club, including the Chairman and Chief Executive, knew and approved the fake funding practices that amounted to a serious breach of financial rules.",
-          "zh": "英超联赛关于曼城俱乐部资金丑闻的完整报告指出，包括俱乐部主席和首席执行官在内的主要负责人知晓并批准了虚假资金运作，这构成对财务规则的严重违反。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The full report by an independent commission panel, released by the Premier League, says that the club’s chairman Khaldoon Al Mubarak and chief executive Ferran Soriano, had “knowledge and approval” of the plan.\n\n“While the circle of individuals within the club who knew of the disguised funding scheme was not wide, the disguised funding scheme was known about and approved at the highest levels within the club,” the panel said.",
-          "zh": "英超联赛发布的一个独立委员会小组的完整报告称，俱乐部主席Khaldoon Al Mubarak和首席执行官Ferran Soriano“知悉并批准”了该计划。\n\n“虽然俱乐部内部知晓隐蔽性资金计划的人员范围并不广，但该计划在俱乐部内部最高层得到了知悉和批准。”委员会表示。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "It names City board member Simon Pearce as unreliable witness who the panel believes was one of the architects in putting the disguised funding scheme into practice.",
-          "zh": "报告将市政委员会成员西蒙·皮尔斯（Simon Pearce）列为不可靠的证人，小组认为他是将隐蔽性资助计划付诸实施的策划者之一。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "However the panel found no direct evidence that Manchester City’s owner, Sheikh Mansour, was aware of the scheme, and so so concluded that it was operated without his knowledge.",
-          "zh": "然而，调查小组未发现任何直接证据表明曼城的老板谢赫·曼苏尔（Sheikh Mansour）知晓该计划，因此得出结论认为该计划是在他不知情的情况下实施的。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The independent commission’s investigation concluded that the club arranged \"sham contracts\" with a number of commercial partners between 2009-10 and 2017-18.",
-          "zh": "独立委员会的调查得出结论，俱乐部在2009-10赛季至2017-18赛季期间与多家商业合作伙伴签订了“虚假合同”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "It meant that Manchester City were able to overspend on players by hundreds of millions of pounds.",
-          "zh": "这意味着曼城得以在球员身上超支数亿英镑。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The report says that City “made concerted efforts to stop and frustrate the Premier League investigation” and found that “none of the matters raised by the club provided it with a defence to any of the charges”.",
-          "zh": "该报告指出，曼城“为阻止和阻挠英超联赛的调查作出了协同努力”，并认定“俱乐部提出的所有事项均未为其提供任何一项指控的辩护理由”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The release of the panel's full findings comes ahead of an appeal by Manchester City, which the Premier League says will take place shortly.",
-          "zh": "在曼城提出上诉之前，该委员会的完整调查结果已经公布，英超联赛表示上诉将于近期进行。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The club continues to deny any wrongdoing\n\nReeta Chakrabarti presents BBC News at Ten reporting by Dan Roan.",
-          "zh": "俱乐部继续否认存在任何不当行为\n\nReeta Chakrabarti主持BBC《十点新闻》，报道由Dan Roan完成。",
+          "en": "The Environment Agency says it is protecting more properties than ever and investing £10.5bn, but some say more needs to be done to prevent the “devastating impact” flooding can have on people's lives.",
+          "zh": "环境署表示，该机构正在保护比以往任何时候都更多的财产，并投入了105亿英镑，但有人认为，还需要做更多工作，以防止洪灾对人们的生活造成“毁灭性影响”。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -172,39 +46,39 @@
       ],
       "vocab": [
         {
-          "word": "Manchester",
+          "word": "project",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Top Manchester City bosses approved the club’s sham finances says Premier League report | BBC News",
-          "exZh": "英超联赛报告称，曼城高层批准了俱乐部的虚假财务数据 | BBC新闻",
+          "ex": "Can a £20m project protect a village from the sea? | BBC News",
+          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "City",
+          "word": "protect",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Top Manchester City bosses approved the club’s sham finances says Premier League report | BBC News",
-          "exZh": "英超联赛报告称，曼城高层批准了俱乐部的虚假财务数据 | BBC新闻",
+          "ex": "Can a £20m project protect a village from the sea? | BBC News",
+          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "bosses",
+          "word": "village",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Top Manchester City bosses approved the club’s sham finances says Premier League report | BBC News",
-          "exZh": "英超联赛报告称，曼城高层批准了俱乐部的虚假财务数据 | BBC新闻",
+          "ex": "Can a £20m project protect a village from the sea? | BBC News",
+          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "approved",
+          "word": "News",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Top Manchester City bosses approved the club’s sham finances says Premier League report | BBC News",
-          "exZh": "英超联赛报告称，曼城高层批准了俱乐部的虚假财务数据 | BBC新闻",
+          "ex": "Can a £20m project protect a village from the sea? | BBC News",
+          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -220,67 +94,67 @@
       ]
     },
     {
-      "id": "video-GHSgfDEHuAc",
-      "title": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-      "titleZh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
-      "level": "B2",
+      "id": "video-M2Jvo-S5Wjc",
+      "title": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+      "titleZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=GHSgfDEHuAc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/GHSgfDEHuAc",
-      "articleUrl": "https://www.youtube.com/watch?v=GHSgfDEHuAc",
+      "videoUrl": "https://www.youtube.com/watch?v=M2Jvo-S5Wjc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/M2Jvo-S5Wjc",
+      "articleUrl": "https://www.youtube.com/watch?v=M2Jvo-S5Wjc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-      "readingTextZh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
+      "readingText": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+      "readingTextZh": "今年金球奖提名名单中的意外与惊喜。#BBC新闻",
       "sentences": [
         {
-          "en": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-          "zh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
+          "en": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+          "zh": "今年金球奖提名名单中的意外与惊喜。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Eisenkot",
+          "word": "Snubs",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-          "exZh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
+          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "tells",
+          "word": "surprises",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-          "exZh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
+          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Israel",
+          "word": "year's",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-          "exZh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
+          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "president",
+          "word": "Golden",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
-          "exZh": "艾森科特告诉以色列总统，他已准备好组建政府。#BBC新闻",
+          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -296,34 +170,130 @@
       ]
     },
     {
-      "id": "video-JtuI4tom9vM",
-      "title": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
-      "titleZh": "食人虎从印度动物园逃脱，引发大规模搜捕 | BBC新闻",
-      "level": "B1",
+      "id": "video-MOOVyP9d5eY",
+      "title": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+      "titleZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
+      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Authorities in southern India have deployed armed commandos, thermal drones, and even live goats as bait in an urgent search for an escaped tiger. \n\nThe 12-year-old male tiger, known as T37, which had previously been captured in the wild after two fatal attacks, escaped from its enclosure at the Arignar Anna Zoological Park near Chennai in Tamil Nadu, prompting authorities to issue emergency warnings and launch a massive operation across the surrounding forest to track it down.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=JtuI4tom9vM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/JtuI4tom9vM",
-      "articleUrl": "https://www.youtube.com/watch?v=JtuI4tom9vM",
+      "videoUrl": "https://www.youtube.com/watch?v=MOOVyP9d5eY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/MOOVyP9d5eY",
+      "articleUrl": "https://www.youtube.com/watch?v=MOOVyP9d5eY",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Authorities in southern India have deployed armed commandos, thermal drones, and even live goats as bait in an urgent search for an escaped tiger.\n\nThe 12-year-old male tiger, known as T37, which had previously been captured in the wild after two fatal attacks, escaped from its enclosure at the Arignar Anna Zoological Park near Chennai in Tamil Nadu, prompting authorities to issue emergency warnings and launch a massive operation across the surrounding forest to track it down.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "印度南部当局已部署武装突击队、热成像无人机，甚至还用活山羊作为诱饵，紧急搜寻一只逃跑的老虎。\n\n这只12岁的雄性老虎名为T37，此前曾在野外因两次致命袭击而被捕获。它从位于泰米尔纳德邦钦奈附近的阿里格纳尔·安纳动物园（Arignar Anna Zoological Park）的围栏中逃脱，促使当局发布紧急警告，并在周边森林开展大规模行动以追踪其下落。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+      "readingTextZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
       "sentences": [
         {
-          "en": "Authorities in southern India have deployed armed commandos, thermal drones, and even live goats as bait in an urgent search for an escaped tiger.",
-          "zh": "印度南部当局已部署武装突击队、热成像无人机，甚至还用活山羊作为诱饵，紧急搜寻一只逃跑的老虎。",
+          "en": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+          "zh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Florence",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Pugh",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "working",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Patrick",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
+          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Ke2Pm1Q28W8",
+      "title": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
+      "titleZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
+      "level": "B2",
+      "category": "SCIENCE",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-07",
+      "minutes": 5,
+      "summary": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.  Local authorities have declared many sites disaster areas, with families homes under water.\n\nCoastal areas have been hit hardest.  There are fears of disease and renewed mass hunger, with many facing desperate conditions. \n\nThe BBC, along with other international news organisations, is prevented by the Israeli government from reporting independently from Gaza.  \n\nReeta Chakrabarti presents BBC News at Ten reporting by Lucy Williamson in Jerusalem, with the help of freelance journalists in Gaza. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Ke2Pm1Q28W8",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ke2Pm1Q28W8",
+      "articleUrl": "https://www.youtube.com/watch?v=Ke2Pm1Q28W8",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.\n\nLocal authorities have declared many sites disaster areas, with families homes under water.\n\nCoastal areas have been hit hardest.\n\nThere are fears of disease and renewed mass hunger, with many facing desperate conditions.\n\nThe BBC, along with other international news organisations, is prevented by the Israeli government from reporting independently from Gaza.\n\nReeta Chakrabarti presents BBC News at Ten reporting by Lucy Williamson in Jerusalem, with the help of freelance journalists in Gaza.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "加沙的恶劣天气和洪灾淹没了流离失所者营地中的十多万顶帐篷。\n\n当地政府已宣布许多地区为灾区，许多家庭的房屋被淹没。\n\n沿海地区受灾最重。\n\n人们担心疾病和大规模饥荒卷土重来，许多人正面临绝望的处境。\n\n以色列政府阻止英国广播公司（BBC）及其他国际新闻机构从加沙独立报道。\n\nReeta Chakrabarti主持BBC《十点新闻》，报道由Lucy Williamson在耶路撒冷完成，并得到了加沙地带自由记者的协助。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.",
+          "zh": "加沙的恶劣天气和洪灾淹没了流离失所者营地中的十多万顶帐篷。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The 12-year-old male tiger, known as T37, which had previously been captured in the wild after two fatal attacks, escaped from its enclosure at the Arignar Anna Zoological Park near Chennai in Tamil Nadu, prompting authorities to issue emergency warnings and launch a massive operation across the surrounding forest to track it down.",
-          "zh": "这只12岁的雄性老虎名为T37，此前曾在野外因两次致命袭击而被捕获。它从位于泰米尔纳德邦钦奈附近的阿里格纳尔·安纳动物园（Arignar Anna Zoological Park）的围栏中逃脱，促使当局发布紧急警告，并在周边森林开展大规模行动以追踪其下落。",
+          "en": "Local authorities have declared many sites disaster areas, with families homes under water.",
+          "zh": "当地政府已宣布许多地区为灾区，许多家庭的房屋被淹没。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Coastal areas have been hit hardest.",
+          "zh": "沿海地区受灾最重。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "There are fears of disease and renewed mass hunger, with many facing desperate conditions.",
+          "zh": "人们担心疾病和大规模饥荒卷土重来，许多人正面临绝望的处境。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The BBC, along with other international news organisations, is prevented by the Israeli government from reporting independently from Gaza.",
+          "zh": "以色列政府阻止英国广播公司（BBC）及其他国际新闻机构从加沙独立报道。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Reeta Chakrabarti presents BBC News at Ten reporting by Lucy Williamson in Jerusalem, with the help of freelance journalists in Gaza.",
+          "zh": "Reeta Chakrabarti主持BBC《十点新闻》，报道由Lucy Williamson在耶路撒冷完成，并得到了加沙地带自由记者的协助。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -334,39 +304,39 @@
       ],
       "vocab": [
         {
-          "word": "eating",
+          "word": "Disaster",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
-          "exZh": "食人虎从印度动物园逃脱，引发大规模搜捕 | BBC新闻",
+          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
+          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "tiger",
+          "word": "areas",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
-          "exZh": "食人虎从印度动物园逃脱，引发大规模搜捕 | BBC新闻",
+          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
+          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "escapes",
+          "word": "declared",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
-          "exZh": "食人虎从印度动物园逃脱，引发大规模搜捕 | BBC新闻",
+          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
+          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Indian",
+          "word": "Gaza",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
-          "exZh": "食人虎从印度动物园逃脱，引发大规模搜捕 | BBC新闻",
+          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
+          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -382,72 +352,67 @@
       ]
     },
     {
-      "id": "video-wdsmMIskwqs",
-      "title": "Tornado leaves trail of destruction in Arkansas",
-      "titleZh": "龙卷风在阿肯色州留下破坏的痕迹",
+      "id": "video-esPHZAojZmk",
+      "title": "Boat catches fire and explodes",
+      "titleZh": "船只着火并爆炸",
       "level": "A2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Severe thunderstorms moved across several states including Arkansas where a tornado caused severe damage to Siloam Springs. CNN’s Rafael Romo reports.",
+      "summary": "Surveillance video shows the moment a small boat caught fire and exploded in Massachusetts after crashing ashore during a storm and getting saltwater in the lithium-ion batteries used to power the vessel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=wdsmMIskwqs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/wdsmMIskwqs",
-      "articleUrl": "https://www.youtube.com/watch?v=wdsmMIskwqs",
+      "videoUrl": "https://www.youtube.com/watch?v=esPHZAojZmk",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/esPHZAojZmk",
+      "articleUrl": "https://www.youtube.com/watch?v=esPHZAojZmk",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Severe thunderstorms moved across several states including Arkansas where a tornado caused severe damage to Siloam Springs.\n\nCNN’s Rafael Romo reports.",
-      "readingTextZh": "强雷暴天气席卷多个州，包括阿肯色州，一场龙卷风在该州的锡洛姆泉市造成严重破坏。\n\nCNN的Rafael Romo报道。",
+      "readingText": "Surveillance video shows the moment a small boat caught fire and exploded in Massachusetts after crashing ashore during a storm and getting saltwater in the lithium-ion batteries used to power the vessel.",
+      "readingTextZh": "监控录像显示，一艘小船在马萨诸塞州遭遇风暴并撞上岸后，用于为船只提供动力的锂离子电池进水，导致小船起火并爆炸。",
       "sentences": [
         {
-          "en": "Severe thunderstorms moved across several states including Arkansas where a tornado caused severe damage to Siloam Springs.",
-          "zh": "强雷暴天气席卷多个州，包括阿肯色州，一场龙卷风在该州的锡洛姆泉市造成严重破坏。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Rafael Romo reports.",
-          "zh": "CNN的Rafael Romo报道。",
+          "en": "Surveillance video shows the moment a small boat caught fire and exploded in Massachusetts after crashing ashore during a storm and getting saltwater in the lithium-ion batteries used to power the vessel.",
+          "zh": "监控录像显示，一艘小船在马萨诸塞州遭遇风暴并撞上岸后，用于为船只提供动力的锂离子电池进水，导致小船起火并爆炸。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Tornado",
+          "word": "Boat",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tornado leaves trail of destruction in Arkansas",
-          "exZh": "龙卷风在阿肯色州留下破坏的痕迹",
+          "ex": "Boat catches fire and explodes",
+          "exZh": "船只着火并爆炸",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "leaves",
+          "word": "catches",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tornado leaves trail of destruction in Arkansas",
-          "exZh": "龙卷风在阿肯色州留下破坏的痕迹",
+          "ex": "Boat catches fire and explodes",
+          "exZh": "船只着火并爆炸",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "trail",
+          "word": "fire",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tornado leaves trail of destruction in Arkansas",
-          "exZh": "龙卷风在阿肯色州留下破坏的痕迹",
+          "ex": "Boat catches fire and explodes",
+          "exZh": "船只着火并爆炸",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "destruction",
+          "word": "explodes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tornado leaves trail of destruction in Arkansas",
-          "exZh": "龙卷风在阿肯色州留下破坏的痕迹",
+          "ex": "Boat catches fire and explodes",
+          "exZh": "船只着火并爆炸",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -463,77 +428,148 @@
       ]
     },
     {
-      "id": "video-ygqTbHBLlV0",
-      "title": "She wanted to be a vet. Now, she fights and kills bulls",
-      "titleZh": "她想当一名兽医。现在，她与公牛搏斗并将其杀死",
+      "id": "video-Qw7qBXXc_mY",
+      "title": "Lawyer says mother of chef killed in NYC has not been informed of his death",
+      "titleZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
+      "level": "C1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-08",
+      "minutes": 5,
+      "summary": "Attorney Jennifer Wu tells CNN's Kaitlan Collins that the family of slain Brooklyn chef Liang Jie Cai has yet to inform his mother of his brutal killing.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Qw7qBXXc_mY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Qw7qBXXc_mY",
+      "articleUrl": "https://www.youtube.com/watch?v=Qw7qBXXc_mY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Attorney Jennifer Wu tells CNN's Kaitlan Collins that the family of slain Brooklyn chef Liang Jie Cai has yet to inform his mother of his brutal killing.",
+      "readingTextZh": "律师Jennifer Wu告诉CNN记者Kaitlan Collins，遇害的布鲁克林厨师梁杰蔡的家人尚未将他惨遭杀害的消息告知其母亲。",
+      "sentences": [
+        {
+          "en": "Attorney Jennifer Wu tells CNN's Kaitlan Collins that the family of slain Brooklyn chef Liang Jie Cai has yet to inform his mother of his brutal killing.",
+          "zh": "律师Jennifer Wu告诉CNN记者Kaitlan Collins，遇害的布鲁克林厨师梁杰蔡的家人尚未将他惨遭杀害的消息告知其母亲。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Lawyer",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
+          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "mother",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
+          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "chef",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
+          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "killed",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
+          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-8etbYb_z8bc",
+      "title": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
+      "titleZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
       "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Why do people still risk their lives to face a charging bull? CNN’s Melissa Bell goes inside a centuries-old tradition where courage, culture and controversy meet, and where supporters and critics remain deeply divided.\n\nThis video contains images of animals being harmed that some viewers might find disturbing.\n\n0:00 Welcome to the world of bullfighting\n3:05 A female bullfighter on her place in the art\n4:46 Spectators on why the tradition endures\n7:23 What about the welfare of the bulls?\n8:18 A matador on his passion\n9:08 A reminder of the danger\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #bullfighting",
+      "summary": "Under New York law, the three juvenile suspects involved in the killing of Brooklyn chef Liang Jie Cai face vastly different legal outcomes. CNN’s Elie Honig breaks it down with Kaitlan Collins.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ygqTbHBLlV0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ygqTbHBLlV0",
-      "articleUrl": "https://www.youtube.com/watch?v=ygqTbHBLlV0",
+      "videoUrl": "https://www.youtube.com/watch?v=8etbYb_z8bc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/8etbYb_z8bc",
+      "articleUrl": "https://www.youtube.com/watch?v=8etbYb_z8bc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Why do people still risk their lives to face a charging bull?\n\nCNN’s Melissa Bell goes inside a centuries-old tradition where courage, culture and controversy meet, and where supporters and critics remain deeply divided.\n\nThis video contains images of animals being harmed that some viewers might find disturbing.",
-      "readingTextZh": "为什么人们仍然冒着生命危险去面对一头疾驰而来的公牛？\n\nCNN的梅丽莎·贝尔（Melissa Bell）深入探究一项有着数百年历史的传统，在这项传统中，勇气、文化和争议交织在一起，支持者和批评者之间存在着深刻的分歧。\n\n本视频包含动物受到伤害的画面，部分观众可能会感到不安。",
+      "readingText": "Under New York law, the three juvenile suspects involved in the killing of Brooklyn chef Liang Jie Cai face vastly different legal outcomes.\n\nCNN’s Elie Honig breaks it down with Kaitlan Collins.",
+      "readingTextZh": "根据纽约州法律，涉嫌杀害布鲁克林厨师梁杰才的三名未成年嫌疑人将面临截然不同的法律后果。\n\nCNN的Elie Honig与Kaitlan Collins一起对此进行详细解读。",
       "sentences": [
         {
-          "en": "Why do people still risk their lives to face a charging bull?",
-          "zh": "为什么人们仍然冒着生命危险去面对一头疾驰而来的公牛？",
+          "en": "Under New York law, the three juvenile suspects involved in the killing of Brooklyn chef Liang Jie Cai face vastly different legal outcomes.",
+          "zh": "根据纽约州法律，涉嫌杀害布鲁克林厨师梁杰才的三名未成年嫌疑人将面临截然不同的法律后果。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Melissa Bell goes inside a centuries-old tradition where courage, culture and controversy meet, and where supporters and critics remain deeply divided.",
-          "zh": "CNN的梅丽莎·贝尔（Melissa Bell）深入探究一项有着数百年历史的传统，在这项传统中，勇气、文化和争议交织在一起，支持者和批评者之间存在着深刻的分歧。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "This video contains images of animals being harmed that some viewers might find disturbing.",
-          "zh": "本视频包含动物受到伤害的画面，部分观众可能会感到不安。",
+          "en": "CNN’s Elie Honig breaks it down with Kaitlan Collins.",
+          "zh": "CNN的Elie Honig与Kaitlan Collins一起对此进行详细解读。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "wanted",
+          "word": "Alleged",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "She wanted to be a vet. Now, she fights and kills bulls",
-          "exZh": "她想当一名兽医。现在，她与公牛搏斗并将其杀死",
+          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
+          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "fights",
+          "word": "fatal",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "She wanted to be a vet. Now, she fights and kills bulls",
-          "exZh": "她想当一名兽医。现在，她与公牛搏斗并将其杀死",
+          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
+          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "kills",
+          "word": "attacker",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "She wanted to be a vet. Now, she fights and kills bulls",
-          "exZh": "她想当一名兽医。现在，她与公牛搏斗并将其杀死",
+          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
+          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "bulls",
+          "word": "chef",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "She wanted to be a vet. Now, she fights and kills bulls",
-          "exZh": "她想当一名兽医。现在，她与公牛搏斗并将其杀死",
+          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
+          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -549,153 +585,72 @@
       ]
     },
     {
-      "id": "video-lkuupvOIB98",
-      "title": "Cincinnati remembers Fiona the hippo",
-      "titleZh": "辛辛那提市缅怀河马菲奥娜",
-      "level": "A2",
+      "id": "video-wLkFrsSsDbc",
+      "title": "Vance: Jensen Huang Is Not Under Federal Investigation",
+      "titleZh": "Vance：Jensen Huang未受到联邦调查",
+      "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Attendees gathered at a Cincinnati park to celebrate the life of Fiona the hippo whose premature birth made her an internet sensation and impacted millions around the world.",
+      "summary": "Despite what the world now knows, from the chips to the claims, how are the feds still not looking into the Nvidia CEO? Plus, backlash as Donald Trump uses money from a TikTok settlement on child privacy to fund his pet projects.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=lkuupvOIB98",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/lkuupvOIB98",
-      "articleUrl": "https://www.youtube.com/watch?v=lkuupvOIB98",
+      "videoUrl": "https://www.youtube.com/watch?v=wLkFrsSsDbc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/wLkFrsSsDbc",
+      "articleUrl": "https://www.youtube.com/watch?v=wLkFrsSsDbc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Attendees gathered at a Cincinnati park to celebrate the life of Fiona the hippo whose premature birth made her an internet sensation and impacted millions around the world.",
-      "readingTextZh": "人们聚集在辛辛那提的一座公园，纪念河马菲奥娜的一生。菲奥娜早产，因此成为网络红人，影响了全世界数百万计的人。",
+      "readingText": "Despite what the world now knows, from the chips to the claims, how are the feds still not looking into the Nvidia CEO?\n\nPlus, backlash as Donald Trump uses money from a TikTok settlement on child privacy to fund his pet projects.",
+      "readingTextZh": "尽管全世界现在都知道了，从芯片到各种说法，为什么联邦政府仍然没有对英伟达的首席执行官展开调查？\n\n此外，唐纳德·特朗普利用TikTok就儿童隐私问题达成的和解款项来资助他的宠爱项目，也引发了强烈反弹。",
       "sentences": [
         {
-          "en": "Attendees gathered at a Cincinnati park to celebrate the life of Fiona the hippo whose premature birth made her an internet sensation and impacted millions around the world.",
-          "zh": "人们聚集在辛辛那提的一座公园，纪念河马菲奥娜的一生。菲奥娜早产，因此成为网络红人，影响了全世界数百万计的人。",
+          "en": "Despite what the world now knows, from the chips to the claims, how are the feds still not looking into the Nvidia CEO?",
+          "zh": "尽管全世界现在都知道了，从芯片到各种说法，为什么联邦政府仍然没有对英伟达的首席执行官展开调查？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Plus, backlash as Donald Trump uses money from a TikTok settlement on child privacy to fund his pet projects.",
+          "zh": "此外，唐纳德·特朗普利用TikTok就儿童隐私问题达成的和解款项来资助他的宠爱项目，也引发了强烈反弹。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Cincinnati",
+          "word": "Vance",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cincinnati remembers Fiona the hippo",
-          "exZh": "辛辛那提市缅怀河马菲奥娜",
+          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
+          "exZh": "Vance：Jensen Huang未受到联邦调查",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "remembers",
+          "word": "Jensen",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cincinnati remembers Fiona the hippo",
-          "exZh": "辛辛那提市缅怀河马菲奥娜",
+          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
+          "exZh": "Vance：Jensen Huang未受到联邦调查",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Fiona",
+          "word": "Huang",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cincinnati remembers Fiona the hippo",
-          "exZh": "辛辛那提市缅怀河马菲奥娜",
+          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
+          "exZh": "Vance：Jensen Huang未受到联邦调查",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "hippo",
+          "word": "Federal",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cincinnati remembers Fiona the hippo",
-          "exZh": "辛辛那提市缅怀河马菲奥娜",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-3_RWXlAin_8",
-      "title": "Gadi Eisenkot announces new Israeli government",
-      "titleZh": "加迪·艾森科特宣布以色列新政府成立",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-07",
-      "minutes": 5,
-      "summary": "Former Israeli military chief Gadi Eisenkot announced that he is ready to form a new government, a move that could end Prime Minister Benjamin Netanyahu’s grip on power. Eisenkot informed Israeli President Isaac Herzog on Sunday that he had succeeded in forming a government after weeks of coalition bargaining among right-wing, left-wing and religious parties. Eisenkot’s new government is pending a crucial vote of confidence in parliament, the Knesset.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=3_RWXlAin_8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/3_RWXlAin_8",
-      "articleUrl": "https://www.youtube.com/watch?v=3_RWXlAin_8",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Former Israeli military chief Gadi Eisenkot announced that he is ready to form a new government, a move that could end Prime Minister Benjamin Netanyahu’s grip on power.\n\nEisenkot informed Israeli President Isaac Herzog on Sunday that he had succeeded in forming a government after weeks of coalition bargaining among right-wing, left-wing and religious parties.\n\nEisenkot’s new government is pending a crucial vote of confidence in parliament, the Knesset.",
-      "readingTextZh": "以色列前国防军参谋长加迪·艾森科特（Gadi Eisenkot）宣布，他已准备好组建新政府，此举可能结束本雅明·内塔尼亚胡（Benjamin Netanyahu）总理对权力的掌控。\n\n艾森科特周日告知以色列总统伊萨克·赫尔佐格，经过右翼、左翼和宗教政党数周的联合谈判，他已成功组建政府。\n\n艾森科特的新政府正在等待议会（以色列议会）进行一次至关重要的信任投票。",
-      "sentences": [
-        {
-          "en": "Former Israeli military chief Gadi Eisenkot announced that he is ready to form a new government, a move that could end Prime Minister Benjamin Netanyahu’s grip on power.",
-          "zh": "以色列前国防军参谋长加迪·艾森科特（Gadi Eisenkot）宣布，他已准备好组建新政府，此举可能结束本雅明·内塔尼亚胡（Benjamin Netanyahu）总理对权力的掌控。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Eisenkot informed Israeli President Isaac Herzog on Sunday that he had succeeded in forming a government after weeks of coalition bargaining among right-wing, left-wing and religious parties.",
-          "zh": "艾森科特周日告知以色列总统伊萨克·赫尔佐格，经过右翼、左翼和宗教政党数周的联合谈判，他已成功组建政府。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Eisenkot’s new government is pending a crucial vote of confidence in parliament, the Knesset.",
-          "zh": "艾森科特的新政府正在等待议会（以色列议会）进行一次至关重要的信任投票。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Gadi",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Gadi Eisenkot announces new Israeli government",
-          "exZh": "加迪·艾森科特宣布以色列新政府成立",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Eisenkot",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Gadi Eisenkot announces new Israeli government",
-          "exZh": "加迪·艾森科特宣布以色列新政府成立",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "announces",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Gadi Eisenkot announces new Israeli government",
-          "exZh": "加迪·艾森科特宣布以色列新政府成立",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Israeli",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Gadi Eisenkot announces new Israeli government",
-          "exZh": "加迪·艾森科特宣布以色列新政府成立",
+          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
+          "exZh": "Vance：Jensen Huang未受到联邦调查",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
