@@ -1,41 +1,127 @@
 {
-  "updated_at": "2026-12-08T07:40:35.070430+00:00",
+  "updated_at": "2026-12-09T06:44:25.008884+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-LuRjJYCKVIo",
-      "title": "Can a £20m project protect a village from the sea? | BBC News",
-      "titleZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
-      "level": "B2",
+      "id": "video-xF4UtTmZsAE",
+      "title": "What AOC's Senate run could mean for her political future. #BBCNews",
+      "titleZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "minutes": 5,
-      "summary": "Communities across England are under pressure from flooding as the number of properties at risk increases. \n\nAs work starts on a £20m project to protect a Devon village from the sea after winter storms caused widespread damage, BBC analysis reveals the scale of flood risk facing homes and infrastructure nationwide.  \n\nThe Environment Agency says it is protecting more properties than ever and investing £10.5bn, but some say more needs to be done to prevent the “devastating impact” flooding can have on people's lives.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=LuRjJYCKVIo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/LuRjJYCKVIo",
-      "articleUrl": "https://www.youtube.com/watch?v=LuRjJYCKVIo",
+      "videoUrl": "https://www.youtube.com/watch?v=xF4UtTmZsAE",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/xF4UtTmZsAE",
+      "articleUrl": "https://www.youtube.com/watch?v=xF4UtTmZsAE",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Communities across England are under pressure from flooding as the number of properties at risk increases.\n\nAs work starts on a £20m project to protect a Devon village from the sea after winter storms caused widespread damage, BBC analysis reveals the scale of flood risk facing homes and infrastructure nationwide.\n\nThe Environment Agency says it is protecting more properties than ever and investing £10.5bn, but some say more needs to be done to prevent the “devastating impact” flooding can have on people's lives.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "随着面临风险的房产数量增加，英格兰各地的社区正承受着洪水的压力。\n\n在冬季风暴造成大范围破坏后，一项耗资2000万英镑的项目已启动，旨在保护德文郡的一个村庄免受海水侵袭。BBC的分析显示了全国范围内房屋和基础设施面临的洪灾风险的规模。\n\n环境署表示，该机构正在保护比以往任何时候都更多的财产，并投入了105亿英镑，但有人认为，还需要做更多工作，以防止洪灾对人们的生活造成“毁灭性影响”。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "readingText": "What AOC's Senate run could mean for her political future. #BBCNews",
+      "readingTextZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
       "sentences": [
         {
-          "en": "Communities across England are under pressure from flooding as the number of properties at risk increases.",
-          "zh": "随着面临风险的房产数量增加，英格兰各地的社区正承受着洪水的压力。",
+          "en": "What AOC's Senate run could mean for her political future. #BBCNews",
+          "zh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "AOC's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
+          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Senate",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
+          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "mean",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
+          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "political",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
+          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-q7qIODJ9by4",
+      "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
+      "titleZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "summary": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.\n \nShe is seeking to replace Senate Minority Leader Chuck Schumer, who announced over the weekend that he would retire at the end of his term after over 40 years in Congress.\n \nA member of the Democratic Socialists of America, Ocasio-Cortez has emerged as a leader in the party's progressive movement.\n \nShe had been viewed as a potential presidential contender in 2028 but her decision to run for Senate means she will forgo this.\n \nOcasio-Cortez said she would officially launch her Senate campaign next year.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=q7qIODJ9by4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/q7qIODJ9by4",
+      "articleUrl": "https://www.youtube.com/watch?v=q7qIODJ9by4",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.\n\nShe is seeking to replace Senate Minority Leader Chuck Schumer, who announced over the weekend that he would retire at the end of his term after over 40 years in Congress.\n\nA member of the Democratic Socialists of America, Ocasio-Cortez has emerged as a leader in the party's progressive movement.\n\nShe had been viewed as a potential presidential contender in 2028 but her decision to run for Senate means she will forgo this.\n\nOcasio-Cortez said she would officially launch her Senate campaign next year.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "民主党众议员亚历山德·奥卡西奥-科尔特斯（Alexandria Ocasio-Cortez）宣布，她将于2028年竞选纽约州参议员席位。\n\n她正寻求接替参议院少数党领袖查克·舒默的职位，后者于上周末宣布，在国会任职超过40年后，他将在任期结束时退休。\n\n奥卡西奥-科尔特斯是美国民主社会主义党的一员，已成为该党进步运动的领袖。\n\n她曾被视为2028年总统选举的潜在候选人，但她决定竞选参议员，这意味着她将放弃这一机会。\n\n奥卡西奥-科尔特斯表示，她将于明年正式启动参议院竞选活动。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.",
+          "zh": "民主党众议员亚历山德·奥卡西奥-科尔特斯（Alexandria Ocasio-Cortez）宣布，她将于2028年竞选纽约州参议员席位。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "As work starts on a £20m project to protect a Devon village from the sea after winter storms caused widespread damage, BBC analysis reveals the scale of flood risk facing homes and infrastructure nationwide.",
-          "zh": "在冬季风暴造成大范围破坏后，一项耗资2000万英镑的项目已启动，旨在保护德文郡的一个村庄免受海水侵袭。BBC的分析显示了全国范围内房屋和基础设施面临的洪灾风险的规模。",
+          "en": "She is seeking to replace Senate Minority Leader Chuck Schumer, who announced over the weekend that he would retire at the end of his term after over 40 years in Congress.",
+          "zh": "她正寻求接替参议院少数党领袖查克·舒默的职位，后者于上周末宣布，在国会任职超过40年后，他将在任期结束时退休。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The Environment Agency says it is protecting more properties than ever and investing £10.5bn, but some say more needs to be done to prevent the “devastating impact” flooding can have on people's lives.",
-          "zh": "环境署表示，该机构正在保护比以往任何时候都更多的财产，并投入了105亿英镑，但有人认为，还需要做更多工作，以防止洪灾对人们的生活造成“毁灭性影响”。",
+          "en": "A member of the Democratic Socialists of America, Ocasio-Cortez has emerged as a leader in the party's progressive movement.",
+          "zh": "奥卡西奥-科尔特斯是美国民主社会主义党的一员，已成为该党进步运动的领袖。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "She had been viewed as a potential presidential contender in 2028 but her decision to run for Senate means she will forgo this.",
+          "zh": "她曾被视为2028年总统选举的潜在候选人，但她决定竞选参议员，这意味着她将放弃这一机会。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Ocasio-Cortez said she would officially launch her Senate campaign next year.",
+          "zh": "奥卡西奥-科尔特斯表示，她将于明年正式启动参议院竞选活动。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -46,39 +132,39 @@
       ],
       "vocab": [
         {
-          "word": "project",
+          "word": "Alexandria",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can a £20m project protect a village from the sea? | BBC News",
-          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
+          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
+          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "protect",
+          "word": "Ocasio",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can a £20m project protect a village from the sea? | BBC News",
-          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
+          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
+          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "village",
+          "word": "Cortez",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can a £20m project protect a village from the sea? | BBC News",
-          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
+          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
+          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "News",
+          "word": "Senate",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can a £20m project protect a village from the sea? | BBC News",
-          "exZh": "一个2000万英镑的项目能否保护一个村庄免受海水侵袭？| BBC新闻",
+          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
+          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -94,206 +180,74 @@
       ]
     },
     {
-      "id": "video-M2Jvo-S5Wjc",
-      "title": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-      "titleZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
-      "level": "B1",
+      "id": "video-i9IvUhJCE-g",
+      "title": "Far right take power in German state for first time since Nazi era | BBC News",
+      "titleZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
+      "level": "C1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
       "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War.\n\nUlrich Siegmund was sworn in as state premier after winning 44 votes, securing the support of five MPs outside his party.\n\nChancellor Friedrich Merz warned of a \"profound turning-point\".  He said in a statement that many were now worried, and some even frightened by the result. He promised Germans that \"our country is strong, our liberal democracy is strong\".\n\nMainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.\n\nAfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republic\" and said it was a staging post in the party’s ambition to form a national government. \n\nThe national leader of the centre-left Social Democrats, Lars Klingbeil, urged people to fight for their democracy: \"This party will not shrink from right-wing extremists!\"\n\nFor Merz's own Christian Democrats (CDU) the result came as a shock, because of suspicion that some of their local lawmakers in Saxony-Anhalt had voted for Siegmund.\n\nGreen Party leader Felix Banaszak said it was a dark day for democracy and it had to be assumed that CDU votes \"have helped bring a right-wing extremist into office\".\n\nReeta Chakrabarti presents BBC News at Ten reporting by Jessica Parker in Saxony-Anhalt. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=M2Jvo-S5Wjc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/M2Jvo-S5Wjc",
-      "articleUrl": "https://www.youtube.com/watch?v=M2Jvo-S5Wjc",
+      "videoUrl": "https://www.youtube.com/watch?v=i9IvUhJCE-g",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/i9IvUhJCE-g",
+      "articleUrl": "https://www.youtube.com/watch?v=i9IvUhJCE-g",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-      "readingTextZh": "今年金球奖提名名单中的意外与惊喜。#BBC新闻",
+      "readingText": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War.\n\nUlrich Siegmund was sworn in as state premier after winning 44 votes, securing the support of five MPs outside his party.\n\nChancellor Friedrich Merz warned of a \"profound turning-point\".\n\nHe said in a statement that many were now worried, and some even frightened by the result.\n\nHe promised Germans that \"our country is strong, our liberal democracy is strong\".\n\nMainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.\n\nAfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republic\" and said it was a staging post in the party’s ambition to form a national government.\n\nThe national leader of the centre-left Social Democrats, Lars Klingbeil, urged people to fight for their democracy: \"This party will not shrink from right-wing extremists!\"\n\nFor Merz's own Christian Democrats (CDU) the result came as a shock, because of suspicion that some of their local lawmakers in Saxony-Anhalt had voted for Siegmund.\n\nGreen Party leader Felix Banaszak said it was a dark day for democracy and it had to be assumed that CDU votes \"have helped bring a right-wing extremist into office\".\n\nReeta Chakrabarti presents BBC News at Ten reporting by Jessica Parker in Saxony-Anhalt.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "德国极右翼政党德国另类选择党（AfD）在东部联邦州萨克森-安哈尔特州掌权，这是自第二次世界大战以来极右翼政党首次赢得对州政府的控制权。\n\n乌尔里希·齐格蒙德（Ulrich Siegmund）在获得44票后宣誓就任州总理，并获得了其党派之外五名议员的支持。\n\n弗里德里希·默茨（Friedrich Merz）总理警告说，这将是一个“深刻的转折点”。\n\n他在一份声明中表示，现在有很多人感到担忧，甚至有人对结果感到害怕。\n\n他向德国人民承诺：“我们的国家很强大，我们的自由民主制度很强大。”\n\n主流政界人士曾试图阻止德国另类选择党取得胜利，并警告该党是极端主义政党。在投票进行期间，1500多名反德国另类选择党的抗议者聚集在该州首府马格德堡。\n\n德国另类选择党全国领袖艾丽丝·魏德尔（Alice Weidel）称赞这一结果是“萨克森-安哈尔特州和整个联邦共和国的历史性一天”，并表示这是该党组建联邦政府雄心的中转站。\n\n中左翼社会民主党的全国领导人拉尔斯·克林贝伊尔（Lars Klingbeil）敦促人们为自己的民主而战：“本党绝不会向右翼极端分子退缩！”\n\n对于默茨所在的基民盟来说，这一结果令人震惊，因为有人怀疑他们的一些萨克森-安哈尔特州地方议员投票支持了齐格蒙德。\n\n绿党领袖Felix Banaszak表示，这是民主的黑暗一天，必须承认基民盟的选票“帮助右翼极端分子上台”。\n\nReeta Chakrabarti主持BBC十点新闻，报道由Jessica Parker在萨克森-安哈尔特州发回。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-          "zh": "今年金球奖提名名单中的意外与惊喜。#BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Snubs",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "surprises",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "year's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Golden",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
-          "exZh": "今年金球奖提名名单中的冷落与惊喜。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-MOOVyP9d5eY",
-      "title": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-      "titleZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-08",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=MOOVyP9d5eY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/MOOVyP9d5eY",
-      "articleUrl": "https://www.youtube.com/watch?v=MOOVyP9d5eY",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-      "readingTextZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-      "sentences": [
-        {
-          "en": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-          "zh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Florence",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Pugh",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "working",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Patrick",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set. #BBCNews",
-          "exZh": "佛洛伦斯·皮尤谈到在《复仇者联盟：末日》片场与帕特里克·斯图尔特爵士合作的感受。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Ke2Pm1Q28W8",
-      "title": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
-      "titleZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
-      "level": "B2",
-      "category": "SCIENCE",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-07",
-      "minutes": 5,
-      "summary": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.  Local authorities have declared many sites disaster areas, with families homes under water.\n\nCoastal areas have been hit hardest.  There are fears of disease and renewed mass hunger, with many facing desperate conditions. \n\nThe BBC, along with other international news organisations, is prevented by the Israeli government from reporting independently from Gaza.  \n\nReeta Chakrabarti presents BBC News at Ten reporting by Lucy Williamson in Jerusalem, with the help of freelance journalists in Gaza. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Ke2Pm1Q28W8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ke2Pm1Q28W8",
-      "articleUrl": "https://www.youtube.com/watch?v=Ke2Pm1Q28W8",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.\n\nLocal authorities have declared many sites disaster areas, with families homes under water.\n\nCoastal areas have been hit hardest.\n\nThere are fears of disease and renewed mass hunger, with many facing desperate conditions.\n\nThe BBC, along with other international news organisations, is prevented by the Israeli government from reporting independently from Gaza.\n\nReeta Chakrabarti presents BBC News at Ten reporting by Lucy Williamson in Jerusalem, with the help of freelance journalists in Gaza.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "加沙的恶劣天气和洪灾淹没了流离失所者营地中的十多万顶帐篷。\n\n当地政府已宣布许多地区为灾区，许多家庭的房屋被淹没。\n\n沿海地区受灾最重。\n\n人们担心疾病和大规模饥荒卷土重来，许多人正面临绝望的处境。\n\n以色列政府阻止英国广播公司（BBC）及其他国际新闻机构从加沙独立报道。\n\nReeta Chakrabarti主持BBC《十点新闻》，报道由Lucy Williamson在耶路撒冷完成，并得到了加沙地带自由记者的协助。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.",
-          "zh": "加沙的恶劣天气和洪灾淹没了流离失所者营地中的十多万顶帐篷。",
+          "en": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War.",
+          "zh": "德国极右翼政党德国另类选择党（AfD）在东部联邦州萨克森-安哈尔特州掌权，这是自第二次世界大战以来极右翼政党首次赢得对州政府的控制权。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Local authorities have declared many sites disaster areas, with families homes under water.",
-          "zh": "当地政府已宣布许多地区为灾区，许多家庭的房屋被淹没。",
+          "en": "Ulrich Siegmund was sworn in as state premier after winning 44 votes, securing the support of five MPs outside his party.",
+          "zh": "乌尔里希·齐格蒙德（Ulrich Siegmund）在获得44票后宣誓就任州总理，并获得了其党派之外五名议员的支持。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Coastal areas have been hit hardest.",
-          "zh": "沿海地区受灾最重。",
+          "en": "Chancellor Friedrich Merz warned of a \"profound turning-point\".",
+          "zh": "弗里德里希·默茨（Friedrich Merz）总理警告说，这将是一个“深刻的转折点”。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "There are fears of disease and renewed mass hunger, with many facing desperate conditions.",
-          "zh": "人们担心疾病和大规模饥荒卷土重来，许多人正面临绝望的处境。",
+          "en": "He said in a statement that many were now worried, and some even frightened by the result.",
+          "zh": "他在一份声明中表示，现在有很多人感到担忧，甚至有人对结果感到害怕。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The BBC, along with other international news organisations, is prevented by the Israeli government from reporting independently from Gaza.",
-          "zh": "以色列政府阻止英国广播公司（BBC）及其他国际新闻机构从加沙独立报道。",
+          "en": "He promised Germans that \"our country is strong, our liberal democracy is strong\".",
+          "zh": "他向德国人民承诺：“我们的国家很强大，我们的自由民主制度很强大。”",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Reeta Chakrabarti presents BBC News at Ten reporting by Lucy Williamson in Jerusalem, with the help of freelance journalists in Gaza.",
-          "zh": "Reeta Chakrabarti主持BBC《十点新闻》，报道由Lucy Williamson在耶路撒冷完成，并得到了加沙地带自由记者的协助。",
+          "en": "Mainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.",
+          "zh": "主流政界人士曾试图阻止德国另类选择党取得胜利，并警告该党是极端主义政党。在投票进行期间，1500多名反德国另类选择党的抗议者聚集在该州首府马格德堡。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "AfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republic\" and said it was a staging post in the party’s ambition to form a national government.",
+          "zh": "德国另类选择党全国领袖艾丽丝·魏德尔（Alice Weidel）称赞这一结果是“萨克森-安哈尔特州和整个联邦共和国的历史性一天”，并表示这是该党组建联邦政府雄心的中转站。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The national leader of the centre-left Social Democrats, Lars Klingbeil, urged people to fight for their democracy: \"This party will not shrink from right-wing extremists!\"\n\nFor Merz's own Christian Democrats (CDU) the result came as a shock, because of suspicion that some of their local lawmakers in Saxony-Anhalt had voted for Siegmund.",
+          "zh": "中左翼社会民主党的全国领导人拉尔斯·克林贝伊尔（Lars Klingbeil）敦促人们为自己的民主而战：“本党绝不会向右翼极端分子退缩！”\n\n对于默茨所在的基民盟来说，这一结果令人震惊，因为有人怀疑他们的一些萨克森-安哈尔特州地方议员投票支持了齐格蒙德。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Green Party leader Felix Banaszak said it was a dark day for democracy and it had to be assumed that CDU votes \"have helped bring a right-wing extremist into office\".",
+          "zh": "绿党领袖Felix Banaszak表示，这是民主的黑暗一天，必须承认基民盟的选票“帮助右翼极端分子上台”。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Reeta Chakrabarti presents BBC News at Ten reporting by Jessica Parker in Saxony-Anhalt.",
+          "zh": "Reeta Chakrabarti主持BBC十点新闻，报道由Jessica Parker在萨克森-安哈尔特州发回。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -304,39 +258,39 @@
       ],
       "vocab": [
         {
-          "word": "Disaster",
+          "word": "right",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
-          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
+          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
+          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "areas",
+          "word": "take",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
-          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
+          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
+          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "declared",
+          "word": "power",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
-          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
+          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
+          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Gaza",
+          "word": "German",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans | BBC News",
-          "exZh": "加沙宣布灾区，洪水影响数千名流离失所的巴勒斯坦人 | BBC新闻",
+          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
+          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -352,143 +306,92 @@
       ]
     },
     {
-      "id": "video-esPHZAojZmk",
-      "title": "Boat catches fire and explodes",
-      "titleZh": "船只着火并爆炸",
-      "level": "A2",
+      "id": "video-_GMBu78IVIQ",
+      "title": "The UK social media ban: will it actually work? | BBC Newscast",
+      "titleZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
+      "level": "B1",
       "category": "WORLD",
-      "source": "CNN · Official Video",
+      "source": "BBC News · Official Video",
       "date": "2026-12-08",
       "minutes": 5,
-      "summary": "Surveillance video shows the moment a small boat caught fire and exploded in Massachusetts after crashing ashore during a storm and getting saltwater in the lithium-ion batteries used to power the vessel.",
+      "summary": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year. Lisa Nandy outlined to parliament which platforms would be affected and what further restrictions they are planning. \n\nSo, how will the ban be enforced and what role will the tech companies have? \n\nAdam is joined by fellow former Newsround presenter, Ricky Boleto and Newsbeat presenter, Jordan Kenny, who have been looking at the key questions.\n\nPlus Alex Forsyth looks at the political reaction to the ban and the challenges the government might still face in bringing it in.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=esPHZAojZmk",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/esPHZAojZmk",
-      "articleUrl": "https://www.youtube.com/watch?v=esPHZAojZmk",
+      "videoUrl": "https://www.youtube.com/watch?v=_GMBu78IVIQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/_GMBu78IVIQ",
+      "articleUrl": "https://www.youtube.com/watch?v=_GMBu78IVIQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Surveillance video shows the moment a small boat caught fire and exploded in Massachusetts after crashing ashore during a storm and getting saltwater in the lithium-ion batteries used to power the vessel.",
-      "readingTextZh": "监控录像显示，一艘小船在马萨诸塞州遭遇风暴并撞上岸后，用于为船只提供动力的锂离子电池进水，导致小船起火并爆炸。",
+      "readingText": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year.\n\nLisa Nandy outlined to parliament which platforms would be affected and what further restrictions they are planning.\n\nSo, how will the ban be enforced and what role will the tech companies have?\n\nAdam is joined by fellow former Newsround presenter, Ricky Boleto and Newsbeat presenter, Jordan Kenny, who have been looking at the key questions.\n\nPlus Alex Forsyth looks at the political reaction to the ban and the challenges the government might still face in bringing it in.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "今天，文化大臣确认，从明年5月起，将禁止16岁以下未成年人使用社交媒体应用程序。\n\n丽莎·南迪向议会概述了哪些平台将受到影响，以及他们计划采取哪些进一步的限制措施。\n\n那么，这项禁令将如何实施，科技公司将扮演什么角色？\n\nAdam的搭档是前《新闻快报》（Newsround）主播Ricky Boleto和《新闻速递》（Newsbeat）主播Jordan Kenny，他们一直在关注这些关键问题。\n\n此外，Alex Forsyth还将分析对该禁令的政治反应，以及政府在实施该禁令的过程中可能仍将面临的挑战。\n\n如需了解最新消息，请下载BBC News应用或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Surveillance video shows the moment a small boat caught fire and exploded in Massachusetts after crashing ashore during a storm and getting saltwater in the lithium-ion batteries used to power the vessel.",
-          "zh": "监控录像显示，一艘小船在马萨诸塞州遭遇风暴并撞上岸后，用于为船只提供动力的锂离子电池进水，导致小船起火并爆炸。",
+          "en": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year.",
+          "zh": "今天，文化大臣确认，从明年5月起，将禁止16岁以下未成年人使用社交媒体应用程序。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Lisa Nandy outlined to parliament which platforms would be affected and what further restrictions they are planning.",
+          "zh": "丽莎·南迪向议会概述了哪些平台将受到影响，以及他们计划采取哪些进一步的限制措施。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "So, how will the ban be enforced and what role will the tech companies have?",
+          "zh": "那么，这项禁令将如何实施，科技公司将扮演什么角色？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Adam is joined by fellow former Newsround presenter, Ricky Boleto and Newsbeat presenter, Jordan Kenny, who have been looking at the key questions.",
+          "zh": "Adam的搭档是前《新闻快报》（Newsround）主播Ricky Boleto和《新闻速递》（Newsbeat）主播Jordan Kenny，他们一直在关注这些关键问题。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Plus Alex Forsyth looks at the political reaction to the ban and the challenges the government might still face in bringing it in.",
+          "zh": "此外，Alex Forsyth还将分析对该禁令的政治反应，以及政府在实施该禁令的过程中可能仍将面临的挑战。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新消息，请下载BBC News应用或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Boat",
+          "word": "social",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boat catches fire and explodes",
-          "exZh": "船只着火并爆炸",
+          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
+          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "catches",
+          "word": "media",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boat catches fire and explodes",
-          "exZh": "船只着火并爆炸",
+          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
+          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "fire",
+          "word": "actually",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boat catches fire and explodes",
-          "exZh": "船只着火并爆炸",
+          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
+          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "explodes",
+          "word": "work",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boat catches fire and explodes",
-          "exZh": "船只着火并爆炸",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Qw7qBXXc_mY",
-      "title": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-      "titleZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-08",
-      "minutes": 5,
-      "summary": "Attorney Jennifer Wu tells CNN's Kaitlan Collins that the family of slain Brooklyn chef Liang Jie Cai has yet to inform his mother of his brutal killing.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Qw7qBXXc_mY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Qw7qBXXc_mY",
-      "articleUrl": "https://www.youtube.com/watch?v=Qw7qBXXc_mY",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Attorney Jennifer Wu tells CNN's Kaitlan Collins that the family of slain Brooklyn chef Liang Jie Cai has yet to inform his mother of his brutal killing.",
-      "readingTextZh": "律师Jennifer Wu告诉CNN记者Kaitlan Collins，遇害的布鲁克林厨师梁杰蔡的家人尚未将他惨遭杀害的消息告知其母亲。",
-      "sentences": [
-        {
-          "en": "Attorney Jennifer Wu tells CNN's Kaitlan Collins that the family of slain Brooklyn chef Liang Jie Cai has yet to inform his mother of his brutal killing.",
-          "zh": "律师Jennifer Wu告诉CNN记者Kaitlan Collins，遇害的布鲁克林厨师梁杰蔡的家人尚未将他惨遭杀害的消息告知其母亲。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Lawyer",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "mother",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "chef",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "killed",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-          "exZh": "律师称，在纽约遇害厨师的母亲尚未被告知其死亡消息",
+          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
+          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -504,153 +407,310 @@
       ]
     },
     {
-      "id": "video-8etbYb_z8bc",
-      "title": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
-      "titleZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-08",
-      "minutes": 5,
-      "summary": "Under New York law, the three juvenile suspects involved in the killing of Brooklyn chef Liang Jie Cai face vastly different legal outcomes. CNN’s Elie Honig breaks it down with Kaitlan Collins.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=8etbYb_z8bc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/8etbYb_z8bc",
-      "articleUrl": "https://www.youtube.com/watch?v=8etbYb_z8bc",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Under New York law, the three juvenile suspects involved in the killing of Brooklyn chef Liang Jie Cai face vastly different legal outcomes.\n\nCNN’s Elie Honig breaks it down with Kaitlan Collins.",
-      "readingTextZh": "根据纽约州法律，涉嫌杀害布鲁克林厨师梁杰才的三名未成年嫌疑人将面临截然不同的法律后果。\n\nCNN的Elie Honig与Kaitlan Collins一起对此进行详细解读。",
-      "sentences": [
-        {
-          "en": "Under New York law, the three juvenile suspects involved in the killing of Brooklyn chef Liang Jie Cai face vastly different legal outcomes.",
-          "zh": "根据纽约州法律，涉嫌杀害布鲁克林厨师梁杰才的三名未成年嫌疑人将面临截然不同的法律后果。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Elie Honig breaks it down with Kaitlan Collins.",
-          "zh": "CNN的Elie Honig与Kaitlan Collins一起对此进行详细解读。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Alleged",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
-          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "fatal",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
-          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "attacker",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
-          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "chef",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
-          "exZh": "涉嫌袭击纽约厨师致死的嫌犯可能仅面临18个月的监禁",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-wLkFrsSsDbc",
-      "title": "Vance: Jensen Huang Is Not Under Federal Investigation",
-      "titleZh": "Vance：Jensen Huang未受到联邦调查",
+      "id": "video-d4TxBvXpd58",
+      "title": "Trump’s combative communications director to leave White House",
+      "titleZh": "特朗普的强硬派传播事务主任将离开白宫",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "minutes": 5,
-      "summary": "Despite what the world now knows, from the chips to the claims, how are the feds still not looking into the Nvidia CEO? Plus, backlash as Donald Trump uses money from a TikTok settlement on child privacy to fund his pet projects.",
+      "summary": "Steven Cheung has announced plans to leave his role as White House communications director at the start of the new year. Known for his combative nature, the Trump loyalist has been Trump's communications director since the start of his second term.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=wLkFrsSsDbc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/wLkFrsSsDbc",
-      "articleUrl": "https://www.youtube.com/watch?v=wLkFrsSsDbc",
+      "videoUrl": "https://www.youtube.com/watch?v=d4TxBvXpd58",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/d4TxBvXpd58",
+      "articleUrl": "https://www.youtube.com/watch?v=d4TxBvXpd58",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Despite what the world now knows, from the chips to the claims, how are the feds still not looking into the Nvidia CEO?\n\nPlus, backlash as Donald Trump uses money from a TikTok settlement on child privacy to fund his pet projects.",
-      "readingTextZh": "尽管全世界现在都知道了，从芯片到各种说法，为什么联邦政府仍然没有对英伟达的首席执行官展开调查？\n\n此外，唐纳德·特朗普利用TikTok就儿童隐私问题达成的和解款项来资助他的宠爱项目，也引发了强烈反弹。",
+      "readingText": "Steven Cheung has announced plans to leave his role as White House communications director at the start of the new year.\n\nKnown for his combative nature, the Trump loyalist has been Trump's communications director since the start of his second term.",
+      "readingTextZh": "史蒂文·张（Steven Cheung）已宣布计划在新年来临时辞去白宫传播总监的职务。\n\n这位以好斗著称的特朗普忠臣自特朗普第二任期开始以来一直担任其传播总监。",
       "sentences": [
         {
-          "en": "Despite what the world now knows, from the chips to the claims, how are the feds still not looking into the Nvidia CEO?",
-          "zh": "尽管全世界现在都知道了，从芯片到各种说法，为什么联邦政府仍然没有对英伟达的首席执行官展开调查？",
+          "en": "Steven Cheung has announced plans to leave his role as White House communications director at the start of the new year.",
+          "zh": "史蒂文·张（Steven Cheung）已宣布计划在新年来临时辞去白宫传播总监的职务。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Plus, backlash as Donald Trump uses money from a TikTok settlement on child privacy to fund his pet projects.",
-          "zh": "此外，唐纳德·特朗普利用TikTok就儿童隐私问题达成的和解款项来资助他的宠爱项目，也引发了强烈反弹。",
+          "en": "Known for his combative nature, the Trump loyalist has been Trump's communications director since the start of his second term.",
+          "zh": "这位以好斗著称的特朗普忠臣自特朗普第二任期开始以来一直担任其传播总监。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Vance",
+          "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
-          "exZh": "Vance：Jensen Huang未受到联邦调查",
+          "ex": "Trump’s combative communications director to leave White House",
+          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Jensen",
+          "word": "combative",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
-          "exZh": "Vance：Jensen Huang未受到联邦调查",
+          "ex": "Trump’s combative communications director to leave White House",
+          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Huang",
+          "word": "communications",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
-          "exZh": "Vance：Jensen Huang未受到联邦调查",
+          "ex": "Trump’s combative communications director to leave White House",
+          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Federal",
+          "word": "director",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Vance: Jensen Huang Is Not Under Federal Investigation",
-          "exZh": "Vance：Jensen Huang未受到联邦调查",
+          "ex": "Trump’s combative communications director to leave White House",
+          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-ho-5ryC0sAw",
+      "title": "Mamdani rejects 3 arguments against taxing the rich",
+      "titleZh": "Mamdani驳斥了3条反对向富人征税的论点",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "summary": "New York City Mayor Zohran Mamdani argues that higher taxes won’t drive wealthy residents away, that affordable childcare and transit can help businesses, and that decades of federal tax cuts undercut the claim that top earners already pay too much.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=ho-5ryC0sAw",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ho-5ryC0sAw",
+      "articleUrl": "https://www.youtube.com/watch?v=ho-5ryC0sAw",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "New York City Mayor Zohran Mamdani argues that higher taxes won’t drive wealthy residents away, that affordable childcare and transit can help businesses, and that decades of federal tax cuts undercut the claim that top earners already pay too much.",
+      "readingTextZh": "纽约市市长佐兰·马姆达尼（Zohran Mamdani）认为，提高税率不会将富裕居民赶走，负担得起的托儿和交通服务可以帮助企业，而数十年来联邦政府的减税措施削弱了高收入者已经缴纳过多税款的说法。",
+      "sentences": [
+        {
+          "en": "New York City Mayor Zohran Mamdani argues that higher taxes won’t drive wealthy residents away, that affordable childcare and transit can help businesses, and that decades of federal tax cuts undercut the claim that top earners already pay too much.",
+          "zh": "纽约市市长佐兰·马姆达尼（Zohran Mamdani）认为，提高税率不会将富裕居民赶走，负担得起的托儿和交通服务可以帮助企业，而数十年来联邦政府的减税措施削弱了高收入者已经缴纳过多税款的说法。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Mamdani",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Mamdani rejects 3 arguments against taxing the rich",
+          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "rejects",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Mamdani rejects 3 arguments against taxing the rich",
+          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "arguments",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Mamdani rejects 3 arguments against taxing the rich",
+          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "taxing",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Mamdani rejects 3 arguments against taxing the rich",
+          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-J9bwzJPVU34",
+      "title": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
+      "titleZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "summary": "The Nvidia scandal mushrooms as we learn about Megaspeed’s ties to the Chinese and the pressure is mounting on Jensen Huang. Plus, Microsoft now says AI is slipping beyond human control and that big tech can’t keep us safe anymore.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=J9bwzJPVU34",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/J9bwzJPVU34",
+      "articleUrl": "https://www.youtube.com/watch?v=J9bwzJPVU34",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "The Nvidia scandal mushrooms as we learn about Megaspeed’s ties to the Chinese and the pressure is mounting on Jensen Huang.\n\nPlus, Microsoft now says AI is slipping beyond human control and that big tech can’t keep us safe anymore.",
+      "readingTextZh": "随着我们了解到Megaspeed与中国的关系，Nvidia丑闻愈演愈烈，Jensen Huang面临的压力也越来越大。\n\n此外，微软现在表示，人工智能正在滑向超出人类控制的境地，大型科技公司已无法再保障我们的安全。",
+      "sentences": [
+        {
+          "en": "The Nvidia scandal mushrooms as we learn about Megaspeed’s ties to the Chinese and the pressure is mounting on Jensen Huang.",
+          "zh": "随着我们了解到Megaspeed与中国的关系，Nvidia丑闻愈演愈烈，Jensen Huang面临的压力也越来越大。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Plus, Microsoft now says AI is slipping beyond human control and that big tech can’t keep us safe anymore.",
+          "zh": "此外，微软现在表示，人工智能正在滑向超出人类控制的境地，大型科技公司已无法再保障我们的安全。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Indictment",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
+          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Outlines",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
+          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Plot",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
+          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Nvidia",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
+          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-X8FHhnFZrZE",
+      "title": "What Pelosi's farewell means for a changing Congress",
+      "titleZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "summary": "House Speaker Emerita Nancy Pelosi is leaving a Congress that has experienced much change since she was first elected nearly four decades ago. CNN's Manu Raju reports.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=X8FHhnFZrZE",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/X8FHhnFZrZE",
+      "articleUrl": "https://www.youtube.com/watch?v=X8FHhnFZrZE",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "House Speaker Emerita Nancy Pelosi is leaving a Congress that has experienced much change since she was first elected nearly four decades ago.\n\nCNN's Manu Raju reports.",
+      "readingTextZh": "众议院前议长南希·佩洛西即将离开国会，而自她近四十年前首次当选以来，国会已经历了许多变化。\n\nCNN的Manu Raju报道。",
+      "sentences": [
+        {
+          "en": "House Speaker Emerita Nancy Pelosi is leaving a Congress that has experienced much change since she was first elected nearly four decades ago.",
+          "zh": "众议院前议长南希·佩洛西即将离开国会，而自她近四十年前首次当选以来，国会已经历了许多变化。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN's Manu Raju reports.",
+          "zh": "CNN的Manu Raju报道。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Pelosi's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What Pelosi's farewell means for a changing Congress",
+          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "farewell",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What Pelosi's farewell means for a changing Congress",
+          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "means",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What Pelosi's farewell means for a changing Congress",
+          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "changing",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What Pelosi's farewell means for a changing Congress",
+          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
