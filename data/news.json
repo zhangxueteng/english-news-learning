@@ -1,626 +1,147 @@
 {
-  "updated_at": "2026-12-09T06:44:25.008884+00:00",
+  "updated_at": "2026-12-10T10:22:53.079081+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-xF4UtTmZsAE",
-      "title": "What AOC's Senate run could mean for her political future. #BBCNews",
-      "titleZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+      "id": "video-e5QanwF4-fM",
+      "title": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-10",
+      "minutes": 5,
+      "summary": "Police say artificial intelligence is fighting crime and saving thousands of working hours.\n \nWhen investigators in Bedfordshire faced a mountain of data linked to a gang of ATM fraudsters, they used AI to comb through their mobile phones.\n \nThe same system is also being used to identify people who could be at risk of domestic abuse.\n \nBut how much should we trust police, and the software company that designed the platform, with our data and such a powerful tool?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=e5QanwF4-fM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/e5QanwF4-fM",
+      "articleUrl": "https://www.youtube.com/watch?v=e5QanwF4-fM",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Police say artificial intelligence is fighting crime and saving thousands of working hours.\n\nWhen investigators in Bedfordshire faced a mountain of data linked to a gang of ATM fraudsters, they used AI to comb through their mobile phones.\n\nThe same system is also being used to identify people who could be at risk of domestic abuse.\n\nBut how much should we trust police, and the software company that designed the platform, with our data and such a powerful tool?\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Police say artificial intelligence is fighting crime and saving thousands of working hours.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "When investigators in Bedfordshire faced a mountain of data linked to a gang of ATM fraudsters, they used AI to comb through their mobile phones.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The same system is also being used to identify people who could be at risk of domestic abuse.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "But how much should we trust police, and the software company that designed the platform, with our data and such a powerful tool?",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Police",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "hunting",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "evidence",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "protecting",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-ii5BtZKZUHs",
+      "title": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=xF4UtTmZsAE",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/xF4UtTmZsAE",
-      "articleUrl": "https://www.youtube.com/watch?v=xF4UtTmZsAE",
+      "videoUrl": "https://www.youtube.com/watch?v=ii5BtZKZUHs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ii5BtZKZUHs",
+      "articleUrl": "https://www.youtube.com/watch?v=ii5BtZKZUHs",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "What AOC's Senate run could mean for her political future. #BBCNews",
-      "readingTextZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+      "readingText": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "What AOC's Senate run could mean for her political future. #BBCNews",
-          "zh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "en": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "AOC's",
+          "word": "Jensen",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
-          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
+          "ex": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Senate",
+          "word": "Huang",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
-          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "mean",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
-          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "political",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What AOC's Senate run could mean for her political future. #BBCNews",
-          "exZh": "AOC竞选参议员可能对她的政治前途有何影响。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-q7qIODJ9by4",
-      "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
-      "titleZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-09",
-      "minutes": 5,
-      "summary": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.\n \nShe is seeking to replace Senate Minority Leader Chuck Schumer, who announced over the weekend that he would retire at the end of his term after over 40 years in Congress.\n \nA member of the Democratic Socialists of America, Ocasio-Cortez has emerged as a leader in the party's progressive movement.\n \nShe had been viewed as a potential presidential contender in 2028 but her decision to run for Senate means she will forgo this.\n \nOcasio-Cortez said she would officially launch her Senate campaign next year.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=q7qIODJ9by4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/q7qIODJ9by4",
-      "articleUrl": "https://www.youtube.com/watch?v=q7qIODJ9by4",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.\n\nShe is seeking to replace Senate Minority Leader Chuck Schumer, who announced over the weekend that he would retire at the end of his term after over 40 years in Congress.\n\nA member of the Democratic Socialists of America, Ocasio-Cortez has emerged as a leader in the party's progressive movement.\n\nShe had been viewed as a potential presidential contender in 2028 but her decision to run for Senate means she will forgo this.\n\nOcasio-Cortez said she would officially launch her Senate campaign next year.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "民主党众议员亚历山德·奥卡西奥-科尔特斯（Alexandria Ocasio-Cortez）宣布，她将于2028年竞选纽约州参议员席位。\n\n她正寻求接替参议院少数党领袖查克·舒默的职位，后者于上周末宣布，在国会任职超过40年后，他将在任期结束时退休。\n\n奥卡西奥-科尔特斯是美国民主社会主义党的一员，已成为该党进步运动的领袖。\n\n她曾被视为2028年总统选举的潜在候选人，但她决定竞选参议员，这意味着她将放弃这一机会。\n\n奥卡西奥-科尔特斯表示，她将于明年正式启动参议院竞选活动。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028.",
-          "zh": "民主党众议员亚历山德·奥卡西奥-科尔特斯（Alexandria Ocasio-Cortez）宣布，她将于2028年竞选纽约州参议员席位。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "She is seeking to replace Senate Minority Leader Chuck Schumer, who announced over the weekend that he would retire at the end of his term after over 40 years in Congress.",
-          "zh": "她正寻求接替参议院少数党领袖查克·舒默的职位，后者于上周末宣布，在国会任职超过40年后，他将在任期结束时退休。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "A member of the Democratic Socialists of America, Ocasio-Cortez has emerged as a leader in the party's progressive movement.",
-          "zh": "奥卡西奥-科尔特斯是美国民主社会主义党的一员，已成为该党进步运动的领袖。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "She had been viewed as a potential presidential contender in 2028 but her decision to run for Senate means she will forgo this.",
-          "zh": "她曾被视为2028年总统选举的潜在候选人，但她决定竞选参议员，这意味着她将放弃这一机会。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Ocasio-Cortez said she would officially launch her Senate campaign next year.",
-          "zh": "奥卡西奥-科尔特斯表示，她将于明年正式启动参议院竞选活动。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Alexandria",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
-          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Ocasio",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
-          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Cortez",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
-          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Senate",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Alexandria Ocasio-Cortez to run for US Senate in 2028 | BBC News",
-          "exZh": "亚历山德里亚·奥卡西奥-科尔特斯将于2028年竞选美国参议员 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-i9IvUhJCE-g",
-      "title": "Far right take power in German state for first time since Nazi era | BBC News",
-      "titleZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-08",
-      "minutes": 5,
-      "summary": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War.\n\nUlrich Siegmund was sworn in as state premier after winning 44 votes, securing the support of five MPs outside his party.\n\nChancellor Friedrich Merz warned of a \"profound turning-point\".  He said in a statement that many were now worried, and some even frightened by the result. He promised Germans that \"our country is strong, our liberal democracy is strong\".\n\nMainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.\n\nAfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republic\" and said it was a staging post in the party’s ambition to form a national government. \n\nThe national leader of the centre-left Social Democrats, Lars Klingbeil, urged people to fight for their democracy: \"This party will not shrink from right-wing extremists!\"\n\nFor Merz's own Christian Democrats (CDU) the result came as a shock, because of suspicion that some of their local lawmakers in Saxony-Anhalt had voted for Siegmund.\n\nGreen Party leader Felix Banaszak said it was a dark day for democracy and it had to be assumed that CDU votes \"have helped bring a right-wing extremist into office\".\n\nReeta Chakrabarti presents BBC News at Ten reporting by Jessica Parker in Saxony-Anhalt. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=i9IvUhJCE-g",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/i9IvUhJCE-g",
-      "articleUrl": "https://www.youtube.com/watch?v=i9IvUhJCE-g",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War.\n\nUlrich Siegmund was sworn in as state premier after winning 44 votes, securing the support of five MPs outside his party.\n\nChancellor Friedrich Merz warned of a \"profound turning-point\".\n\nHe said in a statement that many were now worried, and some even frightened by the result.\n\nHe promised Germans that \"our country is strong, our liberal democracy is strong\".\n\nMainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.\n\nAfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republic\" and said it was a staging post in the party’s ambition to form a national government.\n\nThe national leader of the centre-left Social Democrats, Lars Klingbeil, urged people to fight for their democracy: \"This party will not shrink from right-wing extremists!\"\n\nFor Merz's own Christian Democrats (CDU) the result came as a shock, because of suspicion that some of their local lawmakers in Saxony-Anhalt had voted for Siegmund.\n\nGreen Party leader Felix Banaszak said it was a dark day for democracy and it had to be assumed that CDU votes \"have helped bring a right-wing extremist into office\".\n\nReeta Chakrabarti presents BBC News at Ten reporting by Jessica Parker in Saxony-Anhalt.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "德国极右翼政党德国另类选择党（AfD）在东部联邦州萨克森-安哈尔特州掌权，这是自第二次世界大战以来极右翼政党首次赢得对州政府的控制权。\n\n乌尔里希·齐格蒙德（Ulrich Siegmund）在获得44票后宣誓就任州总理，并获得了其党派之外五名议员的支持。\n\n弗里德里希·默茨（Friedrich Merz）总理警告说，这将是一个“深刻的转折点”。\n\n他在一份声明中表示，现在有很多人感到担忧，甚至有人对结果感到害怕。\n\n他向德国人民承诺：“我们的国家很强大，我们的自由民主制度很强大。”\n\n主流政界人士曾试图阻止德国另类选择党取得胜利，并警告该党是极端主义政党。在投票进行期间，1500多名反德国另类选择党的抗议者聚集在该州首府马格德堡。\n\n德国另类选择党全国领袖艾丽丝·魏德尔（Alice Weidel）称赞这一结果是“萨克森-安哈尔特州和整个联邦共和国的历史性一天”，并表示这是该党组建联邦政府雄心的中转站。\n\n中左翼社会民主党的全国领导人拉尔斯·克林贝伊尔（Lars Klingbeil）敦促人们为自己的民主而战：“本党绝不会向右翼极端分子退缩！”\n\n对于默茨所在的基民盟来说，这一结果令人震惊，因为有人怀疑他们的一些萨克森-安哈尔特州地方议员投票支持了齐格蒙德。\n\n绿党领袖Felix Banaszak表示，这是民主的黑暗一天，必须承认基民盟的选票“帮助右翼极端分子上台”。\n\nReeta Chakrabarti主持BBC十点新闻，报道由Jessica Parker在萨克森-安哈尔特州发回。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War.",
-          "zh": "德国极右翼政党德国另类选择党（AfD）在东部联邦州萨克森-安哈尔特州掌权，这是自第二次世界大战以来极右翼政党首次赢得对州政府的控制权。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Ulrich Siegmund was sworn in as state premier after winning 44 votes, securing the support of five MPs outside his party.",
-          "zh": "乌尔里希·齐格蒙德（Ulrich Siegmund）在获得44票后宣誓就任州总理，并获得了其党派之外五名议员的支持。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Chancellor Friedrich Merz warned of a \"profound turning-point\".",
-          "zh": "弗里德里希·默茨（Friedrich Merz）总理警告说，这将是一个“深刻的转折点”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He said in a statement that many were now worried, and some even frightened by the result.",
-          "zh": "他在一份声明中表示，现在有很多人感到担忧，甚至有人对结果感到害怕。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He promised Germans that \"our country is strong, our liberal democracy is strong\".",
-          "zh": "他向德国人民承诺：“我们的国家很强大，我们的自由民主制度很强大。”",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Mainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.",
-          "zh": "主流政界人士曾试图阻止德国另类选择党取得胜利，并警告该党是极端主义政党。在投票进行期间，1500多名反德国另类选择党的抗议者聚集在该州首府马格德堡。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "AfD national leader Alice Weidel hailed the result as a \"historic day for Saxony-Anhalt and the entire Federal Republic\" and said it was a staging post in the party’s ambition to form a national government.",
-          "zh": "德国另类选择党全国领袖艾丽丝·魏德尔（Alice Weidel）称赞这一结果是“萨克森-安哈尔特州和整个联邦共和国的历史性一天”，并表示这是该党组建联邦政府雄心的中转站。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The national leader of the centre-left Social Democrats, Lars Klingbeil, urged people to fight for their democracy: \"This party will not shrink from right-wing extremists!\"\n\nFor Merz's own Christian Democrats (CDU) the result came as a shock, because of suspicion that some of their local lawmakers in Saxony-Anhalt had voted for Siegmund.",
-          "zh": "中左翼社会民主党的全国领导人拉尔斯·克林贝伊尔（Lars Klingbeil）敦促人们为自己的民主而战：“本党绝不会向右翼极端分子退缩！”\n\n对于默茨所在的基民盟来说，这一结果令人震惊，因为有人怀疑他们的一些萨克森-安哈尔特州地方议员投票支持了齐格蒙德。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Green Party leader Felix Banaszak said it was a dark day for democracy and it had to be assumed that CDU votes \"have helped bring a right-wing extremist into office\".",
-          "zh": "绿党领袖Felix Banaszak表示，这是民主的黑暗一天，必须承认基民盟的选票“帮助右翼极端分子上台”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Reeta Chakrabarti presents BBC News at Ten reporting by Jessica Parker in Saxony-Anhalt.",
-          "zh": "Reeta Chakrabarti主持BBC十点新闻，报道由Jessica Parker在萨克森-安哈尔特州发回。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "right",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
-          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "take",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
-          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "power",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
-          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "German",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Far right take power in German state for first time since Nazi era | BBC News",
-          "exZh": "自纳粹时代以来，极右翼首次在德国一个州掌权 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-_GMBu78IVIQ",
-      "title": "The UK social media ban: will it actually work? | BBC Newscast",
-      "titleZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-08",
-      "minutes": 5,
-      "summary": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year. Lisa Nandy outlined to parliament which platforms would be affected and what further restrictions they are planning. \n\nSo, how will the ban be enforced and what role will the tech companies have? \n\nAdam is joined by fellow former Newsround presenter, Ricky Boleto and Newsbeat presenter, Jordan Kenny, who have been looking at the key questions.\n\nPlus Alex Forsyth looks at the political reaction to the ban and the challenges the government might still face in bringing it in.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=_GMBu78IVIQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/_GMBu78IVIQ",
-      "articleUrl": "https://www.youtube.com/watch?v=_GMBu78IVIQ",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year.\n\nLisa Nandy outlined to parliament which platforms would be affected and what further restrictions they are planning.\n\nSo, how will the ban be enforced and what role will the tech companies have?\n\nAdam is joined by fellow former Newsround presenter, Ricky Boleto and Newsbeat presenter, Jordan Kenny, who have been looking at the key questions.\n\nPlus Alex Forsyth looks at the political reaction to the ban and the challenges the government might still face in bringing it in.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "今天，文化大臣确认，从明年5月起，将禁止16岁以下未成年人使用社交媒体应用程序。\n\n丽莎·南迪向议会概述了哪些平台将受到影响，以及他们计划采取哪些进一步的限制措施。\n\n那么，这项禁令将如何实施，科技公司将扮演什么角色？\n\nAdam的搭档是前《新闻快报》（Newsround）主播Ricky Boleto和《新闻速递》（Newsbeat）主播Jordan Kenny，他们一直在关注这些关键问题。\n\n此外，Alex Forsyth还将分析对该禁令的政治反应，以及政府在实施该禁令的过程中可能仍将面临的挑战。\n\n如需了解最新消息，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year.",
-          "zh": "今天，文化大臣确认，从明年5月起，将禁止16岁以下未成年人使用社交媒体应用程序。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Lisa Nandy outlined to parliament which platforms would be affected and what further restrictions they are planning.",
-          "zh": "丽莎·南迪向议会概述了哪些平台将受到影响，以及他们计划采取哪些进一步的限制措施。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "So, how will the ban be enforced and what role will the tech companies have?",
-          "zh": "那么，这项禁令将如何实施，科技公司将扮演什么角色？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Adam is joined by fellow former Newsround presenter, Ricky Boleto and Newsbeat presenter, Jordan Kenny, who have been looking at the key questions.",
-          "zh": "Adam的搭档是前《新闻快报》（Newsround）主播Ricky Boleto和《新闻速递》（Newsbeat）主播Jordan Kenny，他们一直在关注这些关键问题。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Plus Alex Forsyth looks at the political reaction to the ban and the challenges the government might still face in bringing it in.",
-          "zh": "此外，Alex Forsyth还将分析对该禁令的政治反应，以及政府在实施该禁令的过程中可能仍将面临的挑战。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新消息，请下载BBC News应用或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "social",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
-          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "media",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
-          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "actually",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
-          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "work",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The UK social media ban: will it actually work? | BBC Newscast",
-          "exZh": "英国的社交媒体禁令：真的有效吗？| BBC Newscast",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-d4TxBvXpd58",
-      "title": "Trump’s combative communications director to leave White House",
-      "titleZh": "特朗普的强硬派传播事务主任将离开白宫",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-09",
-      "minutes": 5,
-      "summary": "Steven Cheung has announced plans to leave his role as White House communications director at the start of the new year. Known for his combative nature, the Trump loyalist has been Trump's communications director since the start of his second term.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=d4TxBvXpd58",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/d4TxBvXpd58",
-      "articleUrl": "https://www.youtube.com/watch?v=d4TxBvXpd58",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Steven Cheung has announced plans to leave his role as White House communications director at the start of the new year.\n\nKnown for his combative nature, the Trump loyalist has been Trump's communications director since the start of his second term.",
-      "readingTextZh": "史蒂文·张（Steven Cheung）已宣布计划在新年来临时辞去白宫传播总监的职务。\n\n这位以好斗著称的特朗普忠臣自特朗普第二任期开始以来一直担任其传播总监。",
-      "sentences": [
-        {
-          "en": "Steven Cheung has announced plans to leave his role as White House communications director at the start of the new year.",
-          "zh": "史蒂文·张（Steven Cheung）已宣布计划在新年来临时辞去白宫传播总监的职务。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Known for his combative nature, the Trump loyalist has been Trump's communications director since the start of his second term.",
-          "zh": "这位以好斗著称的特朗普忠臣自特朗普第二任期开始以来一直担任其传播总监。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump’s combative communications director to leave White House",
-          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "combative",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump’s combative communications director to leave White House",
-          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "communications",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump’s combative communications director to leave White House",
-          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "director",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump’s combative communications director to leave White House",
-          "exZh": "特朗普的强硬派传播事务主任将离开白宫",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-ho-5ryC0sAw",
-      "title": "Mamdani rejects 3 arguments against taxing the rich",
-      "titleZh": "Mamdani驳斥了3条反对向富人征税的论点",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-09",
-      "minutes": 5,
-      "summary": "New York City Mayor Zohran Mamdani argues that higher taxes won’t drive wealthy residents away, that affordable childcare and transit can help businesses, and that decades of federal tax cuts undercut the claim that top earners already pay too much.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ho-5ryC0sAw",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ho-5ryC0sAw",
-      "articleUrl": "https://www.youtube.com/watch?v=ho-5ryC0sAw",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "New York City Mayor Zohran Mamdani argues that higher taxes won’t drive wealthy residents away, that affordable childcare and transit can help businesses, and that decades of federal tax cuts undercut the claim that top earners already pay too much.",
-      "readingTextZh": "纽约市市长佐兰·马姆达尼（Zohran Mamdani）认为，提高税率不会将富裕居民赶走，负担得起的托儿和交通服务可以帮助企业，而数十年来联邦政府的减税措施削弱了高收入者已经缴纳过多税款的说法。",
-      "sentences": [
-        {
-          "en": "New York City Mayor Zohran Mamdani argues that higher taxes won’t drive wealthy residents away, that affordable childcare and transit can help businesses, and that decades of federal tax cuts undercut the claim that top earners already pay too much.",
-          "zh": "纽约市市长佐兰·马姆达尼（Zohran Mamdani）认为，提高税率不会将富裕居民赶走，负担得起的托儿和交通服务可以帮助企业，而数十年来联邦政府的减税措施削弱了高收入者已经缴纳过多税款的说法。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Mamdani",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mamdani rejects 3 arguments against taxing the rich",
-          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "rejects",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mamdani rejects 3 arguments against taxing the rich",
-          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "arguments",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mamdani rejects 3 arguments against taxing the rich",
-          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "taxing",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mamdani rejects 3 arguments against taxing the rich",
-          "exZh": "Mamdani驳斥了3条反对向富人征税的论点",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-J9bwzJPVU34",
-      "title": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
-      "titleZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-09",
-      "minutes": 5,
-      "summary": "The Nvidia scandal mushrooms as we learn about Megaspeed’s ties to the Chinese and the pressure is mounting on Jensen Huang. Plus, Microsoft now says AI is slipping beyond human control and that big tech can’t keep us safe anymore.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=J9bwzJPVU34",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/J9bwzJPVU34",
-      "articleUrl": "https://www.youtube.com/watch?v=J9bwzJPVU34",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The Nvidia scandal mushrooms as we learn about Megaspeed’s ties to the Chinese and the pressure is mounting on Jensen Huang.\n\nPlus, Microsoft now says AI is slipping beyond human control and that big tech can’t keep us safe anymore.",
-      "readingTextZh": "随着我们了解到Megaspeed与中国的关系，Nvidia丑闻愈演愈烈，Jensen Huang面临的压力也越来越大。\n\n此外，微软现在表示，人工智能正在滑向超出人类控制的境地，大型科技公司已无法再保障我们的安全。",
-      "sentences": [
-        {
-          "en": "The Nvidia scandal mushrooms as we learn about Megaspeed’s ties to the Chinese and the pressure is mounting on Jensen Huang.",
-          "zh": "随着我们了解到Megaspeed与中国的关系，Nvidia丑闻愈演愈烈，Jensen Huang面临的压力也越来越大。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Plus, Microsoft now says AI is slipping beyond human control and that big tech can’t keep us safe anymore.",
-          "zh": "此外，微软现在表示，人工智能正在滑向超出人类控制的境地，大型科技公司已无法再保障我们的安全。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Indictment",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
-          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Outlines",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
-          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Plot",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
-          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+          "ex": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -628,8 +149,17 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
-          "exZh": "美国司法部起诉书概述了将Nvidia芯片运入中国的阴谋",
+          "ex": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "salary",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -645,72 +175,547 @@
       ]
     },
     {
-      "id": "video-X8FHhnFZrZE",
-      "title": "What Pelosi's farewell means for a changing Congress",
-      "titleZh": "佩洛西的告别对正在发生变化的国会意味着什么",
-      "level": "B1",
+      "id": "video-eTsN0w3_2CI",
+      "title": "Victims of disgraced bowel surgeon say they feel abandoned by NHS and UK government | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
       "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-09",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-10",
       "minutes": 5,
-      "summary": "House Speaker Emerita Nancy Pelosi is leaving a Congress that has experienced much change since she was first elected nearly four decades ago. CNN's Manu Raju reports.",
+      "summary": "Hundreds of victims of the disgraced Bristol bowel surgeon Tony Dixon are struggling to access specialist medical services and feel left out of UK government plans for automatic compensation.\n \nDixon, who was struck off last year, harmed more than 450 patients. He carried out unnecessary operations and left patients in agony.  \n \nHis patients feel forgotten, abandoned and betrayed by the NHS and the government.\n \nThe BBC can also reveal a whistleblower claims that opportunities to stop the surgeon before he was suspended, were missed. \n \nDame Diana Johnson, Minister for Public Health and Patient Safety, has said she is determined to progress plans for redress (financial and non-financial support) for mesh patients, although the Department for Health did not respond to the BBC’s question on whether bowel mesh patients would be included in any future government plans for redress. \n \nNHS England said that next year, a list of designated specialist bowel mesh removal centres will be published. \n\nIf you have been affected by any of the issues in this story, help and support is available at BBC Action Line.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=X8FHhnFZrZE",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/X8FHhnFZrZE",
-      "articleUrl": "https://www.youtube.com/watch?v=X8FHhnFZrZE",
+      "videoUrl": "https://www.youtube.com/watch?v=eTsN0w3_2CI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/eTsN0w3_2CI",
+      "articleUrl": "https://www.youtube.com/watch?v=eTsN0w3_2CI",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "House Speaker Emerita Nancy Pelosi is leaving a Congress that has experienced much change since she was first elected nearly four decades ago.\n\nCNN's Manu Raju reports.",
-      "readingTextZh": "众议院前议长南希·佩洛西即将离开国会，而自她近四十年前首次当选以来，国会已经历了许多变化。\n\nCNN的Manu Raju报道。",
+      "readingText": "Hundreds of victims of the disgraced Bristol bowel surgeon Tony Dixon are struggling to access specialist medical services and feel left out of UK government plans for automatic compensation.\n\nDixon, who was struck off last year, harmed more than 450 patients.\n\nHe carried out unnecessary operations and left patients in agony.\n\nHis patients feel forgotten, abandoned and betrayed by the NHS and the government.\n\nThe BBC can also reveal a whistleblower claims that opportunities to stop the surgeon before he was suspended, were missed.\n\nDame Diana Johnson, Minister for Public Health and Patient Safety, has said she is determined to progress plans for redress (financial and non-financial support) for mesh patients, although the Department for Health did not respond to the BBC’s question on whether bowel mesh patients would be included in any future government plans for redress.\n\nNHS England said that next year, a list of designated specialist bowel mesh removal centres will be published.\n\nIf you have been affected by any of the issues in this story, help and support is available at BBC Action Line.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "House Speaker Emerita Nancy Pelosi is leaving a Congress that has experienced much change since she was first elected nearly four decades ago.",
-          "zh": "众议院前议长南希·佩洛西即将离开国会，而自她近四十年前首次当选以来，国会已经历了许多变化。",
+          "en": "Hundreds of victims of the disgraced Bristol bowel surgeon Tony Dixon are struggling to access specialist medical services and feel left out of UK government plans for automatic compensation.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN's Manu Raju reports.",
-          "zh": "CNN的Manu Raju报道。",
+          "en": "Dixon, who was struck off last year, harmed more than 450 patients.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "He carried out unnecessary operations and left patients in agony.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "His patients feel forgotten, abandoned and betrayed by the NHS and the government.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The BBC can also reveal a whistleblower claims that opportunities to stop the surgeon before he was suspended, were missed.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Dame Diana Johnson, Minister for Public Health and Patient Safety, has said she is determined to progress plans for redress (financial and non-financial support) for mesh patients, although the Department for Health did not respond to the BBC’s question on whether bowel mesh patients would be included in any future government plans for redress.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "NHS England said that next year, a list of designated specialist bowel mesh removal centres will be published.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "If you have been affected by any of the issues in this story, help and support is available at BBC Action Line.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Pelosi's",
+          "word": "Victims",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What Pelosi's farewell means for a changing Congress",
-          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "ex": "Victims of disgraced bowel surgeon say they feel abandoned by NHS and UK government | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "farewell",
+          "word": "disgraced",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What Pelosi's farewell means for a changing Congress",
-          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "ex": "Victims of disgraced bowel surgeon say they feel abandoned by NHS and UK government | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "means",
+          "word": "bowel",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What Pelosi's farewell means for a changing Congress",
-          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "ex": "Victims of disgraced bowel surgeon say they feel abandoned by NHS and UK government | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "changing",
+          "word": "surgeon",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What Pelosi's farewell means for a changing Congress",
-          "exZh": "佩洛西的告别对正在发生变化的国会意味着什么",
+          "ex": "Victims of disgraced bowel surgeon say they feel abandoned by NHS and UK government | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-P7YituoG-18",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-10",
+      "minutes": 5,
+      "summary": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, a new filing shows.\n \nThe chip giant said Huang forfeited $189m (£145m) worth of unvested bonuses when he quit after the affairs were revealed, one of which was with a suspected Chinese spy.\n \nAfter returning to lead the company he founded, Huang had also agreed to be paid just $1 per year, with no bonuses until 2028, down from a base salary of $1.5m before he quit.\n \nNvidia also warned it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=P7YituoG-18",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/P7YituoG-18",
+      "articleUrl": "https://www.youtube.com/watch?v=P7YituoG-18",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, a new filing shows.\n\nThe chip giant said Huang forfeited $189m (£145m) worth of unvested bonuses when he quit after the affairs were revealed, one of which was with a suspected Chinese spy.\n\nAfter returning to lead the company he founded, Huang had also agreed to be paid just $1 per year, with no bonuses until 2028, down from a base salary of $1.5m before he quit.\n\nNvidia also warned it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, a new filing shows.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The chip giant said Huang forfeited $189m (£145m) worth of unvested bonuses when he quit after the affairs were revealed, one of which was with a suspected Chinese spy.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "After returning to lead the company he founded, Huang had also agreed to be paid just $1 per year, with no bonuses until 2028, down from a base salary of $1.5m before he quit.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Nvidia also warned it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Nvidia",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "cuts",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Jensen",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Huang's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-pOF1yDVr26c",
+      "title": "'He might die': Fears grow for American detained in Japan",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-10",
+      "minutes": 5,
+      "summary": "American Christopher Payne was arrested in Japan in 2021 for a crime he's always denied committing. His conviction was overturned last year and a retrial was ordered, but he remains behind bars. His lawyers say his case highlights Japan's \"hostage justice\" system where suspects can be detained for lengthy periods with or without charge. Japan's Ministry of Justice has repeatedly rejected allegations of \"hostage justice,\" saying it respects the rights of the accused.\n\nEditor’s note: A previous version of this story has been removed and updated to correctly reflect the state of charges against Payne. His lawyers clarified to CNN that Payne remains charged, despite an overturned conviction",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=pOF1yDVr26c",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/pOF1yDVr26c",
+      "articleUrl": "https://www.youtube.com/watch?v=pOF1yDVr26c",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "American Christopher Payne was arrested in Japan in 2021 for a crime he's always denied committing.\n\nHis conviction was overturned last year and a retrial was ordered, but he remains behind bars.\n\nHis lawyers say his case highlights Japan's \"hostage justice\" system where suspects can be detained for lengthy periods with or without charge.\n\nJapan's Ministry of Justice has repeatedly rejected allegations of \"hostage justice,\" saying it respects the rights of the accused.\n\nEditor’s note: A previous version of this story has been removed and updated to correctly reflect the state of charges against Payne.\n\nHis lawyers clarified to CNN that Payne remains charged, despite an overturned conviction",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "American Christopher Payne was arrested in Japan in 2021 for a crime he's always denied committing.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "His conviction was overturned last year and a retrial was ordered, but he remains behind bars.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "His lawyers say his case highlights Japan's \"hostage justice\" system where suspects can be detained for lengthy periods with or without charge.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Japan's Ministry of Justice has repeatedly rejected allegations of \"hostage justice,\" saying it respects the rights of the accused.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Editor’s note: A previous version of this story has been removed and updated to correctly reflect the state of charges against Payne.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "His lawyers clarified to CNN that Payne remains charged, despite an overturned conviction",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "die'",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'He might die': Fears grow for American detained in Japan",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Fears",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'He might die': Fears grow for American detained in Japan",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "grow",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'He might die': Fears grow for American detained in Japan",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "American",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'He might die': Fears grow for American detained in Japan",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-taNB9Q-aHWg",
+      "title": "Diane Rehm plans her doctor-assisted death | Chasing Life",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-10",
+      "minutes": 5,
+      "summary": "Longtime public radio host Diane Rehm has championed medical aid in dying for others. Now facing rare cancer and about a year to live, she tells Dr. Sanjay Gupta how she’s chasing life while planning her own dignified death.\n\n0:00 — Diane Rehm on living and dying\n2:58 — Facing an unexpected cancer diagnosis\n8:12 — Why Rehm decided against surgery\n11:54 — Independence and quality of life at 90\n17:04 — The losses that shaped her advocacy\n23:14 — The debate over medical aid in dying\n29:08 — Understanding the process and talking to family\n34:57 — Curiosity, faith and the fear of death\n36:50 — Making the most of the time left\n45:49 — How Rehm envisions her final day\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#news #health #life #death #radio",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=taNB9Q-aHWg",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/taNB9Q-aHWg",
+      "articleUrl": "https://www.youtube.com/watch?v=taNB9Q-aHWg",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Longtime public radio host Diane Rehm has championed medical aid in dying for others.\n\nNow facing rare cancer and about a year to live, she tells Dr.\n\nSanjay Gupta how she’s chasing life while planning her own dignified death.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Longtime public radio host Diane Rehm has championed medical aid in dying for others.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Now facing rare cancer and about a year to live, she tells Dr.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Sanjay Gupta how she’s chasing life while planning her own dignified death.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Diane",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Diane Rehm plans her doctor-assisted death | Chasing Life",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Rehm",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Diane Rehm plans her doctor-assisted death | Chasing Life",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "plans",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Diane Rehm plans her doctor-assisted death | Chasing Life",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "doctor",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Diane Rehm plans her doctor-assisted death | Chasing Life",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-oFBkV2l_FsE",
+      "title": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-10",
+      "minutes": 5,
+      "summary": "A Russian strike on a shopping center in the northern Ukrainian city of Chernihiv on Wednesday killed one person and injured more than 30, a local official said.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=oFBkV2l_FsE",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/oFBkV2l_FsE",
+      "articleUrl": "https://www.youtube.com/watch?v=oFBkV2l_FsE",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "A Russian strike on a shopping center in the northern Ukrainian city of Chernihiv on Wednesday killed one person and injured more than 30, a local official said.",
+      "readingTextZh": "该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "A Russian strike on a shopping center in the northern Ukrainian city of Chernihiv on Wednesday killed one person and injured more than 30, a local official said.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Russian",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "strike",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "shopping",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "center",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-2GjO34kDgHk",
+      "title": "Obama Calls for the Nuclear Option: Kill Filibuster",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-10",
+      "minutes": 5,
+      "summary": "President Obama gives advice to Democrats on what to do with their newfound power: nuke the filibuster. Plus, the Federal Reserve defies Donald Trump and votes to raise interest rates while warning of a new crisis.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=2GjO34kDgHk",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/2GjO34kDgHk",
+      "articleUrl": "https://www.youtube.com/watch?v=2GjO34kDgHk",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "President Obama gives advice to Democrats on what to do with their newfound power: nuke the filibuster.\n\nPlus, the Federal Reserve defies Donald Trump and votes to raise interest rates while warning of a new crisis.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "President Obama gives advice to Democrats on what to do with their newfound power: nuke the filibuster.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Plus, the Federal Reserve defies Donald Trump and votes to raise interest rates while warning of a new crisis.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Obama",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Obama Calls for the Nuclear Option: Kill Filibuster",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Calls",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Obama Calls for the Nuclear Option: Kill Filibuster",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Nuclear",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Obama Calls for the Nuclear Option: Kill Filibuster",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Option",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Obama Calls for the Nuclear Option: Kill Filibuster",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
