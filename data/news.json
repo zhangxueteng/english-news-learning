@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-11T11:34:09.577443+00:00",
+  "updated_at": "2026-12-12T11:51:06.922133+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-O2WqdDQiyNI",
-      "title": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-      "titleZh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
-      "level": "B1",
+      "id": "video-vJO2sBx1x_k",
+      "title": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=O2WqdDQiyNI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/O2WqdDQiyNI",
-      "articleUrl": "https://www.youtube.com/watch?v=O2WqdDQiyNI",
+      "videoUrl": "https://www.youtube.com/watch?v=vJO2sBx1x_k",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/vJO2sBx1x_k",
+      "articleUrl": "https://www.youtube.com/watch?v=vJO2sBx1x_k",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-      "readingTextZh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
+      "readingText": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-          "zh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
+          "en": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Meet",
+          "word": "'The",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-          "exZh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
+          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "vicar",
+          "word": "idea",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-          "exZh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
+          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "hosting",
+          "word": "don't",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-          "exZh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
+          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Christmas",
+          "word": "face",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meet the vicar hosting Christmas carols at the pub. #Christmas #BBCNews",
-          "exZh": "认识一下在酒吧举办圣诞颂歌活动的牧师。#圣诞节 #BBC新闻",
+          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -79,82 +79,153 @@
       ]
     },
     {
-      "id": "video-LviwhyN2A50",
-      "title": "Skeletons unearthed at the Tower of London. Who were they? | BBC News",
-      "titleZh": "伦敦塔出土的骸骨。他们是谁？| BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
+      "id": "video-CgyhuDlWwwQ",
+      "title": "How to survive and thrive in winter. #Weather #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "SCIENCE",
       "source": "BBC News · Official Video",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minutes": 5,
-      "summary": "Scientists are attempting to solve a skeleton mystery at the Tower of London.\n\nLast year, archaeologists discovered the remains of more than 20 individuals in the biggest excavation at the Royal palace for 30 years.\n\nNow the BBC has been given exclusive access to the research team from Cardiff University as they analyse the bones to learn who these people were - finding out about their lives and the deadly diseases they faced.\n\n#BBCNews #Skeletons #TowerofLondon \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=LviwhyN2A50",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/LviwhyN2A50",
-      "articleUrl": "https://www.youtube.com/watch?v=LviwhyN2A50",
+      "videoUrl": "https://www.youtube.com/watch?v=CgyhuDlWwwQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/CgyhuDlWwwQ",
+      "articleUrl": "https://www.youtube.com/watch?v=CgyhuDlWwwQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Scientists are attempting to solve a skeleton mystery at the Tower of London.\n\nLast year, archaeologists discovered the remains of more than 20 individuals in the biggest excavation at the Royal palace for 30 years.\n\nNow the BBC has been given exclusive access to the research team from Cardiff University as they analyse the bones to learn who these people were - finding out about their lives and the deadly diseases they faced.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "科学家们正试图解开伦敦塔的一桩骸骨之谜。\n\n去年，考古学家在30年来王宫的最大一次考古发掘中发现了20多具遗骸。\n\n现在，BBC获得了卡迪夫大学研究团队的独家采访机会，该团队正在对这些骨骼进行分析，以了解这些人是谁——探究他们的生活以及他们所面临的致命疾病。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "How to survive and thrive in winter. #Weather #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Scientists are attempting to solve a skeleton mystery at the Tower of London.",
-          "zh": "科学家们正试图解开伦敦塔的一桩骸骨之谜。",
+          "en": "How to survive and thrive in winter. #Weather #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "survive",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "thrive",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "winter",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Weather",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video--IAuHMopHgg",
+      "title": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-12",
+      "minutes": 5,
+      "summary": "Deaths reported and hundreds injured in massive blast at Serbia explosives factory | BBC News\n \nSeveral people have been killed and more than 700 people are injured after a massive blast at an explosives factory near Belgrade, Serbia's health ministry said.  \n \nOfficials said an \"exceptionally powerful\" blast occurred at a munitions factory in the town of Baric early Saturday morning. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Belgrade #Baric #Serbia #BreakingNews #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=-IAuHMopHgg",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/-IAuHMopHgg",
+      "articleUrl": "https://www.youtube.com/watch?v=-IAuHMopHgg",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Deaths reported and hundreds injured in massive blast at Serbia explosives factory | BBC News\n \nSeveral people have been killed and more than 700 people are injured after a massive blast at an explosives factory near Belgrade, Serbia's health ministry said.\n\nOfficials said an \"exceptionally powerful\" blast occurred at a munitions factory in the town of Baric early Saturday morning.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Deaths reported and hundreds injured in massive blast at Serbia explosives factory | BBC News\n \nSeveral people have been killed and more than 700 people are injured after a massive blast at an explosives factory near Belgrade, Serbia's health ministry said.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Last year, archaeologists discovered the remains of more than 20 individuals in the biggest excavation at the Royal palace for 30 years.",
-          "zh": "去年，考古学家在30年来王宫的最大一次考古发掘中发现了20多具遗骸。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Now the BBC has been given exclusive access to the research team from Cardiff University as they analyse the bones to learn who these people were - finding out about their lives and the deadly diseases they faced.",
-          "zh": "现在，BBC获得了卡迪夫大学研究团队的独家采访机会，该团队正在对这些骨骼进行分析，以了解这些人是谁——探究他们的生活以及他们所面临的致命疾病。",
+          "en": "Officials said an \"exceptionally powerful\" blast occurred at a munitions factory in the town of Baric early Saturday morning.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
           "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Skeletons",
+          "word": "Massive",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Skeletons unearthed at the Tower of London. Who were they? | BBC News",
-          "exZh": "伦敦塔出土的骸骨。他们是谁？| BBC新闻",
+          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "unearthed",
+          "word": "blast",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Skeletons unearthed at the Tower of London. Who were they? | BBC News",
-          "exZh": "伦敦塔出土的骸骨。他们是谁？| BBC新闻",
+          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Tower",
+          "word": "Serbia",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Skeletons unearthed at the Tower of London. Who were they? | BBC News",
-          "exZh": "伦敦塔出土的骸骨。他们是谁？| BBC新闻",
+          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "London",
+          "word": "explosives",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Skeletons unearthed at the Tower of London. Who were they? | BBC News",
-          "exZh": "伦敦塔出土的骸骨。他们是谁？| BBC新闻",
+          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -170,143 +241,67 @@
       ]
     },
     {
-      "id": "video-Oc2OOVekzb8",
-      "title": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-      "titleZh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-11",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Oc2OOVekzb8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Oc2OOVekzb8",
-      "articleUrl": "https://www.youtube.com/watch?v=Oc2OOVekzb8",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-      "readingTextZh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-      "sentences": [
-        {
-          "en": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-          "zh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Simpsons",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-          "exZh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "remake",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-          "exZh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "officially",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-          "exZh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "announced",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The Simpsons: Hit & Run remake officially announced. #SimpsonsHitAndRun #BBCNews",
-          "exZh": "《辛普森一家：横冲直撞》重制版正式官宣。#辛普森一家横冲直撞 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-3J5a4IdCnOQ",
-      "title": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-      "titleZh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+      "id": "video-3lIZ4gNetLM",
+      "title": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B2",
-      "category": "SPORTS",
+      "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=3J5a4IdCnOQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/3J5a4IdCnOQ",
-      "articleUrl": "https://www.youtube.com/watch?v=3J5a4IdCnOQ",
+      "videoUrl": "https://www.youtube.com/watch?v=3lIZ4gNetLM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/3lIZ4gNetLM",
+      "articleUrl": "https://www.youtube.com/watch?v=3lIZ4gNetLM",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-      "readingTextZh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+      "readingText": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-          "zh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+          "en": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Passports",
+          "word": "Deaths",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-          "exZh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "visa",
+          "word": "reported",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-          "exZh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "applications",
+          "word": "massive",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-          "exZh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "global",
+          "word": "blast",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
-          "exZh": "全球知名人士的护照和签证申请似乎在安全漏洞中被泄露。#BBC新闻",
+          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -322,163 +317,82 @@
       ]
     },
     {
-      "id": "video-wxMaoJ1r4QY",
-      "title": "Celebrity deaths are a Rorschach test",
-      "titleZh": "名人去世是一项罗夏墨迹测验",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-11",
-      "minutes": 5,
-      "summary": "Dolly Parton, Michael Caine, Warren Buffett: When a celebrity dies, our feeds fill with tributes and memes as the world weighs in on their legacies. But do we lose something when obituaries become everybody’s effort? \n\nAbout the show: Welcome to Audie Cornish and Ari Shapiro’s Engagement Party, where the hot takes are the smart takes. After years of working side by side, Audie and Ari have made it official with their pop culture video podcast. Party hopping between what you're watching, reading and scrolling, these longtime friends unpack what matters in our endless feeds. \n\n\n0:00 Don't scare us like that, Willie\n1:51 Grieving people we never met\n3:18 Death news breaks on TikTok first\n4:50 Obits for the living\n7:18 Everybody wants a piece of Dolly\n9:19 Kevin's Mom vs. Captain Picard\n11:12 You're grieving wrong, apparently\n14:45 Live-tweeting a loss\n22:26 Scroll & Tell: Why is J.Lo selling $150 lip balm?\n28:21 Touch Grass: Word nerds and surfing otters\n\nSubscribe to the Engagement Party newsletter here: https://cnn.it/3W3t0wn. The weekly send lets you catch up on the latest trends, obsessions and culture online.\n\n#podcast #celebrities #celebritydeaths",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=wxMaoJ1r4QY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/wxMaoJ1r4QY",
-      "articleUrl": "https://www.youtube.com/watch?v=wxMaoJ1r4QY",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Dolly Parton, Michael Caine, Warren Buffett: When a celebrity dies, our feeds fill with tributes and memes as the world weighs in on their legacies.\n\nBut do we lose something when obituaries become everybody’s effort?\n\nAbout the show: Welcome to Audie Cornish and Ari Shapiro’s Engagement Party, where the hot takes are the smart takes.\n\nAfter years of working side by side, Audie and Ari have made it official with their pop culture video podcast.\n\nParty hopping between what you're watching, reading and scrolling, these longtime friends unpack what matters in our endless feeds.",
-      "readingTextZh": "多莉·帕顿、迈克尔·凯恩、沃伦·巴菲特：当一位名人去世时，我们的社交媒体动态会充斥着悼念和梗图，全世界都在评价他们的影响力。\n\n但是，当讣告成为每个人的工作时，我们是否会失去一些东西？\n\n关于本节目：欢迎来到Audie Cornish和Ari Shapiro的《Engagement Party》节目，在这里，热门观点就是明智观点。\n\n经过多年的并肩合作，Audie 和 Ari 正式推出了他们的流行文化视频播客。\n\n这些老朋友在您观看、阅读和浏览的内容之间穿梭，为您解读我们无尽信息流中的重要内容。",
-      "sentences": [
-        {
-          "en": "Dolly Parton, Michael Caine, Warren Buffett: When a celebrity dies, our feeds fill with tributes and memes as the world weighs in on their legacies.",
-          "zh": "多莉·帕顿、迈克尔·凯恩、沃伦·巴菲特：当一位名人去世时，我们的社交媒体动态会充斥着悼念和梗图，全世界都在评价他们的影响力。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "But do we lose something when obituaries become everybody’s effort?",
-          "zh": "但是，当讣告成为每个人的工作时，我们是否会失去一些东西？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "About the show: Welcome to Audie Cornish and Ari Shapiro’s Engagement Party, where the hot takes are the smart takes.",
-          "zh": "关于本节目：欢迎来到Audie Cornish和Ari Shapiro的《Engagement Party》节目，在这里，热门观点就是明智观点。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "After years of working side by side, Audie and Ari have made it official with their pop culture video podcast.",
-          "zh": "经过多年的并肩合作，Audie 和 Ari 正式推出了他们的流行文化视频播客。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Party hopping between what you're watching, reading and scrolling, these longtime friends unpack what matters in our endless feeds.",
-          "zh": "这些老朋友在您观看、阅读和浏览的内容之间穿梭，为您解读我们无尽信息流中的重要内容。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Celebrity",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Celebrity deaths are a Rorschach test",
-          "exZh": "名人去世是一项罗夏墨迹测验",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "deaths",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Celebrity deaths are a Rorschach test",
-          "exZh": "名人去世是一项罗夏墨迹测验",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Rorschach",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Celebrity deaths are a Rorschach test",
-          "exZh": "名人去世是一项罗夏墨迹测验",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "test",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Celebrity deaths are a Rorschach test",
-          "exZh": "名人去世是一项罗夏墨迹测验",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-zIFs3vLj9pM",
-      "title": "Couple says they were targeted in HSI raid for immigration activism",
-      "titleZh": "一对夫妇称他们在HSI突袭中因移民维权活动而成为目标",
+      "id": "video-rUyjCShrEbM",
+      "title": "Tragedy brings spotlight to New York’s subway",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minutes": 5,
-      "summary": "Security footage shows federal immigration agents searching the property of a couple in Colorado Springs, Colorado, looking for evidence of what agents called a \"conspiracy to harbor illegal aliens.\" The couple deny the allegations and say they believe they're being targeted for their anti-ICE activism.",
+      "summary": "After Brooklyn chef Jacky Liang was killed on a subway platform, New York City’s transit system is under scrutiny. Millions rely on it every day, and riders describe a lifeline with moments of worry. Transit crimes account for under 2% of city incidents, according to police. CNN’s Lorenzo Ferrigno reports.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=zIFs3vLj9pM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/zIFs3vLj9pM",
-      "articleUrl": "https://www.youtube.com/watch?v=zIFs3vLj9pM",
+      "videoUrl": "https://www.youtube.com/watch?v=rUyjCShrEbM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/rUyjCShrEbM",
+      "articleUrl": "https://www.youtube.com/watch?v=rUyjCShrEbM",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Security footage shows federal immigration agents searching the property of a couple in Colorado Springs, Colorado, looking for evidence of what agents called a \"conspiracy to harbor illegal aliens.\" The couple deny the allegations and say they believe they're being targeted for their anti-ICE activism.",
-      "readingTextZh": "监控录像显示，联邦移民局探员正在搜查科罗拉多州科罗拉多斯普林斯的一对夫妇的房产，寻找探员所称的“窝藏非法移民的阴谋”的证据。这对夫妇否认这些指控，并表示他们认为自己是因为反移民和海关执法局（ICE）的活动而成为目标的。",
+      "readingText": "After Brooklyn chef Jacky Liang was killed on a subway platform, New York City’s transit system is under scrutiny.\n\nMillions rely on it every day, and riders describe a lifeline with moments of worry.\n\nTransit crimes account for under 2% of city incidents, according to police.\n\nCNN’s Lorenzo Ferrigno reports.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Security footage shows federal immigration agents searching the property of a couple in Colorado Springs, Colorado, looking for evidence of what agents called a \"conspiracy to harbor illegal aliens.\" The couple deny the allegations and say they believe they're being targeted for their anti-ICE activism.",
-          "zh": "监控录像显示，联邦移民局探员正在搜查科罗拉多州科罗拉多斯普林斯的一对夫妇的房产，寻找探员所称的“窝藏非法移民的阴谋”的证据。这对夫妇否认这些指控，并表示他们认为自己是因为反移民和海关执法局（ICE）的活动而成为目标的。",
+          "en": "After Brooklyn chef Jacky Liang was killed on a subway platform, New York City’s transit system is under scrutiny.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Millions rely on it every day, and riders describe a lifeline with moments of worry.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Transit crimes account for under 2% of city incidents, according to police.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Lorenzo Ferrigno reports.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Couple",
+          "word": "Tragedy",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Couple says they were targeted in HSI raid for immigration activism",
-          "exZh": "一对夫妇称他们在HSI突袭中因移民维权活动而成为目标",
+          "ex": "Tragedy brings spotlight to New York’s subway",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "targeted",
+          "word": "brings",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Couple says they were targeted in HSI raid for immigration activism",
-          "exZh": "一对夫妇称他们在HSI突袭中因移民维权活动而成为目标",
+          "ex": "Tragedy brings spotlight to New York’s subway",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "raid",
+          "word": "spotlight",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Couple says they were targeted in HSI raid for immigration activism",
-          "exZh": "一对夫妇称他们在HSI突袭中因移民维权活动而成为目标",
+          "ex": "Tragedy brings spotlight to New York’s subway",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "immigration",
+          "word": "York",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Couple says they were targeted in HSI raid for immigration activism",
-          "exZh": "一对夫妇称他们在HSI突袭中因移民维权活动而成为目标",
+          "ex": "Tragedy brings spotlight to New York’s subway",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -494,72 +408,67 @@
       ]
     },
     {
-      "id": "video-ZoKlhCRysyQ",
-      "title": "Lawmakers More Concerned After “Stunning” Huang Testimony",
-      "titleZh": "黄仁勋的“惊人”证词令立法者更加担忧",
+      "id": "video-5yJ4NqmE20A",
+      "title": "Powerful explosion in Serbian factory injures many",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "A2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minutes": 5,
-      "summary": "Jensen Huang returns to Capitol Hill with new admissions, new revelations, and new condemnations. Plus, what Benjamin Netanyahu’s ouster means for the war and for Israel.",
+      "summary": "A powerful explosion ripped through an area housing a chemical industrial compound that includes an explosives factory in Barič, a suburb of the Serbian capital, Belgrade.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ZoKlhCRysyQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZoKlhCRysyQ",
-      "articleUrl": "https://www.youtube.com/watch?v=ZoKlhCRysyQ",
+      "videoUrl": "https://www.youtube.com/watch?v=5yJ4NqmE20A",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/5yJ4NqmE20A",
+      "articleUrl": "https://www.youtube.com/watch?v=5yJ4NqmE20A",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Jensen Huang returns to Capitol Hill with new admissions, new revelations, and new condemnations.\n\nPlus, what Benjamin Netanyahu’s ouster means for the war and for Israel.",
-      "readingTextZh": "黄仁勋带着新的承认、新的披露和新的谴责重返国会山。\n\n此外，本雅明·内塔尼亚胡下台对战争和以色列意味着什么。",
+      "readingText": "A powerful explosion ripped through an area housing a chemical industrial compound that includes an explosives factory in Barič, a suburb of the Serbian capital, Belgrade.",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Jensen Huang returns to Capitol Hill with new admissions, new revelations, and new condemnations.",
-          "zh": "黄仁勋带着新的承认、新的披露和新的谴责重返国会山。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Plus, what Benjamin Netanyahu’s ouster means for the war and for Israel.",
-          "zh": "此外，本雅明·内塔尼亚胡下台对战争和以色列意味着什么。",
+          "en": "A powerful explosion ripped through an area housing a chemical industrial compound that includes an explosives factory in Barič, a suburb of the Serbian capital, Belgrade.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Lawmakers",
+          "word": "Powerful",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawmakers More Concerned After “Stunning” Huang Testimony",
-          "exZh": "黄仁勋的“惊人”证词令立法者更加担忧",
+          "ex": "Powerful explosion in Serbian factory injures many",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Concerned",
+          "word": "explosion",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawmakers More Concerned After “Stunning” Huang Testimony",
-          "exZh": "黄仁勋的“惊人”证词令立法者更加担忧",
+          "ex": "Powerful explosion in Serbian factory injures many",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Stunning",
+          "word": "Serbian",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawmakers More Concerned After “Stunning” Huang Testimony",
-          "exZh": "黄仁勋的“惊人”证词令立法者更加担忧",
+          "ex": "Powerful explosion in Serbian factory injures many",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Huang",
+          "word": "factory",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lawmakers More Concerned After “Stunning” Huang Testimony",
-          "exZh": "黄仁勋的“惊人”证词令立法者更加担忧",
+          "ex": "Powerful explosion in Serbian factory injures many",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -575,82 +484,153 @@
       ]
     },
     {
-      "id": "video-oHwLpXfcISI",
-      "title": "FBI told not to document national database hack probe: Rep. Raskin",
-      "titleZh": "众议员拉斯金：联邦调查局被告知不要记录国家数据库黑客攻击调查",
-      "level": "B1",
+      "id": "video-VRh5ROUJAb4",
+      "title": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "A2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minutes": 5,
-      "summary": "FBI Director Kash Patel made an unannounced visit to Moscow on Sunday to meet with Russian law enforcement officials, three sources tell CNN. Meanwhile, Democratic Rep. Jamie Raskin is demanding answers after alleging Patel ordered FBI employees not to document the investigation into a recent cyber hack of the agency’s National Crime Database, while also raising questions about an earlier breach of the FBI jobs site. \n\nCNN’s Evan Perez reports on the latest developments, and CNN contributor Jacob Ward breaks down a string of recent tech outages and DHS Secretary Markwayne Mullin’s comments on aging infrastructure.\n\n0:00 FBI Director Kash Patel makes unannounced visit to Russia\n1:30 Raskin says Patel told FBI not to document database hack probe\n3:10 Tech outages point to fragile, undermanaged systems\n6:34 DHS Sec. Mullin says new tech is overwhelming old systems\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#russia #fbi #News",
+      "summary": "The latest on the deadly livestreamed shooting at a Milwaukee Islamic center that officials say targeted the Muslim community. Plus, an appeals court blocks the Defense Department from punishing Sen. Mark Kelly for urging US service members in a video last year to refuse illegal orders.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=oHwLpXfcISI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/oHwLpXfcISI",
-      "articleUrl": "https://www.youtube.com/watch?v=oHwLpXfcISI",
+      "videoUrl": "https://www.youtube.com/watch?v=VRh5ROUJAb4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/VRh5ROUJAb4",
+      "articleUrl": "https://www.youtube.com/watch?v=VRh5ROUJAb4",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "FBI Director Kash Patel made an unannounced visit to Moscow on Sunday to meet with Russian law enforcement officials, three sources tell CNN.\n\nMeanwhile, Democratic Rep.\n\nJamie Raskin is demanding answers after alleging Patel ordered FBI employees not to document the investigation into a recent cyber hack of the agency’s National Crime Database, while also raising questions about an earlier breach of the FBI jobs site.\n\nCNN’s Evan Perez reports on the latest developments, and CNN contributor Jacob Ward breaks down a string of recent tech outages and DHS Secretary Markwayne Mullin’s comments on aging infrastructure.",
-      "readingTextZh": "据三名消息人士向CNN透露，美国联邦调查局局长卡什·帕特尔（Kash Patel）周日对莫斯科进行了突访，与俄罗斯执法官员会晤。\n\n与此同时，民主党众议员\n\n杰米·拉斯金（Jamie Raskin）在指控帕特尔（Patel）下令联邦调查局（FBI）的雇员不要记录对该局国家犯罪数据库（National Crime Database）近期遭受的网络黑客攻击的调查之后，要求得到答复，同时还对早些时候发生的联邦调查局招聘网站（FBI jobs site）的入侵事件提出了质疑。\n\nCNN的Evan Perez报道了最新进展，CNN撰稿人Jacob Ward详细分析了一系列近期技术中断事件，以及国土安全部部长Markwayne Mullin对老旧基础设施的评论。",
+      "readingText": "The latest on the deadly livestreamed shooting at a Milwaukee Islamic center that officials say targeted the Muslim community.\n\nPlus, an appeals court blocks the Defense Department from punishing Sen.\n\nMark Kelly for urging US service members in a video last year to refuse illegal orders.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "FBI Director Kash Patel made an unannounced visit to Moscow on Sunday to meet with Russian law enforcement officials, three sources tell CNN.",
-          "zh": "据三名消息人士向CNN透露，美国联邦调查局局长卡什·帕特尔（Kash Patel）周日对莫斯科进行了突访，与俄罗斯执法官员会晤。",
+          "en": "The latest on the deadly livestreamed shooting at a Milwaukee Islamic center that officials say targeted the Muslim community.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Meanwhile, Democratic Rep.",
-          "zh": "与此同时，民主党众议员",
+          "en": "Plus, an appeals court blocks the Defense Department from punishing Sen.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Jamie Raskin is demanding answers after alleging Patel ordered FBI employees not to document the investigation into a recent cyber hack of the agency’s National Crime Database, while also raising questions about an earlier breach of the FBI jobs site.",
-          "zh": "杰米·拉斯金（Jamie Raskin）在指控帕特尔（Patel）下令联邦调查局（FBI）的雇员不要记录对该局国家犯罪数据库（National Crime Database）近期遭受的网络黑客攻击的调查之后，要求得到答复，同时还对早些时候发生的联邦调查局招聘网站（FBI jobs site）的入侵事件提出了质疑。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Evan Perez reports on the latest developments, and CNN contributor Jacob Ward breaks down a string of recent tech outages and DHS Secretary Markwayne Mullin’s comments on aging infrastructure.",
-          "zh": "CNN的Evan Perez报道了最新进展，CNN撰稿人Jacob Ward详细分析了一系列近期技术中断事件，以及国土安全部部长Markwayne Mullin对老旧基础设施的评论。",
+          "en": "Mark Kelly for urging US service members in a video last year to refuse illegal orders.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "told",
+          "word": "Mosque",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "FBI told not to document national database hack probe: Rep. Raskin",
-          "exZh": "众议员拉斯金：联邦调查局被告知不要记录国家数据库黑客攻击调查",
+          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "document",
+          "word": "Gunman",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "FBI told not to document national database hack probe: Rep. Raskin",
-          "exZh": "众议员拉斯金：联邦调查局被告知不要记录国家数据库黑客攻击调查",
+          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "national",
+          "word": "Wore",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "FBI told not to document national database hack probe: Rep. Raskin",
-          "exZh": "众议员拉斯金：联邦调查局被告知不要记录国家数据库黑客攻击调查",
+          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "database",
+          "word": "Swastika",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "FBI told not to document national database hack probe: Rep. Raskin",
-          "exZh": "众议员拉斯金：联邦调查局被告知不要记录国家数据库黑客攻击调查",
+          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-p3b7H0TvBYs",
+      "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B2",
+      "category": "TECHNOLOGY",
+      "source": "CNN · Official Video",
+      "date": "2026-12-12",
+      "minutes": 5,
+      "summary": "CNN’s Anderson Cooper talks to Microsoft President and Vice Chairman Brad Smith about the growing dangers of unregulated AI.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=p3b7H0TvBYs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/p3b7H0TvBYs",
+      "articleUrl": "https://www.youtube.com/watch?v=p3b7H0TvBYs",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "CNN’s Anderson Cooper talks to Microsoft President and Vice Chairman Brad Smith about the growing dangers of unregulated AI.",
+      "readingTextZh": "该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "CNN’s Anderson Cooper talks to Microsoft President and Vice Chairman Brad Smith about the growing dangers of unregulated AI.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Microsoft",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "president",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "warns",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "large",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
