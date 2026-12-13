@@ -1,231 +1,70 @@
 {
-  "updated_at": "2026-12-12T11:51:06.922133+00:00",
+  "updated_at": "2026-12-13T09:39:44.758008+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-vJO2sBx1x_k",
-      "title": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-12",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=vJO2sBx1x_k",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/vJO2sBx1x_k",
-      "articleUrl": "https://www.youtube.com/watch?v=vJO2sBx1x_k",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "'The",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "idea",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "don't",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "face",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-CgyhuDlWwwQ",
-      "title": "How to survive and thrive in winter. #Weather #BBCNews",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-pQJ7sPBBecA",
+      "title": "KJo on the future of film | BBC News",
+      "titleZh": "KJo谈电影的未来 | BBC新闻",
       "level": "B1",
-      "category": "SCIENCE",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-12",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=CgyhuDlWwwQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/CgyhuDlWwwQ",
-      "articleUrl": "https://www.youtube.com/watch?v=CgyhuDlWwwQ",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "How to survive and thrive in winter. #Weather #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "How to survive and thrive in winter. #Weather #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "survive",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "thrive",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "winter",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Weather",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How to survive and thrive in winter. #Weather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video--IAuHMopHgg",
-      "title": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "minutes": 5,
-      "summary": "Deaths reported and hundreds injured in massive blast at Serbia explosives factory | BBC News\n \nSeveral people have been killed and more than 700 people are injured after a massive blast at an explosives factory near Belgrade, Serbia's health ministry said.  \n \nOfficials said an \"exceptionally powerful\" blast occurred at a munitions factory in the town of Baric early Saturday morning. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Belgrade #Baric #Serbia #BreakingNews #BBCNews",
+      "summary": "Indian filmmaker Karan Johar sits down with BBC News to talk about his illustrious career, 25 years after the release of his blockbuster film ‘Kabhi Khushi Kabhie Gham’.\n\nHe opens up about how he raises his children, a changing India and why he’s chosen to end his chat show, Koffee with Karan, after two decades.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#KaranJohar  #Bollywood  #K3G #EarthshotPrize #BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=-IAuHMopHgg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/-IAuHMopHgg",
-      "articleUrl": "https://www.youtube.com/watch?v=-IAuHMopHgg",
+      "videoUrl": "https://www.youtube.com/watch?v=pQJ7sPBBecA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/pQJ7sPBBecA",
+      "articleUrl": "https://www.youtube.com/watch?v=pQJ7sPBBecA",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Deaths reported and hundreds injured in massive blast at Serbia explosives factory | BBC News\n \nSeveral people have been killed and more than 700 people are injured after a massive blast at an explosives factory near Belgrade, Serbia's health ministry said.\n\nOfficials said an \"exceptionally powerful\" blast occurred at a munitions factory in the town of Baric early Saturday morning.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "Indian filmmaker Karan Johar sits down with BBC News to talk about his illustrious career, 25 years after the release of his blockbuster film ‘Kabhi Khushi Kabhie Gham’.\n\nHe opens up about how he raises his children, a changing India and why he’s chosen to end his chat show, Koffee with Karan, after two decades.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "印度电影制作人卡伦·乔哈尔（Karan Johar）接受BBC新闻采访，畅谈他的辉煌职业生涯。25年前，他的票房大片《情深意浓》（Kabhi Khushi Kabhie Gham）上映。\n\n他敞开心扉，谈论自己如何养育子女、印度正在发生的变化，以及为什么他在二十年后选择结束自己的脱口秀节目《Koffee with Karan》。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Deaths reported and hundreds injured in massive blast at Serbia explosives factory | BBC News\n \nSeveral people have been killed and more than 700 people are injured after a massive blast at an explosives factory near Belgrade, Serbia's health ministry said.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Indian filmmaker Karan Johar sits down with BBC News to talk about his illustrious career, 25 years after the release of his blockbuster film ‘Kabhi Khushi Kabhie Gham’.",
+          "zh": "印度电影制作人卡伦·乔哈尔（Karan Johar）接受BBC新闻采访，畅谈他的辉煌职业生涯。25年前，他的票房大片《情深意浓》（Kabhi Khushi Kabhie Gham）上映。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Officials said an \"exceptionally powerful\" blast occurred at a munitions factory in the town of Baric early Saturday morning.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "He opens up about how he raises his children, a changing India and why he’s chosen to end his chat show, Koffee with Karan, after two decades.",
+          "zh": "他敞开心扉，谈论自己如何养育子女、印度正在发生的变化，以及为什么他在二十年后选择结束自己的脱口秀节目《Koffee with Karan》。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
           "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
+          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Massive",
+          "word": "future",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "KJo on the future of film | BBC News",
+          "exZh": "KJo谈电影的未来 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "blast",
+          "word": "film",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "KJo on the future of film | BBC News",
+          "exZh": "KJo谈电影的未来 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Serbia",
+          "word": "News",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "explosives",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Massive blast at Serbia explosives factory leaves hundreds injured with deaths reported | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "KJo on the future of film | BBC News",
+          "exZh": "KJo谈电影的未来 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -241,9 +80,9 @@
       ]
     },
     {
-      "id": "video-3lIZ4gNetLM",
-      "title": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-mQWmU6uUPf0",
+      "title": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+      "titleZh": "Stray Kids 认为自己四十岁时会是什么样子？#StrayKids #KPop #BBCNews",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
@@ -253,55 +92,55 @@
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=3lIZ4gNetLM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/3lIZ4gNetLM",
-      "articleUrl": "https://www.youtube.com/watch?v=3lIZ4gNetLM",
+      "videoUrl": "https://www.youtube.com/watch?v=mQWmU6uUPf0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/mQWmU6uUPf0",
+      "articleUrl": "https://www.youtube.com/watch?v=mQWmU6uUPf0",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
+      "readingText": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+      "readingTextZh": "Stray Kids 认为自己 40 岁时会是什么样子？#StrayKids #KPop #BBCNews",
       "sentences": [
         {
-          "en": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+          "zh": "Stray Kids 认为自己 40 岁时会是什么样子？#StrayKids #KPop #BBCNews",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Deaths",
+          "word": "stray",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+          "exZh": "Stray Kids 认为自己四十岁时会是什么样子？#StrayKids #KPop #BBCNews",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "reported",
+          "word": "kids",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+          "exZh": "Stray Kids 认为自己四十岁时会是什么样子？#StrayKids #KPop #BBCNews",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "massive",
+          "word": "themselves",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+          "exZh": "Stray Kids 认为自己四十岁时会是什么样子？#StrayKids #KPop #BBCNews",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "blast",
+          "word": "forties",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Where do stray kids see themselves in their forties? #StrayKids #KPop #BBCNews",
+          "exZh": "Stray Kids 认为自己四十岁时会是什么样子？#StrayKids #KPop #BBCNews",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -317,320 +156,477 @@
       ]
     },
     {
-      "id": "video-rUyjCShrEbM",
-      "title": "Tragedy brings spotlight to New York’s subway",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-mIQkt2VfZsw",
+      "title": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+      "titleZh": "前总裁表示，家庭税是资助BBC的“最佳选择”。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-12",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=mIQkt2VfZsw",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/mIQkt2VfZsw",
+      "articleUrl": "https://www.youtube.com/watch?v=mIQkt2VfZsw",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+      "readingTextZh": "前总裁表示，家庭税是资助英国广播公司的“最佳选择”。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+          "zh": "前总裁表示，家庭税是资助英国广播公司的“最佳选择”。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Household",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+          "exZh": "前总裁表示，家庭税是资助BBC的“最佳选择”。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "'sweet",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+          "exZh": "前总裁表示，家庭税是资助BBC的“最佳选择”。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "spot'",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+          "exZh": "前总裁表示，家庭税是资助BBC的“最佳选择”。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "fund",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Household tax 'sweet spot' to fund BBC, says former boss. #BBCNews",
+          "exZh": "前总裁表示，家庭税是资助BBC的“最佳选择”。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-BHQjdPkhnwA",
+      "title": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+      "titleZh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-12",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=BHQjdPkhnwA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/BHQjdPkhnwA",
+      "articleUrl": "https://www.youtube.com/watch?v=BHQjdPkhnwA",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+      "readingTextZh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+      "sentences": [
+        {
+          "en": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+          "zh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "'Children",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+          "exZh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "started",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+          "exZh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "screaming'",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+          "exZh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "residents",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "'Children started screaming' - residents describe Serbia blast. #Baric #Serbia #BBCNews",
+          "exZh": "“孩子们开始尖叫”——居民描述塞尔维亚爆炸事件。#巴里奇 #塞尔维亚 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-zLcJfDumr_4",
+      "title": "Trump says Putin will participate virtually in G20, but not Zelensky",
+      "titleZh": "特朗普表示，普京将以线上方式参加G20峰会，但泽连斯基不会参加",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-13",
+      "minutes": 5,
+      "summary": "President Donald Trump suggested that Russian President Vladimir Putin will participate virtually in next week’s G20 summit in Florida. But he added that Ukrainian President Volodymyr Zelensky will not be afforded the same opportunity.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=zLcJfDumr_4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/zLcJfDumr_4",
+      "articleUrl": "https://www.youtube.com/watch?v=zLcJfDumr_4",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "President Donald Trump suggested that Russian President Vladimir Putin will participate virtually in next week’s G20 summit in Florida.\n\nBut he added that Ukrainian President Volodymyr Zelensky will not be afforded the same opportunity.",
+      "readingTextZh": "唐纳德·特朗普总统表示，俄罗斯总统弗拉基米尔·普京将以线上方式参加下周在佛罗里达州举行的G20峰会。\n\n但他补充说，乌克兰总统弗拉基米尔·泽连斯基将不会获得同样的机会。",
+      "sentences": [
+        {
+          "en": "President Donald Trump suggested that Russian President Vladimir Putin will participate virtually in next week’s G20 summit in Florida.",
+          "zh": "唐纳德·特朗普总统表示，俄罗斯总统弗拉基米尔·普京将以线上方式参加下周在佛罗里达州举行的G20峰会。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "But he added that Ukrainian President Volodymyr Zelensky will not be afforded the same opportunity.",
+          "zh": "但他补充说，乌克兰总统弗拉基米尔·泽连斯基将不会获得同样的机会。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Trump",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says Putin will participate virtually in G20, but not Zelensky",
+          "exZh": "特朗普表示，普京将以线上方式参加G20峰会，但泽连斯基不会参加",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Putin",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says Putin will participate virtually in G20, but not Zelensky",
+          "exZh": "特朗普表示，普京将以线上方式参加G20峰会，但泽连斯基不会参加",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "participate",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says Putin will participate virtually in G20, but not Zelensky",
+          "exZh": "特朗普表示，普京将以线上方式参加G20峰会，但泽连斯基不会参加",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "virtually",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says Putin will participate virtually in G20, but not Zelensky",
+          "exZh": "特朗普表示，普京将以线上方式参加G20峰会，但泽连斯基不会参加",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-MraF_zcJzeM",
+      "title": "Everest’s ‘Green Boots’ remembered after 30 years",
+      "titleZh": "珠峰“绿靴子”30年后被铭记",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-13",
+      "minutes": 5,
+      "summary": "A deadly storm on Mount Everest in May 1996 took eight climbers’ lives, but what took place on the China side of the mountain is less widely known. CNN’s Helen Regan tells the story of Dorje Morup, known as “Green Boots,” who is still remembered by survivors of that night.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=MraF_zcJzeM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/MraF_zcJzeM",
+      "articleUrl": "https://www.youtube.com/watch?v=MraF_zcJzeM",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "A deadly storm on Mount Everest in May 1996 took eight climbers’ lives, but what took place on the China side of the mountain is less widely known.\n\nCNN’s Helen Regan tells the story of Dorje Morup, known as “Green Boots,” who is still remembered by survivors of that night.",
+      "readingTextZh": "1996年5月，珠穆朗玛峰上的一场致命风暴夺去了八名登山者的生命，但山脉中国一侧发生的事情鲜为人知。\n\nCNN的Helen Regan讲述了多杰·莫鲁普（Dorje Morup）的故事，他被称为“绿靴子”，至今仍被那晚的幸存者铭记。",
+      "sentences": [
+        {
+          "en": "A deadly storm on Mount Everest in May 1996 took eight climbers’ lives, but what took place on the China side of the mountain is less widely known.",
+          "zh": "1996年5月，珠穆朗玛峰上的一场致命风暴夺去了八名登山者的生命，但山脉中国一侧发生的事情鲜为人知。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Helen Regan tells the story of Dorje Morup, known as “Green Boots,” who is still remembered by survivors of that night.",
+          "zh": "CNN的Helen Regan讲述了多杰·莫鲁普（Dorje Morup）的故事，他被称为“绿靴子”，至今仍被那晚的幸存者铭记。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Everest",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Everest’s ‘Green Boots’ remembered after 30 years",
+          "exZh": "珠峰“绿靴子”30年后被铭记",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Green",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Everest’s ‘Green Boots’ remembered after 30 years",
+          "exZh": "珠峰“绿靴子”30年后被铭记",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Boots",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Everest’s ‘Green Boots’ remembered after 30 years",
+          "exZh": "珠峰“绿靴子”30年后被铭记",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "remembered",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Everest’s ‘Green Boots’ remembered after 30 years",
+          "exZh": "珠峰“绿靴子”30年后被铭记",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-8g7ebzOZFPs",
+      "title": "Army commander grilled over security failures in Iranian attack that killed 6 in March",
+      "titleZh": "陆军司令因3月伊朗袭击事件导致6人死亡的安全失误而受到严厉质询",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-12",
+      "minutes": 5,
+      "summary": "Lt. Gen. Patrick Frank faced intense questioning Thursday at a hearing on Capitol Hill for his nomination to lead US Northern Command and North American Aerospace Defense Command. The Army commander oversaw a review into a deadly Iranian drone attack in March which marked the first US service member deaths in the war with Iran.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=8g7ebzOZFPs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/8g7ebzOZFPs",
+      "articleUrl": "https://www.youtube.com/watch?v=8g7ebzOZFPs",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Lt.\n\nGen.\n\nPatrick Frank faced intense questioning Thursday at a hearing on Capitol Hill for his nomination to lead US Northern Command and North American Aerospace Defense Command.\n\nThe Army commander oversaw a review into a deadly Iranian drone attack in March which marked the first US service member deaths in the war with Iran.",
+      "readingTextZh": "Lt\n\n代数\n\n周四，帕特里克·弗兰克在国会山举行的听证会上，就其被提名担任美国北方司令部和北美航空航天防御司令部司令一事，接受了严厉的质询。\n\n陆军司令监督了一项针对3月份伊朗致命无人机袭击的调查，该袭击标志着美国军人在与伊朗的战争中首次死亡。",
+      "sentences": [
+        {
+          "en": "Lt.",
+          "zh": "Lt",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Gen.",
+          "zh": "代数",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Patrick Frank faced intense questioning Thursday at a hearing on Capitol Hill for his nomination to lead US Northern Command and North American Aerospace Defense Command.",
+          "zh": "周四，帕特里克·弗兰克在国会山举行的听证会上，就其被提名担任美国北方司令部和北美航空航天防御司令部司令一事，接受了严厉的质询。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The Army commander oversaw a review into a deadly Iranian drone attack in March which marked the first US service member deaths in the war with Iran.",
+          "zh": "陆军司令监督了一项针对3月份伊朗致命无人机袭击的调查，该袭击标志着美国军人在与伊朗的战争中首次死亡。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Army",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Army commander grilled over security failures in Iranian attack that killed 6 in March",
+          "exZh": "陆军司令因3月伊朗袭击事件导致6人死亡的安全失误而受到严厉质询",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "commander",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Army commander grilled over security failures in Iranian attack that killed 6 in March",
+          "exZh": "陆军司令因3月伊朗袭击事件导致6人死亡的安全失误而受到严厉质询",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "grilled",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Army commander grilled over security failures in Iranian attack that killed 6 in March",
+          "exZh": "陆军司令因3月伊朗袭击事件导致6人死亡的安全失误而受到严厉质询",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "security",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Army commander grilled over security failures in Iranian attack that killed 6 in March",
+          "exZh": "陆军司令因3月伊朗袭击事件导致6人死亡的安全失误而受到严厉质询",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-FtmUbQMyeO8",
+      "title": "Rallies held across the country demand justice for Jacky Liang",
+      "titleZh": "全国各地举行集会，要求为梁静茹讨回公道",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
       "date": "2026-12-12",
       "minutes": 5,
-      "summary": "After Brooklyn chef Jacky Liang was killed on a subway platform, New York City’s transit system is under scrutiny. Millions rely on it every day, and riders describe a lifeline with moments of worry. Transit crimes account for under 2% of city incidents, according to police. CNN’s Lorenzo Ferrigno reports.",
+      "summary": "Hundreds of people rallied across more than 80 cities to demand justice for Jacky Liang, who was killed in a violent assault on a New York City subway platform. CNN’s Mark Morales reports. #jackyliang #nyc #cnn",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=rUyjCShrEbM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/rUyjCShrEbM",
-      "articleUrl": "https://www.youtube.com/watch?v=rUyjCShrEbM",
+      "videoUrl": "https://www.youtube.com/watch?v=FtmUbQMyeO8",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/FtmUbQMyeO8",
+      "articleUrl": "https://www.youtube.com/watch?v=FtmUbQMyeO8",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "After Brooklyn chef Jacky Liang was killed on a subway platform, New York City’s transit system is under scrutiny.\n\nMillions rely on it every day, and riders describe a lifeline with moments of worry.\n\nTransit crimes account for under 2% of city incidents, according to police.\n\nCNN’s Lorenzo Ferrigno reports.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "Hundreds of people rallied across more than 80 cities to demand justice for Jacky Liang, who was killed in a violent assault on a New York City subway platform.\n\nCNN’s Mark Morales reports. #jackyliang #nyc #cnn",
+      "readingTextZh": "在80多个城市，数百人集会，要求为在纽约市地铁站台暴力袭击中丧生的Jacky Liang讨回公道。\n\nCNN的Mark Morales报道。#jackyliang #nyc #cnn",
       "sentences": [
         {
-          "en": "After Brooklyn chef Jacky Liang was killed on a subway platform, New York City’s transit system is under scrutiny.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Hundreds of people rallied across more than 80 cities to demand justice for Jacky Liang, who was killed in a violent assault on a New York City subway platform.",
+          "zh": "在80多个城市，数百人集会，要求为在纽约市地铁站台暴力袭击中丧生的Jacky Liang讨回公道。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Millions rely on it every day, and riders describe a lifeline with moments of worry.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Transit crimes account for under 2% of city incidents, according to police.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Lorenzo Ferrigno reports.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "CNN’s Mark Morales reports. #jackyliang #nyc #cnn",
+          "zh": "CNN的Mark Morales报道。#jackyliang #nyc #cnn",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Tragedy",
+          "word": "Rallies",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tragedy brings spotlight to New York’s subway",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Rallies held across the country demand justice for Jacky Liang",
+          "exZh": "全国各地举行集会，要求为梁静茹讨回公道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "brings",
+          "word": "held",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tragedy brings spotlight to New York’s subway",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Rallies held across the country demand justice for Jacky Liang",
+          "exZh": "全国各地举行集会，要求为梁静茹讨回公道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "spotlight",
+          "word": "across",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tragedy brings spotlight to New York’s subway",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Rallies held across the country demand justice for Jacky Liang",
+          "exZh": "全国各地举行集会，要求为梁静茹讨回公道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "York",
+          "word": "country",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tragedy brings spotlight to New York’s subway",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-5yJ4NqmE20A",
-      "title": "Powerful explosion in Serbian factory injures many",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-12",
-      "minutes": 5,
-      "summary": "A powerful explosion ripped through an area housing a chemical industrial compound that includes an explosives factory in Barič, a suburb of the Serbian capital, Belgrade.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=5yJ4NqmE20A",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/5yJ4NqmE20A",
-      "articleUrl": "https://www.youtube.com/watch?v=5yJ4NqmE20A",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A powerful explosion ripped through an area housing a chemical industrial compound that includes an explosives factory in Barič, a suburb of the Serbian capital, Belgrade.",
-      "readingTextZh": "该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "A powerful explosion ripped through an area housing a chemical industrial compound that includes an explosives factory in Barič, a suburb of the Serbian capital, Belgrade.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Powerful",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Powerful explosion in Serbian factory injures many",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "explosion",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Powerful explosion in Serbian factory injures many",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Serbian",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Powerful explosion in Serbian factory injures many",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "factory",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Powerful explosion in Serbian factory injures many",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-VRh5ROUJAb4",
-      "title": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-12",
-      "minutes": 5,
-      "summary": "The latest on the deadly livestreamed shooting at a Milwaukee Islamic center that officials say targeted the Muslim community. Plus, an appeals court blocks the Defense Department from punishing Sen. Mark Kelly for urging US service members in a video last year to refuse illegal orders.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=VRh5ROUJAb4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/VRh5ROUJAb4",
-      "articleUrl": "https://www.youtube.com/watch?v=VRh5ROUJAb4",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The latest on the deadly livestreamed shooting at a Milwaukee Islamic center that officials say targeted the Muslim community.\n\nPlus, an appeals court blocks the Defense Department from punishing Sen.\n\nMark Kelly for urging US service members in a video last year to refuse illegal orders.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "The latest on the deadly livestreamed shooting at a Milwaukee Islamic center that officials say targeted the Muslim community.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Plus, an appeals court blocks the Defense Department from punishing Sen.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Mark Kelly for urging US service members in a video last year to refuse illegal orders.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Mosque",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Gunman",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Wore",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Swastika",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mosque Gunman Wore Swastika, Livestreamed Deadly Attack",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-p3b7H0TvBYs",
-      "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
-      "category": "TECHNOLOGY",
-      "source": "CNN · Official Video",
-      "date": "2026-12-12",
-      "minutes": 5,
-      "summary": "CNN’s Anderson Cooper talks to Microsoft President and Vice Chairman Brad Smith about the growing dangers of unregulated AI.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=p3b7H0TvBYs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/p3b7H0TvBYs",
-      "articleUrl": "https://www.youtube.com/watch?v=p3b7H0TvBYs",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN’s Anderson Cooper talks to Microsoft President and Vice Chairman Brad Smith about the growing dangers of unregulated AI.",
-      "readingTextZh": "该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "CNN’s Anderson Cooper talks to Microsoft President and Vice Chairman Brad Smith about the growing dangers of unregulated AI.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Microsoft",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "president",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "warns",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "large",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Rallies held across the country demand justice for Jacky Liang",
+          "exZh": "全国各地举行集会，要求为梁静茹讨回公道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
