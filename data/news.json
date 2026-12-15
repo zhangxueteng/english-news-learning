@@ -1,165 +1,69 @@
 {
-  "updated_at": "2026-12-14T09:59:18.060864+00:00",
+  "updated_at": "2026-12-15T16:00:58.244805+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-91jj7uX43Xo",
-      "title": "China earthquake kills at least 61 as rescuers search for survivors in freezing weather | BBC News",
-      "titleZh": "中国地震造成至少61人死亡，救援人员在严寒天气中搜寻幸存者 | BBC新闻",
-      "level": "C1",
-      "category": "SCIENCE",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-14",
-      "minutes": 5,
-      "summary": "At least 61 people have died and more than 100 others are injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west, state media report.\n \nThe quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday. \n \nSeveral buildings and homes in the rural region collapsed, leaving dozens trapped, authorities said.\n \nHundreds of emergency responders have been dispatched to the scene, but snowy weather and icy roads are complicating search and rescue operations.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#China #Earthquake #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=91jj7uX43Xo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/91jj7uX43Xo",
-      "articleUrl": "https://www.youtube.com/watch?v=91jj7uX43Xo",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "At least 61 people have died and more than 100 others are injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west, state media report.\n\nThe quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday.\n\nSeveral buildings and homes in the rural region collapsed, leaving dozens trapped, authorities said.\n\nHundreds of emergency responders have been dispatched to the scene, but snowy weather and icy roads are complicating search and rescue operations.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "据官方媒体报道，中国西北部甘肃省山区发生5.8级地震，造成至少61人死亡，100多人受伤。\n\n地震于当地时间周一05:13（格林尼治标准时间21:13）袭击了白银市会宁县。\n\n当局表示，该农村地区的几栋建筑和房屋倒塌，导致数十人被困。\n\n数百名应急救援人员已被派往现场，但大雪天气和结冰的道路使搜救工作变得更加复杂。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "At least 61 people have died and more than 100 others are injured after a magnitude 5.8 earthquake struck the mountainous province of Gansu in China's north-west, state media report.",
-          "zh": "据官方媒体报道，中国西北部甘肃省山区发生5.8级地震，造成至少61人死亡，100多人受伤。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday.",
-          "zh": "地震于当地时间周一05:13（格林尼治标准时间21:13）袭击了白银市会宁县。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Several buildings and homes in the rural region collapsed, leaving dozens trapped, authorities said.",
-          "zh": "当局表示，该农村地区的几栋建筑和房屋倒塌，导致数十人被困。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Hundreds of emergency responders have been dispatched to the scene, but snowy weather and icy roads are complicating search and rescue operations.",
-          "zh": "数百名应急救援人员已被派往现场，但大雪天气和结冰的道路使搜救工作变得更加复杂。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "China",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "China earthquake kills at least 61 as rescuers search for survivors in freezing weather | BBC News",
-          "exZh": "中国地震造成至少61人死亡，救援人员在严寒天气中搜寻幸存者 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "earthquake",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "China earthquake kills at least 61 as rescuers search for survivors in freezing weather | BBC News",
-          "exZh": "中国地震造成至少61人死亡，救援人员在严寒天气中搜寻幸存者 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "kills",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "China earthquake kills at least 61 as rescuers search for survivors in freezing weather | BBC News",
-          "exZh": "中国地震造成至少61人死亡，救援人员在严寒天气中搜寻幸存者 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "least",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "China earthquake kills at least 61 as rescuers search for survivors in freezing weather | BBC News",
-          "exZh": "中国地震造成至少61人死亡，救援人员在严寒天气中搜寻幸存者 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-HJndPo0uKFM",
-      "title": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-      "titleZh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
-      "level": "C1",
+      "id": "video-VOf4r7EBHRw",
+      "title": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+      "titleZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=HJndPo0uKFM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/HJndPo0uKFM",
-      "articleUrl": "https://www.youtube.com/watch?v=HJndPo0uKFM",
+      "videoUrl": "https://www.youtube.com/watch?v=VOf4r7EBHRw",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/VOf4r7EBHRw",
+      "articleUrl": "https://www.youtube.com/watch?v=VOf4r7EBHRw",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-      "readingTextZh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
+      "readingText": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+      "readingTextZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
       "sentences": [
         {
-          "en": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-          "zh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
+          "en": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+          "zh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "rent",
+          "word": "Race",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-          "exZh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
+          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "free",
+          "word": "find",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-          "exZh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
+          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "shops",
+          "word": "survivors",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-          "exZh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
+          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "young",
+          "word": "dozens",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-          "exZh": "为年轻企业家提供免租金的店铺能否为高街注入新的活力？#BBC新闻",
+          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
+          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -175,39 +79,49 @@
       ]
     },
     {
-      "id": "video-u56_4WK3CEw",
-      "title": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta | BBC News",
-      "titleZh": "据报道，Facebook、Instagram和WhatsApp出现宕机，Meta遭遇“严重中断” | BBC新闻",
+      "id": "video-yLaUtAOxyDI",
+      "title": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
+      "titleZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "minutes": 5,
-      "summary": "Users across several countries, including the US and India, have reported disruptions to Meta-owned platforms.\n \nMeta has confirmed it was aware of the issues and said it was working to restore services as quickly as possible.\n \nWhatsApp Business was also experiencing significant disruptions, while users reported problems sending pictures, loading feeds and accessing Instagram altogether.\n \nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n \n#Meta #BBCNews",
+      "summary": "Warning: This video contains upsetting scenes from the start.\n \nThe police force in a small Oklahoma town has quit following public outrage over the violent arrest of a 70-year-old woman.\n \nBody camera footage shows an officer pepper-spraying Linda Mattox and repeatedly using a stun gun on her after she refused to get out of her vehicle during a traffic stop.\n \nThe police chief announced that the officer would be relieved of his duties, before resigning alongside the force's two other officers.\n \nAn investigation into the officer's actions is ongoing and has been referred to the FBI.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Oklahoma #Police #BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=u56_4WK3CEw",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/u56_4WK3CEw",
-      "articleUrl": "https://www.youtube.com/watch?v=u56_4WK3CEw",
+      "videoUrl": "https://www.youtube.com/watch?v=yLaUtAOxyDI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/yLaUtAOxyDI",
+      "articleUrl": "https://www.youtube.com/watch?v=yLaUtAOxyDI",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Users across several countries, including the US and India, have reported disruptions to Meta-owned platforms.\n\nMeta has confirmed it was aware of the issues and said it was working to restore services as quickly as possible.\n\nWhatsApp Business was also experiencing significant disruptions, while users reported problems sending pictures, loading feeds and accessing Instagram altogether.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "包括美国和印度在内的多个国家/地区的用户报告称，Meta 旗下的平台出现了中断。\n\nMeta已确认其知悉这些问题，并表示正在努力尽快恢复服务。\n\nWhatsApp Business 也出现了严重的中断，用户报告称无法发送图片、加载动态和访问 Instagram。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Warning: This video contains upsetting scenes from the start.\n\nThe police force in a small Oklahoma town has quit following public outrage over the violent arrest of a 70-year-old woman.\n\nBody camera footage shows an officer pepper-spraying Linda Mattox and repeatedly using a stun gun on her after she refused to get out of her vehicle during a traffic stop.\n\nThe police chief announced that the officer would be relieved of his duties, before resigning alongside the force's two other officers.\n\nAn investigation into the officer's actions is ongoing and has been referred to the FBI.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "警告：此视频从一开始就包含令人不安的场景。\n\n俄克拉荷马州一个小镇的警察部队因一名70岁老妇人遭暴力逮捕而引发的公众愤怒而集体辞职。\n\n随身摄像头录像显示，在一次交通拦截中，琳达·马托克斯拒绝下车，一名警官朝她喷洒胡椒喷雾，并反复对她使用电击枪。\n\n警察局长宣布该警官将被免职，随后该警官与该局另外两名警官一同辞职。\n\n对该警官行为的调查正在进行中，并已移交给联邦调查局。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Users across several countries, including the US and India, have reported disruptions to Meta-owned platforms.",
-          "zh": "包括美国和印度在内的多个国家/地区的用户报告称，Meta 旗下的平台出现了中断。",
+          "en": "Warning: This video contains upsetting scenes from the start.",
+          "zh": "警告：此视频从一开始就包含令人不安的场景。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Meta has confirmed it was aware of the issues and said it was working to restore services as quickly as possible.",
-          "zh": "Meta已确认其知悉这些问题，并表示正在努力尽快恢复服务。",
+          "en": "The police force in a small Oklahoma town has quit following public outrage over the violent arrest of a 70-year-old woman.",
+          "zh": "俄克拉荷马州一个小镇的警察部队因一名70岁老妇人遭暴力逮捕而引发的公众愤怒而集体辞职。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "WhatsApp Business was also experiencing significant disruptions, while users reported problems sending pictures, loading feeds and accessing Instagram altogether.",
-          "zh": "WhatsApp Business 也出现了严重的中断，用户报告称无法发送图片、加载动态和访问 Instagram。",
+          "en": "Body camera footage shows an officer pepper-spraying Linda Mattox and repeatedly using a stun gun on her after she refused to get out of her vehicle during a traffic stop.",
+          "zh": "随身摄像头录像显示，在一次交通拦截中，琳达·马托克斯拒绝下车，一名警官朝她喷洒胡椒喷雾，并反复对她使用电击枪。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The police chief announced that the officer would be relieved of his duties, before resigning alongside the force's two other officers.",
+          "zh": "警察局长宣布该警官将被免职，随后该警官与该局另外两名警官一同辞职。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "An investigation into the officer's actions is ongoing and has been referred to the FBI.",
+          "zh": "对该警官行为的调查正在进行中，并已移交给联邦调查局。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -218,39 +132,39 @@
       ],
       "vocab": [
         {
-          "word": "Facebook",
+          "word": "Oklahoma",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta | BBC News",
-          "exZh": "据报道，Facebook、Instagram和WhatsApp出现宕机，Meta遭遇“严重中断” | BBC新闻",
+          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
+          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Instagram",
+          "word": "police",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta | BBC News",
-          "exZh": "据报道，Facebook、Instagram和WhatsApp出现宕机，Meta遭遇“严重中断” | BBC新闻",
+          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
+          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "WhatsApp",
+          "word": "force",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta | BBC News",
-          "exZh": "据报道，Facebook、Instagram和WhatsApp出现宕机，Meta遭遇“严重中断” | BBC新闻",
+          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
+          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "outages",
+          "word": "quits",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta | BBC News",
-          "exZh": "据报道，Facebook、Instagram和WhatsApp出现宕机，Meta遭遇“严重中断” | BBC新闻",
+          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
+          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -266,107 +180,67 @@
       ]
     },
     {
-      "id": "video-LHTmxeoBB0U",
-      "title": "Joanne Young: The Newsnight Interview",
-      "titleZh": "Joanne Young：《新闻夜线》采访",
-      "level": "A2",
+      "id": "video-aLoFmPuC5Qs",
+      "title": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+      "titleZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "minutes": 5,
-      "summary": "Joanne Young, whose husband drugged and raped her for years and allowed other men to abuse her while unconscious, has said it could happen to anyone.\n \nIn an exclusive interview with BBC Newsnight, Joanne said she had no memory of the prolonged sexual abuse. She said she previously thought her 20-year marriage had been \"happy\".\n \nPhilip Young, a former Conservative councillor and businessman, pleaded guilty earlier this year to 56 sexual offences, including 48 against Joanne. They included drugging, sexually assaulting and raping her.\n \nHe posted explicit photos of the abuse online to \"advertise\" for other men to also rape and abuse Joanne. She now describes her husband as \"evil\".\n \nDetails of help and support with sexual abuse or violence are available at BBC Action Line.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=LHTmxeoBB0U",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/LHTmxeoBB0U",
-      "articleUrl": "https://www.youtube.com/watch?v=LHTmxeoBB0U",
+      "videoUrl": "https://www.youtube.com/watch?v=aLoFmPuC5Qs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/aLoFmPuC5Qs",
+      "articleUrl": "https://www.youtube.com/watch?v=aLoFmPuC5Qs",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Joanne Young, whose husband drugged and raped her for years and allowed other men to abuse her while unconscious, has said it could happen to anyone.\n\nIn an exclusive interview with BBC Newsnight, Joanne said she had no memory of the prolonged sexual abuse.\n\nShe said she previously thought her 20-year marriage had been \"happy\".\n\nPhilip Young, a former Conservative councillor and businessman, pleaded guilty earlier this year to 56 sexual offences, including 48 against Joanne.\n\nThey included drugging, sexually assaulting and raping her.\n\nHe posted explicit photos of the abuse online to \"advertise\" for other men to also rape and abuse Joanne.\n\nShe now describes her husband as \"evil\".\n\nDetails of help and support with sexual abuse or violence are available at BBC Action Line.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "乔安妮·杨（Joanne Young）的丈夫多年来一直对她下药并强奸她，还让其他男人在她神志不清时虐待她。乔安妮表示，这样的事情可能发生在任何人身上。\n\n在接受BBC《新闻之夜》独家采访时，乔安娜表示，她对这段长期的性虐待毫无记忆。\n\n她说，她以前认为自己20年的婚姻是“幸福的”。\n\n菲利普·杨（Philip Young）曾是一名保守党议员和商人，今年早些时候他承认犯有56项性犯罪，其中包括48项针对乔安的性犯罪。\n\n这些行为包括下药、性侵和强奸。\n\n他将虐待的露骨照片发布到网上，以“宣传”让其他男人也来强奸和虐待乔安。\n\n她现在将丈夫描述为“邪恶之人”。\n\n有关性虐待或性暴力的帮助和支持详情，请访问BBC行动热线。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+      "readingTextZh": "被14岁同学杀害的女童的母亲提起诉讼。#BBC新闻",
       "sentences": [
         {
-          "en": "Joanne Young, whose husband drugged and raped her for years and allowed other men to abuse her while unconscious, has said it could happen to anyone.",
-          "zh": "乔安妮·杨（Joanne Young）的丈夫多年来一直对她下药并强奸她，还让其他男人在她神志不清时虐待她。乔安妮表示，这样的事情可能发生在任何人身上。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In an exclusive interview with BBC Newsnight, Joanne said she had no memory of the prolonged sexual abuse.",
-          "zh": "在接受BBC《新闻之夜》独家采访时，乔安娜表示，她对这段长期的性虐待毫无记忆。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "She said she previously thought her 20-year marriage had been \"happy\".",
-          "zh": "她说，她以前认为自己20年的婚姻是“幸福的”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Philip Young, a former Conservative councillor and businessman, pleaded guilty earlier this year to 56 sexual offences, including 48 against Joanne.",
-          "zh": "菲利普·杨（Philip Young）曾是一名保守党议员和商人，今年早些时候他承认犯有56项性犯罪，其中包括48项针对乔安的性犯罪。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "They included drugging, sexually assaulting and raping her.",
-          "zh": "这些行为包括下药、性侵和强奸。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He posted explicit photos of the abuse online to \"advertise\" for other men to also rape and abuse Joanne.",
-          "zh": "他将虐待的露骨照片发布到网上，以“宣传”让其他男人也来强奸和虐待乔安。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "She now describes her husband as \"evil\".",
-          "zh": "她现在将丈夫描述为“邪恶之人”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Details of help and support with sexual abuse or violence are available at BBC Action Line.",
-          "zh": "有关性虐待或性暴力的帮助和支持详情，请访问BBC行动热线。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "en": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+          "zh": "被14岁同学杀害的女童的母亲提起诉讼。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Joanne",
+          "word": "Mother",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Joanne Young: The Newsnight Interview",
-          "exZh": "Joanne Young：《新闻夜线》采访",
+          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Young",
+          "word": "girl",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Joanne Young: The Newsnight Interview",
-          "exZh": "Joanne Young：《新闻夜线》采访",
+          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Newsnight",
+          "word": "killed",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Joanne Young: The Newsnight Interview",
-          "exZh": "Joanne Young：《新闻夜线》采访",
+          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Interview",
+          "word": "year",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Joanne Young: The Newsnight Interview",
-          "exZh": "Joanne Young：《新闻夜线》采访",
+          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
+          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -382,267 +256,59 @@
       ]
     },
     {
-      "id": "video-wmtfoSw4TDc",
-      "title": "Serbia reckons with aftermath from deadly blasts at explosives factory",
-      "titleZh": "塞尔维亚正在应对爆炸品工厂发生致命爆炸后的影响",
-      "level": "B1",
+      "id": "video-ZuR7Ab7wt8o",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
+      "titleZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
+      "level": "C1",
       "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-14",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-15",
       "minutes": 5,
-      "summary": "The death toll has risen to at least 14 after a wave of blasts at an explosives factory near the Serbian capital Belgrade.",
+      "summary": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.\n \nSpeaking to reporters in Miami, Trump said \"you have to get President Zelensky also. He has to work on it also\".\n \nEuropean leaders had earlier aimed their criticism at Putin, with UK Prime Minister Andy Burnham saying he was the \"one person who could end the killing now\".\n \nThe Russian president, who was appearing via video link, denied Russia had invaded Ukraine.\n \nUkraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.\n \nSubscribe here: http://bit.ly/1rbfUog \n\nFor more news, analysis and features, visit: www.bbc.com/news\n \n#US #G20 #Russia #BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=wmtfoSw4TDc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/wmtfoSw4TDc",
-      "articleUrl": "https://www.youtube.com/watch?v=wmtfoSw4TDc",
+      "videoUrl": "https://www.youtube.com/watch?v=ZuR7Ab7wt8o",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZuR7Ab7wt8o",
+      "articleUrl": "https://www.youtube.com/watch?v=ZuR7Ab7wt8o",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The death toll has risen to at least 14 after a wave of blasts at an explosives factory near the Serbian capital Belgrade.",
-      "readingTextZh": "塞尔维亚首都贝尔格莱德附近一家爆炸物工厂发生一连串爆炸后，死亡人数已升至至少14人。",
+      "readingText": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.\n\nSpeaking to reporters in Miami, Trump said \"you have to get President Zelensky also.\n\nHe has to work on it also\".\n\nEuropean leaders had earlier aimed their criticism at Putin, with UK Prime Minister Andy Burnham saying he was the \"one person who could end the killing now\".\n\nThe Russian president, who was appearing via video link, denied Russia had invaded Ukraine.\n\nUkraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.\n\nFor more news, analysis and features, visit: www.bbc.com/news",
+      "readingTextZh": "美国总统唐纳德·特朗普表示，要结束乌克兰战争，“需要双方共同努力”，在G20峰会的第一天就回击了对俄罗斯总统弗拉基米尔·普京的批评。\n\n特朗普在迈阿密对记者表示：“你们也得把泽连斯基总统找来。\n\n他也必须努力。”\n\n欧洲领导人此前曾批评普京，英国首相安迪·伯纳姆（Andy Burnham）表示，他是“唯一能够立即停止杀戮的人”。\n\n俄罗斯总统通过视频连线出镜，否认俄罗斯入侵乌克兰。\n\n未受邀出席的乌克兰总统弗拉基米尔·泽连斯基表示，只有“来自世界，首先是来自美国的压力”才能结束这场冲突。\n\n如需了解更多新闻、分析和专题报道，请访问：www.bbc.com/news",
       "sentences": [
         {
-          "en": "The death toll has risen to at least 14 after a wave of blasts at an explosives factory near the Serbian capital Belgrade.",
-          "zh": "塞尔维亚首都贝尔格莱德附近一家爆炸物工厂发生一连串爆炸后，死亡人数已升至至少14人。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Serbia",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia reckons with aftermath from deadly blasts at explosives factory",
-          "exZh": "塞尔维亚正在应对爆炸品工厂发生致命爆炸后的影响",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "reckons",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia reckons with aftermath from deadly blasts at explosives factory",
-          "exZh": "塞尔维亚正在应对爆炸品工厂发生致命爆炸后的影响",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "aftermath",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia reckons with aftermath from deadly blasts at explosives factory",
-          "exZh": "塞尔维亚正在应对爆炸品工厂发生致命爆炸后的影响",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "deadly",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia reckons with aftermath from deadly blasts at explosives factory",
-          "exZh": "塞尔维亚正在应对爆炸品工厂发生致命爆炸后的影响",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-lfInKgAbabs",
-      "title": "Scary and hairy Krampus takes over Munich’s old town",
-      "titleZh": "可怕的毛茸茸克朗普斯占领了慕尼黑老城区",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-14",
-      "minutes": 5,
-      "summary": "A Krampus parade was held in Munich, Germany on Sunday. Known as the dark counterpart of Saint Nicholas, Krampus is a traditional figure in Central and Eastern Alpine folklore, meant to frighten misbehaving children and scare away a dark winter.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=lfInKgAbabs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/lfInKgAbabs",
-      "articleUrl": "https://www.youtube.com/watch?v=lfInKgAbabs",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A Krampus parade was held in Munich, Germany on Sunday.\n\nKnown as the dark counterpart of Saint Nicholas, Krampus is a traditional figure in Central and Eastern Alpine folklore, meant to frighten misbehaving children and scare away a dark winter.",
-      "readingTextZh": "周日，德国慕尼黑举行了一场克朗普斯游行。\n\n克朗普斯被誉为圣尼古拉斯的黑暗对立面，是中欧和东欧阿尔卑斯山民间传说中的传统人物，旨在吓唬行为不端的孩子，并驱散黑暗的冬天。",
-      "sentences": [
-        {
-          "en": "A Krampus parade was held in Munich, Germany on Sunday.",
-          "zh": "周日，德国慕尼黑举行了一场克朗普斯游行。",
+          "en": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.",
+          "zh": "美国总统唐纳德·特朗普表示，要结束乌克兰战争，“需要双方共同努力”，在G20峰会的第一天就回击了对俄罗斯总统弗拉基米尔·普京的批评。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Known as the dark counterpart of Saint Nicholas, Krampus is a traditional figure in Central and Eastern Alpine folklore, meant to frighten misbehaving children and scare away a dark winter.",
-          "zh": "克朗普斯被誉为圣尼古拉斯的黑暗对立面，是中欧和东欧阿尔卑斯山民间传说中的传统人物，旨在吓唬行为不端的孩子，并驱散黑暗的冬天。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Scary",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Scary and hairy Krampus takes over Munich’s old town",
-          "exZh": "可怕的毛茸茸克朗普斯占领了慕尼黑老城区",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "hairy",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Scary and hairy Krampus takes over Munich’s old town",
-          "exZh": "可怕的毛茸茸克朗普斯占领了慕尼黑老城区",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Krampus",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Scary and hairy Krampus takes over Munich’s old town",
-          "exZh": "可怕的毛茸茸克朗普斯占领了慕尼黑老城区",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "takes",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Scary and hairy Krampus takes over Munich’s old town",
-          "exZh": "可怕的毛茸茸克朗普斯占领了慕尼黑老城区",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-OmT8ZcPaj4o",
-      "title": "‘Up’ inspired house takes flight in California",
-      "titleZh": "受《飞屋环游记》启发建造的房屋在加利福尼亚州“飞”了起来",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-14",
-      "minutes": 5,
-      "summary": "A house carried by 609 helium balloons and inspired by the Pixar film “Up” took flight in Southern California and flew 80 miles at up to nearly 11,000 feet in the air.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=OmT8ZcPaj4o",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/OmT8ZcPaj4o",
-      "articleUrl": "https://www.youtube.com/watch?v=OmT8ZcPaj4o",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A house carried by 609 helium balloons and inspired by the Pixar film “Up” took flight in Southern California and flew 80 miles at up to nearly 11,000 feet in the air.",
-      "readingTextZh": "一栋由609个氦气球承载的房屋，灵感源自皮克斯电影《飞屋环游记》，在南加州升空，飞行了80英里，最高飞行高度接近11000英尺。",
-      "sentences": [
-        {
-          "en": "A house carried by 609 helium balloons and inspired by the Pixar film “Up” took flight in Southern California and flew 80 miles at up to nearly 11,000 feet in the air.",
-          "zh": "一栋由609个氦气球承载的房屋，灵感源自皮克斯电影《飞屋环游记》，在南加州升空，飞行了80英里，最高飞行高度接近11000英尺。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "inspired",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Up’ inspired house takes flight in California",
-          "exZh": "受《飞屋环游记》启发建造的房屋在加利福尼亚州“飞”了起来",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "house",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Up’ inspired house takes flight in California",
-          "exZh": "受《飞屋环游记》启发建造的房屋在加利福尼亚州“飞”了起来",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "takes",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Up’ inspired house takes flight in California",
-          "exZh": "受《飞屋环游记》启发建造的房屋在加利福尼亚州“飞”了起来",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "flight",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Up’ inspired house takes flight in California",
-          "exZh": "受《飞屋环游记》启发建造的房屋在加利福尼亚州“飞”了起来",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-71o0IcjnkdY",
-      "title": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-      "titleZh": "特朗普准备主持G20峰会，习近平即将与会，Nvidia事件的影响若隐若现",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-14",
-      "minutes": 5,
-      "summary": "President Donald Trump prepares to welcome world leaders for the Group of 20 summit in Miami. CNN’s Julia Benbrook reports.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=71o0IcjnkdY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/71o0IcjnkdY",
-      "articleUrl": "https://www.youtube.com/watch?v=71o0IcjnkdY",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump prepares to welcome world leaders for the Group of 20 summit in Miami.\n\nCNN’s Julia Benbrook reports.",
-      "readingTextZh": "唐纳德·特朗普总统正准备在迈阿密迎接前来参加二十国集团峰会的世界各国领导人。\n\nCNN的Julia Benbrook报道。",
-      "sentences": [
-        {
-          "en": "President Donald Trump prepares to welcome world leaders for the Group of 20 summit in Miami.",
-          "zh": "唐纳德·特朗普总统正准备在迈阿密迎接前来参加二十国集团峰会的世界各国领导人。",
+          "en": "Speaking to reporters in Miami, Trump said \"you have to get President Zelensky also.",
+          "zh": "特朗普在迈阿密对记者表示：“你们也得把泽连斯基总统找来。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Julia Benbrook reports.",
-          "zh": "CNN的Julia Benbrook报道。",
+          "en": "He has to work on it also\".",
+          "zh": "他也必须努力。”",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "European leaders had earlier aimed their criticism at Putin, with UK Prime Minister Andy Burnham saying he was the \"one person who could end the killing now\".",
+          "zh": "欧洲领导人此前曾批评普京，英国首相安迪·伯纳姆（Andy Burnham）表示，他是“唯一能够立即停止杀戮的人”。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The Russian president, who was appearing via video link, denied Russia had invaded Ukraine.",
+          "zh": "俄罗斯总统通过视频连线出镜，否认俄罗斯入侵乌克兰。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Ukraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.",
+          "zh": "未受邀出席的乌克兰总统弗拉基米尔·泽连斯基表示，只有“来自世界，首先是来自美国的压力”才能结束这场冲突。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For more news, analysis and features, visit: www.bbc.com/news",
+          "zh": "如需了解更多新闻、分析和专题报道，请访问：www.bbc.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
@@ -652,35 +318,364 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-          "exZh": "特朗普准备主持G20峰会，习近平即将与会，Nvidia事件的影响若隐若现",
+          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
+          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "prepared",
+          "word": "takes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-          "exZh": "特朗普准备主持G20峰会，习近平即将与会，Nvidia事件的影响若隐若现",
+          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
+          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "host",
+          "word": "tango'",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-          "exZh": "特朗普准备主持G20峰会，习近平即将与会，Nvidia事件的影响若隐若现",
+          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
+          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "ahead",
+          "word": "Ukraine",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-          "exZh": "特朗普准备主持G20峰会，习近平即将与会，Nvidia事件的影响若隐若现",
+          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
+          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-gwKk_mTmegA",
+      "title": "Live: Trump hosts G20 meeting on AI innovation & energy production",
+      "titleZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-15",
+      "minutes": 5,
+      "summary": "President Donald Trump kicks off the second day of the G20 summit in Miami with a multilateral signing ceremony, followed by plenary discussions on global energy production and advancements in AI technology. \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#G20 #Trump #News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=gwKk_mTmegA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/gwKk_mTmegA",
+      "articleUrl": "https://www.youtube.com/watch?v=gwKk_mTmegA",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "President Donald Trump kicks off the second day of the G20 summit in Miami with a multilateral signing ceremony, followed by plenary discussions on global energy production and advancements in AI technology.\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+      "readingTextZh": "唐纳德·特朗普总统在迈阿密举行的G20峰会第二天以多边签约仪式拉开帷幕，随后将举行关于全球能源生产和人工智能技术进步的全体讨论。\n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+      "sentences": [
+        {
+          "en": "President Donald Trump kicks off the second day of the G20 summit in Miami with a multilateral signing ceremony, followed by plenary discussions on global energy production and advancements in AI technology.",
+          "zh": "唐纳德·特朗普总统在迈阿密举行的G20峰会第二天以多边签约仪式拉开帷幕，随后将举行关于全球能源生产和人工智能技术进步的全体讨论。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Watch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+          "zh": "通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Live",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
+          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Trump",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
+          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "hosts",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
+          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "meeting",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
+          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-VIf4PJI07jA",
+      "title": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
+      "titleZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-15",
+      "minutes": 5,
+      "summary": "Julianne Moore and Andrew Scott talk about how they have known each other for 20 years, the possibility of working together in the future and how Julianne once accidentally revealed Andrew’s private Instagram in this behind-the-scenes of their Actors on Actors episode with CNN's Elizabeth Wagmeister. \n\nStream the full episode now on CNN with an All Access subscription: https://cnn.it/4CXNfNl  \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#actorsonactors #juliannemoore #andrewscott",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=VIf4PJI07jA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/VIf4PJI07jA",
+      "articleUrl": "https://www.youtube.com/watch?v=VIf4PJI07jA",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Julianne Moore and Andrew Scott talk about how they have known each other for 20 years, the possibility of working together in the future and how Julianne once accidentally revealed Andrew’s private Instagram in this behind-the-scenes of their Actors on Actors episode with CNN's Elizabeth Wagmeister.\n\nStream the full episode now on CNN with an All Access subscription:   \n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+      "readingTextZh": "朱丽安·摩尔（Julianne Moore）和安德鲁·斯科特（Andrew Scott）在CNN的伊丽莎白·瓦格迈斯特（Elizabeth Wagmeister）主持的《演员对谈》（Actors on Actors）幕后花絮中，谈到了他们相识20年的经历、未来合作的可能性，以及朱丽安曾不小心泄露安德鲁私人Instagram账号的趣事。\n\n订阅全方位通行证，即可在 CNN 上观看完整节目：   \n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+      "sentences": [
+        {
+          "en": "Julianne Moore and Andrew Scott talk about how they have known each other for 20 years, the possibility of working together in the future and how Julianne once accidentally revealed Andrew’s private Instagram in this behind-the-scenes of their Actors on Actors episode with CNN's Elizabeth Wagmeister.",
+          "zh": "朱丽安·摩尔（Julianne Moore）和安德鲁·斯科特（Andrew Scott）在CNN的伊丽莎白·瓦格迈斯特（Elizabeth Wagmeister）主持的《演员对谈》（Actors on Actors）幕后花絮中，谈到了他们相识20年的经历、未来合作的可能性，以及朱丽安曾不小心泄露安德鲁私人Instagram账号的趣事。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Stream the full episode now on CNN with an All Access subscription:   \n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+          "zh": "订阅全方位通行证，即可在 CNN 上观看完整节目：   \n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Julianne",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
+          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Moore",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
+          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Andrew",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
+          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Scott",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
+          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-fYDI4py7j6U",
+      "title": "Legal experts react to new video of deadly NYC subway beating",
+      "titleZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-15",
+      "minutes": 5,
+      "summary": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two teens and a 12-year-old on a New York subway platform.\n\nA judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York subway platform, will continue to be charged as an adult, rejecting a defense request to move his case to Family Court.\n\n0:00 New video shows moments leading up to deadly NYC subway attack\n0:32 CNN’s Randi Kaye breaks down what the newly released video shows\n5:18 CNN legal analyst Joey Jackson on ruling that 17-year-old will be tried as adult\n8:50 Former judge & criminal defense attorney react to new video & judge’s decision\n14:02 Former judge & former NYC mayor explain law on juveniles charged as adults\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#JackyLiang #NYC #News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=fYDI4py7j6U",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/fYDI4py7j6U",
+      "articleUrl": "https://www.youtube.com/watch?v=fYDI4py7j6U",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two teens and a 12-year-old on a New York subway platform.\n\nA judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York subway platform, will continue to be charged as an adult, rejecting a defense request to move his case to Family Court.",
+      "readingTextZh": "周一在法庭上播放的视频让公众更全面地了解了布鲁克林厨师梁介蔡（Liang Jie Cai）惨遭杀害的前后经过。梁介蔡在与两名青少年和一名12岁儿童在纽约地铁站台上发生冲突后身受重伤，随后不治身亡。\n\n周一，一名法官裁定，17岁的Naizaya Gaddist因在纽约地铁站台上殴打布鲁克林厨师梁杰蔡（音译）致死而被起诉，将继续作为成年人受到起诉，驳回了辩护方将该案移交家庭法院的请求。",
+      "sentences": [
+        {
+          "en": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two teens and a 12-year-old on a New York subway platform.",
+          "zh": "周一在法庭上播放的视频让公众更全面地了解了布鲁克林厨师梁介蔡（Liang Jie Cai）惨遭杀害的前后经过。梁介蔡在与两名青少年和一名12岁儿童在纽约地铁站台上发生冲突后身受重伤，随后不治身亡。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "A judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York subway platform, will continue to be charged as an adult, rejecting a defense request to move his case to Family Court.",
+          "zh": "周一，一名法官裁定，17岁的Naizaya Gaddist因在纽约地铁站台上殴打布鲁克林厨师梁杰蔡（音译）致死而被起诉，将继续作为成年人受到起诉，驳回了辩护方将该案移交家庭法院的请求。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Legal",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Legal experts react to new video of deadly NYC subway beating",
+          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "experts",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Legal experts react to new video of deadly NYC subway beating",
+          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "react",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Legal experts react to new video of deadly NYC subway beating",
+          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "video",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Legal experts react to new video of deadly NYC subway beating",
+          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-9J1dLKwGOS0",
+      "title": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
+      "titleZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-15",
+      "minutes": 5,
+      "summary": "A fire broke out at City Tower in the center of Jerusalem late Monday night. Residents of the tower waved flashlights to call for rescue. Authorities say they rescued dozens of people from the burning building.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=9J1dLKwGOS0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/9J1dLKwGOS0",
+      "articleUrl": "https://www.youtube.com/watch?v=9J1dLKwGOS0",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "A fire broke out at City Tower in the center of Jerusalem late Monday night.\n\nResidents of the tower waved flashlights to call for rescue.\n\nAuthorities say they rescued dozens of people from the burning building.",
+      "readingTextZh": "周一深夜，耶路撒冷市中心的城市大厦（City Tower）发生火灾。\n\n大楼的住户挥舞着手电筒呼救。\n\n当局表示，他们从着火的建筑物中救出了数十人。",
+      "sentences": [
+        {
+          "en": "A fire broke out at City Tower in the center of Jerusalem late Monday night.",
+          "zh": "周一深夜，耶路撒冷市中心的城市大厦（City Tower）发生火灾。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Residents of the tower waved flashlights to call for rescue.",
+          "zh": "大楼的住户挥舞着手电筒呼救。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Authorities say they rescued dozens of people from the burning building.",
+          "zh": "当局表示，他们从着火的建筑物中救出了数十人。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Dozens",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
+          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "rescued",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
+          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "story",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
+          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "skyscraper",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
+          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
