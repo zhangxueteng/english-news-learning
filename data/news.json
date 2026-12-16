@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-15T16:00:58.244805+00:00",
+  "updated_at": "2026-12-16T09:50:16.085898+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-VOf4r7EBHRw",
-      "title": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-      "titleZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+      "id": "video-pp0VvPJOk8Y",
+      "title": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
+      "titleZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=VOf4r7EBHRw",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/VOf4r7EBHRw",
-      "articleUrl": "https://www.youtube.com/watch?v=VOf4r7EBHRw",
+      "videoUrl": "https://www.youtube.com/watch?v=pp0VvPJOk8Y",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/pp0VvPJOk8Y",
+      "articleUrl": "https://www.youtube.com/watch?v=pp0VvPJOk8Y",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-      "readingTextZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-          "zh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Race",
+          "word": "Tesco",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
+          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "find",
+          "word": "meal",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
+          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "survivors",
+          "word": "deal",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
+          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "dozens",
+          "word": "drone",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Race to find survivors as dozens still trapped in India coal mine. #BBCNews",
-          "exZh": "正在争分夺秒地寻找幸存者，印度煤矿仍有数十人被困。#BBC新闻",
+          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
+          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -79,49 +79,120 @@
       ]
     },
     {
-      "id": "video-yLaUtAOxyDI",
-      "title": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
-      "titleZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
+      "id": "video-TCJn7vNs8Y0",
+      "title": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+      "titleZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
-      "summary": "Warning: This video contains upsetting scenes from the start.\n \nThe police force in a small Oklahoma town has quit following public outrage over the violent arrest of a 70-year-old woman.\n \nBody camera footage shows an officer pepper-spraying Linda Mattox and repeatedly using a stun gun on her after she refused to get out of her vehicle during a traffic stop.\n \nThe police chief announced that the officer would be relieved of his duties, before resigning alongside the force's two other officers.\n \nAn investigation into the officer's actions is ongoing and has been referred to the FBI.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Oklahoma #Police #BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=yLaUtAOxyDI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/yLaUtAOxyDI",
-      "articleUrl": "https://www.youtube.com/watch?v=yLaUtAOxyDI",
+      "videoUrl": "https://www.youtube.com/watch?v=TCJn7vNs8Y0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/TCJn7vNs8Y0",
+      "articleUrl": "https://www.youtube.com/watch?v=TCJn7vNs8Y0",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Warning: This video contains upsetting scenes from the start.\n\nThe police force in a small Oklahoma town has quit following public outrage over the violent arrest of a 70-year-old woman.\n\nBody camera footage shows an officer pepper-spraying Linda Mattox and repeatedly using a stun gun on her after she refused to get out of her vehicle during a traffic stop.\n\nThe police chief announced that the officer would be relieved of his duties, before resigning alongside the force's two other officers.\n\nAn investigation into the officer's actions is ongoing and has been referred to the FBI.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "警告：此视频从一开始就包含令人不安的场景。\n\n俄克拉荷马州一个小镇的警察部队因一名70岁老妇人遭暴力逮捕而引发的公众愤怒而集体辞职。\n\n随身摄像头录像显示，在一次交通拦截中，琳达·马托克斯拒绝下车，一名警官朝她喷洒胡椒喷雾，并反复对她使用电击枪。\n\n警察局长宣布该警官将被免职，随后该警官与该局另外两名警官一同辞职。\n\n对该警官行为的调查正在进行中，并已移交给联邦调查局。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+      "readingTextZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
       "sentences": [
         {
-          "en": "Warning: This video contains upsetting scenes from the start.",
-          "zh": "警告：此视频从一开始就包含令人不安的场景。",
+          "en": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+          "zh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Tear",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "explosions",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Hezbollah",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "protesters",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-0yDWJxmmV0E",
+      "title": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
+      "titleZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-16",
+      "minutes": 5,
+      "summary": "Many migrants reach the Canary Islands by boat from West Africa. But the journey is dangerous - hundreds died in a recent tragedy after setting sail from Senegal.\n\nThe coastal town of Bargny, just south of Dakar, is where many of these boats depart from. \n\nThe BBC’s Simi Jolaoso visited to find out why so many still make the deadly journey. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews #Senegal #Migrants",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=0yDWJxmmV0E",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/0yDWJxmmV0E",
+      "articleUrl": "https://www.youtube.com/watch?v=0yDWJxmmV0E",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Many migrants reach the Canary Islands by boat from West Africa.\n\nBut the journey is dangerous - hundreds died in a recent tragedy after setting sail from Senegal.\n\nThe coastal town of Bargny, just south of Dakar, is where many of these boats depart from.\n\nThe BBC’s Simi Jolaoso visited to find out why so many still make the deadly journey.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "许多移民从西非乘船抵达加那利群岛。\n\n但这段旅程充满危险——最近发生的一场悲剧中，数百人在从塞内加尔启航后丧生。\n\n达喀尔以南的沿海城镇巴尔尼是许多这些船只的出发地。\n\nBBC的西米·乔拉奥索（Simi Jolaoso）前来探访，以了解为何仍有如此多的人踏上这条致命的旅程。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Many migrants reach the Canary Islands by boat from West Africa.",
+          "zh": "许多移民从西非乘船抵达加那利群岛。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The police force in a small Oklahoma town has quit following public outrage over the violent arrest of a 70-year-old woman.",
-          "zh": "俄克拉荷马州一个小镇的警察部队因一名70岁老妇人遭暴力逮捕而引发的公众愤怒而集体辞职。",
+          "en": "But the journey is dangerous - hundreds died in a recent tragedy after setting sail from Senegal.",
+          "zh": "但这段旅程充满危险——最近发生的一场悲剧中，数百人在从塞内加尔启航后丧生。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Body camera footage shows an officer pepper-spraying Linda Mattox and repeatedly using a stun gun on her after she refused to get out of her vehicle during a traffic stop.",
-          "zh": "随身摄像头录像显示，在一次交通拦截中，琳达·马托克斯拒绝下车，一名警官朝她喷洒胡椒喷雾，并反复对她使用电击枪。",
+          "en": "The coastal town of Bargny, just south of Dakar, is where many of these boats depart from.",
+          "zh": "达喀尔以南的沿海城镇巴尔尼是许多这些船只的出发地。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The police chief announced that the officer would be relieved of his duties, before resigning alongside the force's two other officers.",
-          "zh": "警察局长宣布该警官将被免职，随后该警官与该局另外两名警官一同辞职。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "An investigation into the officer's actions is ongoing and has been referred to the FBI.",
-          "zh": "对该警官行为的调查正在进行中，并已移交给联邦调查局。",
+          "en": "The BBC’s Simi Jolaoso visited to find out why so many still make the deadly journey.",
+          "zh": "BBC的西米·乔拉奥索（Simi Jolaoso）前来探访，以了解为何仍有如此多的人踏上这条致命的旅程。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -132,39 +203,39 @@
       ],
       "vocab": [
         {
-          "word": "Oklahoma",
+          "word": "Hundreds",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
-          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
+          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
+          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "police",
+          "word": "died",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
-          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
+          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
+          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "force",
+          "word": "leaving",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
-          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
+          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
+          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "quits",
+          "word": "Senegal",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Oklahoma police force quits amid outrage over woman's arrest | BBC News",
-          "exZh": "俄克拉荷马州警察因对女性的逮捕引发众怒而集体辞职 | BBC新闻",
+          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
+          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -180,67 +251,67 @@
       ]
     },
     {
-      "id": "video-aLoFmPuC5Qs",
-      "title": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-      "titleZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
-      "level": "B1",
+      "id": "video-6LiKflAtLgg",
+      "title": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+      "titleZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
+      "level": "C1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=aLoFmPuC5Qs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/aLoFmPuC5Qs",
-      "articleUrl": "https://www.youtube.com/watch?v=aLoFmPuC5Qs",
+      "videoUrl": "https://www.youtube.com/watch?v=6LiKflAtLgg",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/6LiKflAtLgg",
+      "articleUrl": "https://www.youtube.com/watch?v=6LiKflAtLgg",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-      "readingTextZh": "被14岁同学杀害的女童的母亲提起诉讼。#BBC新闻",
+      "readingText": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+      "readingTextZh": "英国政府将提议对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #英国广播公司 #BBC新闻",
       "sentences": [
         {
-          "en": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-          "zh": "被14岁同学杀害的女童的母亲提起诉讼。#BBC新闻",
+          "en": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+          "zh": "英国政府将提议对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #英国广播公司 #BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Mother",
+          "word": "government",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
+          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "girl",
+          "word": "propose",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
+          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "killed",
+          "word": "mandatory",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
+          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "year",
+          "word": "households",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Mother of girl killed by 14-year-old schoolmate launches lawsuit. #BBCNews",
-          "exZh": "被14岁同学杀害的女孩的母亲提起诉讼。#BBC新闻",
+          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -256,178 +327,67 @@
       ]
     },
     {
-      "id": "video-ZuR7Ab7wt8o",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
-      "titleZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-15",
-      "minutes": 5,
-      "summary": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.\n \nSpeaking to reporters in Miami, Trump said \"you have to get President Zelensky also. He has to work on it also\".\n \nEuropean leaders had earlier aimed their criticism at Putin, with UK Prime Minister Andy Burnham saying he was the \"one person who could end the killing now\".\n \nThe Russian president, who was appearing via video link, denied Russia had invaded Ukraine.\n \nUkraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.\n \nSubscribe here: http://bit.ly/1rbfUog \n\nFor more news, analysis and features, visit: www.bbc.com/news\n \n#US #G20 #Russia #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ZuR7Ab7wt8o",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZuR7Ab7wt8o",
-      "articleUrl": "https://www.youtube.com/watch?v=ZuR7Ab7wt8o",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.\n\nSpeaking to reporters in Miami, Trump said \"you have to get President Zelensky also.\n\nHe has to work on it also\".\n\nEuropean leaders had earlier aimed their criticism at Putin, with UK Prime Minister Andy Burnham saying he was the \"one person who could end the killing now\".\n\nThe Russian president, who was appearing via video link, denied Russia had invaded Ukraine.\n\nUkraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.\n\nFor more news, analysis and features, visit: www.bbc.com/news",
-      "readingTextZh": "美国总统唐纳德·特朗普表示，要结束乌克兰战争，“需要双方共同努力”，在G20峰会的第一天就回击了对俄罗斯总统弗拉基米尔·普京的批评。\n\n特朗普在迈阿密对记者表示：“你们也得把泽连斯基总统找来。\n\n他也必须努力。”\n\n欧洲领导人此前曾批评普京，英国首相安迪·伯纳姆（Andy Burnham）表示，他是“唯一能够立即停止杀戮的人”。\n\n俄罗斯总统通过视频连线出镜，否认俄罗斯入侵乌克兰。\n\n未受邀出席的乌克兰总统弗拉基米尔·泽连斯基表示，只有“来自世界，首先是来自美国的压力”才能结束这场冲突。\n\n如需了解更多新闻、分析和专题报道，请访问：www.bbc.com/news",
-      "sentences": [
-        {
-          "en": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin on the first day of the G20 summit.",
-          "zh": "美国总统唐纳德·特朗普表示，要结束乌克兰战争，“需要双方共同努力”，在G20峰会的第一天就回击了对俄罗斯总统弗拉基米尔·普京的批评。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Speaking to reporters in Miami, Trump said \"you have to get President Zelensky also.",
-          "zh": "特朗普在迈阿密对记者表示：“你们也得把泽连斯基总统找来。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He has to work on it also\".",
-          "zh": "他也必须努力。”",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "European leaders had earlier aimed their criticism at Putin, with UK Prime Minister Andy Burnham saying he was the \"one person who could end the killing now\".",
-          "zh": "欧洲领导人此前曾批评普京，英国首相安迪·伯纳姆（Andy Burnham）表示，他是“唯一能够立即停止杀戮的人”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The Russian president, who was appearing via video link, denied Russia had invaded Ukraine.",
-          "zh": "俄罗斯总统通过视频连线出镜，否认俄罗斯入侵乌克兰。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Ukraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.",
-          "zh": "未受邀出席的乌克兰总统弗拉基米尔·泽连斯基表示，只有“来自世界，首先是来自美国的压力”才能结束这场冲突。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For more news, analysis and features, visit: www.bbc.com/news",
-          "zh": "如需了解更多新闻、分析和专题报道，请访问：www.bbc.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
-          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "takes",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
-          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "tango'",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
-          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Ukraine",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 | BBC News",
-          "exZh": "普京在G20峰会上发表讲话后，特朗普表示“结束乌克兰战争需要双方共同努力” | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-gwKk_mTmegA",
-      "title": "Live: Trump hosts G20 meeting on AI innovation & energy production",
-      "titleZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
-      "level": "B1",
+      "id": "video-oUj_fPmZ_O4",
+      "title": "Trump addresses personal financial gains from G20",
+      "titleZh": "特朗普谈论从G20峰会中获得的个人经济利益",
+      "level": "A2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
-      "summary": "President Donald Trump kicks off the second day of the G20 summit in Miami with a multilateral signing ceremony, followed by plenary discussions on global energy production and advancements in AI technology. \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#G20 #Trump #News",
+      "summary": "Trump defended the G20 summit being held at one of his properties, saying he never intended to make any money from it.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=gwKk_mTmegA",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/gwKk_mTmegA",
-      "articleUrl": "https://www.youtube.com/watch?v=gwKk_mTmegA",
+      "videoUrl": "https://www.youtube.com/watch?v=oUj_fPmZ_O4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/oUj_fPmZ_O4",
+      "articleUrl": "https://www.youtube.com/watch?v=oUj_fPmZ_O4",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump kicks off the second day of the G20 summit in Miami with a multilateral signing ceremony, followed by plenary discussions on global energy production and advancements in AI technology.\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-      "readingTextZh": "唐纳德·特朗普总统在迈阿密举行的G20峰会第二天以多边签约仪式拉开帷幕，随后将举行关于全球能源生产和人工智能技术进步的全体讨论。\n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+      "readingText": "Trump defended the G20 summit being held at one of his properties, saying he never intended to make any money from it.",
+      "readingTextZh": "特朗普为在自己的一处房产举办G20峰会辩护，称他从未打算从中赚取任何收入。",
       "sentences": [
         {
-          "en": "President Donald Trump kicks off the second day of the G20 summit in Miami with a multilateral signing ceremony, followed by plenary discussions on global energy production and advancements in AI technology.",
-          "zh": "唐纳德·特朗普总统在迈阿密举行的G20峰会第二天以多边签约仪式拉开帷幕，随后将举行关于全球能源生产和人工智能技术进步的全体讨论。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Watch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-          "zh": "通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+          "en": "Trump defended the G20 summit being held at one of his properties, saying he never intended to make any money from it.",
+          "zh": "特朗普为在自己的一处房产举办G20峰会辩护，称他从未打算从中赚取任何收入。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Live",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
-          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
           "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
-          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "ex": "Trump addresses personal financial gains from G20",
+          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "hosts",
+          "word": "addresses",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
-          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "ex": "Trump addresses personal financial gains from G20",
+          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "meeting",
+          "word": "personal",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts G20 meeting on AI innovation & energy production",
-          "exZh": "直播：特朗普主持G20峰会人工智能创新与能源生产会议",
+          "ex": "Trump addresses personal financial gains from G20",
+          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "financial",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump addresses personal financial gains from G20",
+          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -443,72 +403,67 @@
       ]
     },
     {
-      "id": "video-VIf4PJI07jA",
-      "title": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
-      "titleZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+      "id": "video-Tb9o5apYKfI",
+      "title": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+      "titleZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
       "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
-      "summary": "Julianne Moore and Andrew Scott talk about how they have known each other for 20 years, the possibility of working together in the future and how Julianne once accidentally revealed Andrew’s private Instagram in this behind-the-scenes of their Actors on Actors episode with CNN's Elizabeth Wagmeister. \n\nStream the full episode now on CNN with an All Access subscription: https://cnn.it/4CXNfNl  \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#actorsonactors #juliannemoore #andrewscott",
+      "summary": "As President Donald Trump hosts the G20 at his Trump National Doral resort in Miami, Armenian Prime Minister Nikol Pashinyan has gone viral on social media with a behind-the-scenes look at his trip to the summit.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=VIf4PJI07jA",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/VIf4PJI07jA",
-      "articleUrl": "https://www.youtube.com/watch?v=VIf4PJI07jA",
+      "videoUrl": "https://www.youtube.com/watch?v=Tb9o5apYKfI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Tb9o5apYKfI",
+      "articleUrl": "https://www.youtube.com/watch?v=Tb9o5apYKfI",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Julianne Moore and Andrew Scott talk about how they have known each other for 20 years, the possibility of working together in the future and how Julianne once accidentally revealed Andrew’s private Instagram in this behind-the-scenes of their Actors on Actors episode with CNN's Elizabeth Wagmeister.\n\nStream the full episode now on CNN with an All Access subscription:   \n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-      "readingTextZh": "朱丽安·摩尔（Julianne Moore）和安德鲁·斯科特（Andrew Scott）在CNN的伊丽莎白·瓦格迈斯特（Elizabeth Wagmeister）主持的《演员对谈》（Actors on Actors）幕后花絮中，谈到了他们相识20年的经历、未来合作的可能性，以及朱丽安曾不小心泄露安德鲁私人Instagram账号的趣事。\n\n订阅全方位通行证，即可在 CNN 上观看完整节目：   \n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+      "readingText": "As President Donald Trump hosts the G20 at his Trump National Doral resort in Miami, Armenian Prime Minister Nikol Pashinyan has gone viral on social media with a behind-the-scenes look at his trip to the summit.",
+      "readingTextZh": "在唐纳德·特朗普总统于迈阿密的特朗普国家多拉尔度假村（Trump National Doral Resort）主办G20峰会之际，亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）在社交媒体上走红，他分享了自己参加峰会的幕后花絮。",
       "sentences": [
         {
-          "en": "Julianne Moore and Andrew Scott talk about how they have known each other for 20 years, the possibility of working together in the future and how Julianne once accidentally revealed Andrew’s private Instagram in this behind-the-scenes of their Actors on Actors episode with CNN's Elizabeth Wagmeister.",
-          "zh": "朱丽安·摩尔（Julianne Moore）和安德鲁·斯科特（Andrew Scott）在CNN的伊丽莎白·瓦格迈斯特（Elizabeth Wagmeister）主持的《演员对谈》（Actors on Actors）幕后花絮中，谈到了他们相识20年的经历、未来合作的可能性，以及朱丽安曾不小心泄露安德鲁私人Instagram账号的趣事。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Stream the full episode now on CNN with an All Access subscription:   \n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-          "zh": "订阅全方位通行证，即可在 CNN 上观看完整节目：   \n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+          "en": "As President Donald Trump hosts the G20 at his Trump National Doral resort in Miami, Armenian Prime Minister Nikol Pashinyan has gone viral on social media with a behind-the-scenes look at his trip to the summit.",
+          "zh": "在唐纳德·特朗普总统于迈阿密的特朗普国家多拉尔度假村（Trump National Doral Resort）主办G20峰会之际，亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）在社交媒体上走红，他分享了自己参加峰会的幕后花絮。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Julianne",
+          "word": "Armenia",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
-          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Moore",
+          "word": "gives",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
-          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Andrew",
+          "word": "tour",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
-          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Scott",
+          "word": "suite",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Julianne Moore & Andrew Scott on working together | Variety & CNN Actors on Actors",
-          "exZh": "朱丽安·摩尔和安德鲁·斯科特谈合作 | Variety & CNN《演员对谈演员》",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -524,72 +479,72 @@
       ]
     },
     {
-      "id": "video-fYDI4py7j6U",
-      "title": "Legal experts react to new video of deadly NYC subway beating",
-      "titleZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
-      "level": "B1",
+      "id": "video-ZDdGJQ12eZQ",
+      "title": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+      "titleZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
+      "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
-      "summary": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two teens and a 12-year-old on a New York subway platform.\n\nA judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York subway platform, will continue to be charged as an adult, rejecting a defense request to move his case to Family Court.\n\n0:00 New video shows moments leading up to deadly NYC subway attack\n0:32 CNN’s Randi Kaye breaks down what the newly released video shows\n5:18 CNN legal analyst Joey Jackson on ruling that 17-year-old will be tried as adult\n8:50 Former judge & criminal defense attorney react to new video & judge’s decision\n14:02 Former judge & former NYC mayor explain law on juveniles charged as adults\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#JackyLiang #NYC #News",
+      "summary": "CNN’s Jim Sciutto explains why photos of senior US officials meeting with Russian Foreign Minister Sergei Lavrov at the G20 summit have underscored worries about US support for Ukraine. Particularly as President Trump and his envoys decline to call out Russian aggression.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=fYDI4py7j6U",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/fYDI4py7j6U",
-      "articleUrl": "https://www.youtube.com/watch?v=fYDI4py7j6U",
+      "videoUrl": "https://www.youtube.com/watch?v=ZDdGJQ12eZQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZDdGJQ12eZQ",
+      "articleUrl": "https://www.youtube.com/watch?v=ZDdGJQ12eZQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two teens and a 12-year-old on a New York subway platform.\n\nA judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York subway platform, will continue to be charged as an adult, rejecting a defense request to move his case to Family Court.",
-      "readingTextZh": "周一在法庭上播放的视频让公众更全面地了解了布鲁克林厨师梁介蔡（Liang Jie Cai）惨遭杀害的前后经过。梁介蔡在与两名青少年和一名12岁儿童在纽约地铁站台上发生冲突后身受重伤，随后不治身亡。\n\n周一，一名法官裁定，17岁的Naizaya Gaddist因在纽约地铁站台上殴打布鲁克林厨师梁杰蔡（音译）致死而被起诉，将继续作为成年人受到起诉，驳回了辩护方将该案移交家庭法院的请求。",
+      "readingText": "CNN’s Jim Sciutto explains why photos of senior US officials meeting with Russian Foreign Minister Sergei Lavrov at the G20 summit have underscored worries about US support for Ukraine.\n\nParticularly as President Trump and his envoys decline to call out Russian aggression.",
+      "readingTextZh": "CNN的吉姆·斯基托（Jim Sciutto）解释了为什么美国高级官员在G20峰会上与俄罗斯外长谢尔盖·拉夫罗夫（Sergei Lavrov）会晤的照片凸显了人们对美国支持乌克兰的担忧。\n\n尤其是当特朗普总统及其特使拒绝谴责俄罗斯的侵略行为时。",
       "sentences": [
         {
-          "en": "Videos shown in court Monday give the public a fuller picture of the moments leading up to the brutal killing of Brooklyn chef Liang Jie Cai, who was severely injured and later died after a confrontation with two teens and a 12-year-old on a New York subway platform.",
-          "zh": "周一在法庭上播放的视频让公众更全面地了解了布鲁克林厨师梁介蔡（Liang Jie Cai）惨遭杀害的前后经过。梁介蔡在与两名青少年和一名12岁儿童在纽约地铁站台上发生冲突后身受重伤，随后不治身亡。",
+          "en": "CNN’s Jim Sciutto explains why photos of senior US officials meeting with Russian Foreign Minister Sergei Lavrov at the G20 summit have underscored worries about US support for Ukraine.",
+          "zh": "CNN的吉姆·斯基托（Jim Sciutto）解释了为什么美国高级官员在G20峰会上与俄罗斯外长谢尔盖·拉夫罗夫（Sergei Lavrov）会晤的照片凸显了人们对美国支持乌克兰的担忧。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "A judge ruled Monday that Naizaya Gaddist, the 17-year-old charged in the fatal beating of Brooklyn chef Liang Jie Cai on a New York subway platform, will continue to be charged as an adult, rejecting a defense request to move his case to Family Court.",
-          "zh": "周一，一名法官裁定，17岁的Naizaya Gaddist因在纽约地铁站台上殴打布鲁克林厨师梁杰蔡（音译）致死而被起诉，将继续作为成年人受到起诉，驳回了辩护方将该案移交家庭法院的请求。",
+          "en": "Particularly as President Trump and his envoys decline to call out Russian aggression.",
+          "zh": "尤其是当特朗普总统及其特使拒绝谴责俄罗斯的侵略行为时。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Legal",
+          "word": "Armenia",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Legal experts react to new video of deadly NYC subway beating",
-          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "experts",
+          "word": "gives",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Legal experts react to new video of deadly NYC subway beating",
-          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "react",
+          "word": "tour",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Legal experts react to new video of deadly NYC subway beating",
-          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "video",
+          "word": "suite",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Legal experts react to new video of deadly NYC subway beating",
-          "exZh": "法律专家对纽约地铁致命殴打事件的新视频做出回应",
+          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -605,77 +560,77 @@
       ]
     },
     {
-      "id": "video-9J1dLKwGOS0",
-      "title": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
-      "titleZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+      "id": "video-eCwD_4lmPL4",
+      "title": "Tiffany Trump’s father-in-law aids proposed us military sale",
+      "titleZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minutes": 5,
-      "summary": "A fire broke out at City Tower in the center of Jerusalem late Monday night. Residents of the tower waved flashlights to call for rescue. Authorities say they rescued dozens of people from the burning building.",
+      "summary": "Tiffany Trump's father-in-law is proposing a $6 billion sale of military planes to Libya. Members of Congress are \"deeply concerned,\" questioning how the sale would work under the UN arms embargo, especially as the east, ruled by accused war criminal Khalifa Haftar, is openly allied with Russia. CNN's Katie Polglase looks deeper into this potential sale.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=9J1dLKwGOS0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/9J1dLKwGOS0",
-      "articleUrl": "https://www.youtube.com/watch?v=9J1dLKwGOS0",
+      "videoUrl": "https://www.youtube.com/watch?v=eCwD_4lmPL4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/eCwD_4lmPL4",
+      "articleUrl": "https://www.youtube.com/watch?v=eCwD_4lmPL4",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A fire broke out at City Tower in the center of Jerusalem late Monday night.\n\nResidents of the tower waved flashlights to call for rescue.\n\nAuthorities say they rescued dozens of people from the burning building.",
-      "readingTextZh": "周一深夜，耶路撒冷市中心的城市大厦（City Tower）发生火灾。\n\n大楼的住户挥舞着手电筒呼救。\n\n当局表示，他们从着火的建筑物中救出了数十人。",
+      "readingText": "Tiffany Trump's father-in-law is proposing a $6 billion sale of military planes to Libya.\n\nMembers of Congress are \"deeply concerned,\" questioning how the sale would work under the UN arms embargo, especially as the east, ruled by accused war criminal Khalifa Haftar, is openly allied with Russia.\n\nCNN's Katie Polglase looks deeper into this potential sale.",
+      "readingTextZh": "蒂法尼·特朗普的岳父正提议向利比亚出售价值60亿美元的军用飞机。\n\n国会议员“深感关切”，质疑这笔交易如何在联合国武器禁运的情况下进行，特别是因为由被指控的战争罪犯哈利法·哈夫塔尔统治的东部地区公然与俄罗斯结盟。\n\nCNN的Katie Polglase深入探讨了这笔潜在的交易。",
       "sentences": [
         {
-          "en": "A fire broke out at City Tower in the center of Jerusalem late Monday night.",
-          "zh": "周一深夜，耶路撒冷市中心的城市大厦（City Tower）发生火灾。",
+          "en": "Tiffany Trump's father-in-law is proposing a $6 billion sale of military planes to Libya.",
+          "zh": "蒂法尼·特朗普的岳父正提议向利比亚出售价值60亿美元的军用飞机。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Residents of the tower waved flashlights to call for rescue.",
-          "zh": "大楼的住户挥舞着手电筒呼救。",
+          "en": "Members of Congress are \"deeply concerned,\" questioning how the sale would work under the UN arms embargo, especially as the east, ruled by accused war criminal Khalifa Haftar, is openly allied with Russia.",
+          "zh": "国会议员“深感关切”，质疑这笔交易如何在联合国武器禁运的情况下进行，特别是因为由被指控的战争罪犯哈利法·哈夫塔尔统治的东部地区公然与俄罗斯结盟。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Authorities say they rescued dozens of people from the burning building.",
-          "zh": "当局表示，他们从着火的建筑物中救出了数十人。",
+          "en": "CNN's Katie Polglase looks deeper into this potential sale.",
+          "zh": "CNN的Katie Polglase深入探讨了这笔潜在的交易。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Dozens",
+          "word": "Tiffany",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
-          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
+          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "rescued",
+          "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
-          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
+          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "story",
+          "word": "father",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
-          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
+          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "skyscraper",
+          "word": "aids",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Dozens rescued as a 21-story skyscraper in Jerusalem burns",
-          "exZh": "耶路撒冷一栋21层高楼发生火灾，数十人获救",
+          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
+          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
