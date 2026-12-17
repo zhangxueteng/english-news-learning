@@ -1,145 +1,69 @@
 {
-  "updated_at": "2026-12-16T09:50:16.085898+00:00",
+  "updated_at": "2026-12-17T02:21:57.998334+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-pp0VvPJOk8Y",
-      "title": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
-      "titleZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
-      "level": "B2",
+      "id": "video-EdySKfwgXMs",
+      "title": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+      "titleZh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-16",
-      "minutes": 5,
-      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=pp0VvPJOk8Y",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/pp0VvPJOk8Y",
-      "articleUrl": "https://www.youtube.com/watch?v=pp0VvPJOk8Y",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Tesco",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
-          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "meal",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
-          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "deal",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
-          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "drone",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could you get a Tesco meal deal by drone? #Tesco #Drone #BBCNews",
-          "exZh": "您能通过无人机获得Tesco优惠套餐吗？#Tesco #无人机 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-TCJn7vNs8Y0",
-      "title": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-      "titleZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=TCJn7vNs8Y0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/TCJn7vNs8Y0",
-      "articleUrl": "https://www.youtube.com/watch?v=TCJn7vNs8Y0",
+      "videoUrl": "https://www.youtube.com/watch?v=EdySKfwgXMs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/EdySKfwgXMs",
+      "articleUrl": "https://www.youtube.com/watch?v=EdySKfwgXMs",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-      "readingTextZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+      "readingText": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+      "readingTextZh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
       "sentences": [
         {
-          "en": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-          "zh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "en": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+          "zh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Tear",
+          "word": "Philippine",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "ex": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+          "exZh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "explosions",
+          "word": "Sara",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "ex": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+          "exZh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Hezbollah",
+          "word": "Duterte",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "ex": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+          "exZh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "protesters",
+          "word": "faces",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
-          "exZh": "真主党抗议者在贝鲁特与安全部队发生冲突，现场出现催泪瓦斯和爆炸。#BBC新闻",
+          "ex": "Philippine VP Sara Duterte faces impeachment vote in political saga. #BBCNews",
+          "exZh": "菲律宾副总统莎拉·杜特尔特在政治风波中面临弹劾表决。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -155,44 +79,54 @@
       ]
     },
     {
-      "id": "video-0yDWJxmmV0E",
-      "title": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
-      "titleZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
+      "id": "video-VHTXE3dcAcI",
+      "title": "Why Canada is suddenly building its own spy agency | The Global Story",
+      "titleZh": "加拿大为何突然要建立自己的情报机构 | 全球故事",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "minutes": 5,
-      "summary": "Many migrants reach the Canary Islands by boat from West Africa. But the journey is dangerous - hundreds died in a recent tragedy after setting sail from Senegal.\n\nThe coastal town of Bargny, just south of Dakar, is where many of these boats depart from. \n\nThe BBC’s Simi Jolaoso visited to find out why so many still make the deadly journey. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews #Senegal #Migrants",
+      "summary": "For decades, Canada has been the only G7 country without a dedicated foreign human-intelligence agency. Instead it has relied on its 'Five Eyes' allies – particularly the American CIA and British MI6 – for its foreign spying needs.\n\nNow, Prime Minister Mark Carney has announced that the country has been quietly building and operating a foreign intelligence network dedicated to human intelligence abroad. He says it’s about increasing the country’s sovereignty, but some experts point to a worsening relationship with the US.\n\nSo why is Canada suddenly developing its first dedicated global spy network? Asma is joined by Catharine Tunney, a reporter for the Canadian Broadcasting Corporation covering national security, to discuss.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=0yDWJxmmV0E",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/0yDWJxmmV0E",
-      "articleUrl": "https://www.youtube.com/watch?v=0yDWJxmmV0E",
+      "videoUrl": "https://www.youtube.com/watch?v=VHTXE3dcAcI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/VHTXE3dcAcI",
+      "articleUrl": "https://www.youtube.com/watch?v=VHTXE3dcAcI",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Many migrants reach the Canary Islands by boat from West Africa.\n\nBut the journey is dangerous - hundreds died in a recent tragedy after setting sail from Senegal.\n\nThe coastal town of Bargny, just south of Dakar, is where many of these boats depart from.\n\nThe BBC’s Simi Jolaoso visited to find out why so many still make the deadly journey.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "许多移民从西非乘船抵达加那利群岛。\n\n但这段旅程充满危险——最近发生的一场悲剧中，数百人在从塞内加尔启航后丧生。\n\n达喀尔以南的沿海城镇巴尔尼是许多这些船只的出发地。\n\nBBC的西米·乔拉奥索（Simi Jolaoso）前来探访，以了解为何仍有如此多的人踏上这条致命的旅程。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "For decades, Canada has been the only G7 country without a dedicated foreign human-intelligence agency.\n\nInstead it has relied on its 'Five Eyes' allies – particularly the American CIA and British MI6 – for its foreign spying needs.\n\nNow, Prime Minister Mark Carney has announced that the country has been quietly building and operating a foreign intelligence network dedicated to human intelligence abroad.\n\nHe says it’s about increasing the country’s sovereignty, but some experts point to a worsening relationship with the US.\n\nSo why is Canada suddenly developing its first dedicated global spy network?\n\nAsma is joined by Catharine Tunney, a reporter for the Canadian Broadcasting Corporation covering national security, to discuss.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "几十年来，加拿大一直是七国集团中唯一没有专门的外籍人力情报机构的国家。\n\n相反，它在对外情报工作方面一直依赖其“五眼联盟”盟友，特别是美国中央情报局和英国军情六处。\n\n如今，马克·卡尼总理宣布，该国一直在悄然建立和运营一个专门从事海外人力情报的外交情报网络。\n\n他说这是为了加强国家主权，但一些专家指出，这会导致与美国的关系恶化。\n\n那么，为什么加拿大突然要建立其首个专门的全球间谍网络呢？\n\n加拿大广播公司负责报道国家安全事务的记者凯瑟琳·塔尼（Catharine Tunney）将与阿斯玛一同参与讨论。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Many migrants reach the Canary Islands by boat from West Africa.",
-          "zh": "许多移民从西非乘船抵达加那利群岛。",
+          "en": "For decades, Canada has been the only G7 country without a dedicated foreign human-intelligence agency.",
+          "zh": "几十年来，加拿大一直是七国集团中唯一没有专门的外籍人力情报机构的国家。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "But the journey is dangerous - hundreds died in a recent tragedy after setting sail from Senegal.",
-          "zh": "但这段旅程充满危险——最近发生的一场悲剧中，数百人在从塞内加尔启航后丧生。",
+          "en": "Instead it has relied on its 'Five Eyes' allies – particularly the American CIA and British MI6 – for its foreign spying needs.",
+          "zh": "相反，它在对外情报工作方面一直依赖其“五眼联盟”盟友，特别是美国中央情报局和英国军情六处。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The coastal town of Bargny, just south of Dakar, is where many of these boats depart from.",
-          "zh": "达喀尔以南的沿海城镇巴尔尼是许多这些船只的出发地。",
+          "en": "Now, Prime Minister Mark Carney has announced that the country has been quietly building and operating a foreign intelligence network dedicated to human intelligence abroad.",
+          "zh": "如今，马克·卡尼总理宣布，该国一直在悄然建立和运营一个专门从事海外人力情报的外交情报网络。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The BBC’s Simi Jolaoso visited to find out why so many still make the deadly journey.",
-          "zh": "BBC的西米·乔拉奥索（Simi Jolaoso）前来探访，以了解为何仍有如此多的人踏上这条致命的旅程。",
+          "en": "He says it’s about increasing the country’s sovereignty, but some experts point to a worsening relationship with the US.",
+          "zh": "他说这是为了加强国家主权，但一些专家指出，这会导致与美国的关系恶化。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "So why is Canada suddenly developing its first dedicated global spy network?",
+          "zh": "那么，为什么加拿大突然要建立其首个专门的全球间谍网络呢？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Asma is joined by Catharine Tunney, a reporter for the Canadian Broadcasting Corporation covering national security, to discuss.",
+          "zh": "加拿大广播公司负责报道国家安全事务的记者凯瑟琳·塔尼（Catharine Tunney）将与阿斯玛一同参与讨论。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -203,39 +137,39 @@
       ],
       "vocab": [
         {
-          "word": "Hundreds",
+          "word": "Canada",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
-          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
+          "ex": "Why Canada is suddenly building its own spy agency | The Global Story",
+          "exZh": "加拿大为何突然要建立自己的情报机构 | 全球故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "died",
+          "word": "suddenly",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
-          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
+          "ex": "Why Canada is suddenly building its own spy agency | The Global Story",
+          "exZh": "加拿大为何突然要建立自己的情报机构 | 全球故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "leaving",
+          "word": "building",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
-          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
+          "ex": "Why Canada is suddenly building its own spy agency | The Global Story",
+          "exZh": "加拿大为何突然要建立自己的情报机构 | 全球故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Senegal",
+          "word": "agency",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hundreds died leaving Senegal by boat. Why are so many following? | BBC News",
-          "exZh": "数百人因乘船离开塞内加尔而丧生。为什么有这么多人前赴后继？| BBC新闻",
+          "ex": "Why Canada is suddenly building its own spy agency | The Global Story",
+          "exZh": "加拿大为何突然要建立自己的情报机构 | 全球故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -251,10 +185,86 @@
       ]
     },
     {
-      "id": "video-6LiKflAtLgg",
-      "title": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-      "titleZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
-      "level": "C1",
+      "id": "video-r9h0kmV8mVQ",
+      "title": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+      "titleZh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-17",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=r9h0kmV8mVQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/r9h0kmV8mVQ",
+      "articleUrl": "https://www.youtube.com/watch?v=r9h0kmV8mVQ",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+      "readingTextZh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+          "zh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Breaking",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+          "exZh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "down",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+          "exZh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "CCTV",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+          "exZh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "footage",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Breaking down CCTV footage before deadly New York subway attack. #BBCNews",
+          "exZh": "分析纽约地铁致命袭击事件发生前的闭路电视录像。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-kaBDmEBW4ng",
+      "title": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+      "titleZh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
       "date": "2026-12-16",
@@ -263,55 +273,55 @@
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=6LiKflAtLgg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/6LiKflAtLgg",
-      "articleUrl": "https://www.youtube.com/watch?v=6LiKflAtLgg",
+      "videoUrl": "https://www.youtube.com/watch?v=kaBDmEBW4ng",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/kaBDmEBW4ng",
+      "articleUrl": "https://www.youtube.com/watch?v=kaBDmEBW4ng",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-      "readingTextZh": "英国政府将提议对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #英国广播公司 #BBC新闻",
+      "readingText": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+      "readingTextZh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
       "sentences": [
         {
-          "en": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-          "zh": "英国政府将提议对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #英国广播公司 #BBC新闻",
+          "en": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+          "zh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "government",
+          "word": "convicted",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
+          "ex": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+          "exZh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "propose",
+          "word": "felons",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
+          "ex": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+          "exZh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "mandatory",
+          "word": "scammed",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
+          "ex": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+          "exZh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "households",
+          "word": "allegedly",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
-          "exZh": "英国政府拟对所有家庭征收150英镑的强制性费用，用于资助英国广播公司。#英国 #BBC #BBC新闻",
+          "ex": "How convicted felons scammed and allegedly abused US migrants. #BBCNews",
+          "exZh": "被定罪的重罪犯是如何诈骗并涉嫌虐待美国移民的。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -327,310 +337,335 @@
       ]
     },
     {
-      "id": "video-oUj_fPmZ_O4",
-      "title": "Trump addresses personal financial gains from G20",
-      "titleZh": "特朗普谈论从G20峰会中获得的个人经济利益",
-      "level": "A2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-16",
-      "minutes": 5,
-      "summary": "Trump defended the G20 summit being held at one of his properties, saying he never intended to make any money from it.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=oUj_fPmZ_O4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/oUj_fPmZ_O4",
-      "articleUrl": "https://www.youtube.com/watch?v=oUj_fPmZ_O4",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Trump defended the G20 summit being held at one of his properties, saying he never intended to make any money from it.",
-      "readingTextZh": "特朗普为在自己的一处房产举办G20峰会辩护，称他从未打算从中赚取任何收入。",
-      "sentences": [
-        {
-          "en": "Trump defended the G20 summit being held at one of his properties, saying he never intended to make any money from it.",
-          "zh": "特朗普为在自己的一处房产举办G20峰会辩护，称他从未打算从中赚取任何收入。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump addresses personal financial gains from G20",
-          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "addresses",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump addresses personal financial gains from G20",
-          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "personal",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump addresses personal financial gains from G20",
-          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "financial",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump addresses personal financial gains from G20",
-          "exZh": "特朗普谈论从G20峰会中获得的个人经济利益",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Tb9o5apYKfI",
-      "title": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-      "titleZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-16",
-      "minutes": 5,
-      "summary": "As President Donald Trump hosts the G20 at his Trump National Doral resort in Miami, Armenian Prime Minister Nikol Pashinyan has gone viral on social media with a behind-the-scenes look at his trip to the summit.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Tb9o5apYKfI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Tb9o5apYKfI",
-      "articleUrl": "https://www.youtube.com/watch?v=Tb9o5apYKfI",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "As President Donald Trump hosts the G20 at his Trump National Doral resort in Miami, Armenian Prime Minister Nikol Pashinyan has gone viral on social media with a behind-the-scenes look at his trip to the summit.",
-      "readingTextZh": "在唐纳德·特朗普总统于迈阿密的特朗普国家多拉尔度假村（Trump National Doral Resort）主办G20峰会之际，亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）在社交媒体上走红，他分享了自己参加峰会的幕后花絮。",
-      "sentences": [
-        {
-          "en": "As President Donald Trump hosts the G20 at his Trump National Doral resort in Miami, Armenian Prime Minister Nikol Pashinyan has gone viral on social media with a behind-the-scenes look at his trip to the summit.",
-          "zh": "在唐纳德·特朗普总统于迈阿密的特朗普国家多拉尔度假村（Trump National Doral Resort）主办G20峰会之际，亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）在社交媒体上走红，他分享了自己参加峰会的幕后花絮。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Armenia",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "gives",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "tour",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "suite",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-ZDdGJQ12eZQ",
-      "title": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-      "titleZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-16",
-      "minutes": 5,
-      "summary": "CNN’s Jim Sciutto explains why photos of senior US officials meeting with Russian Foreign Minister Sergei Lavrov at the G20 summit have underscored worries about US support for Ukraine. Particularly as President Trump and his envoys decline to call out Russian aggression.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ZDdGJQ12eZQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ZDdGJQ12eZQ",
-      "articleUrl": "https://www.youtube.com/watch?v=ZDdGJQ12eZQ",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN’s Jim Sciutto explains why photos of senior US officials meeting with Russian Foreign Minister Sergei Lavrov at the G20 summit have underscored worries about US support for Ukraine.\n\nParticularly as President Trump and his envoys decline to call out Russian aggression.",
-      "readingTextZh": "CNN的吉姆·斯基托（Jim Sciutto）解释了为什么美国高级官员在G20峰会上与俄罗斯外长谢尔盖·拉夫罗夫（Sergei Lavrov）会晤的照片凸显了人们对美国支持乌克兰的担忧。\n\n尤其是当特朗普总统及其特使拒绝谴责俄罗斯的侵略行为时。",
-      "sentences": [
-        {
-          "en": "CNN’s Jim Sciutto explains why photos of senior US officials meeting with Russian Foreign Minister Sergei Lavrov at the G20 summit have underscored worries about US support for Ukraine.",
-          "zh": "CNN的吉姆·斯基托（Jim Sciutto）解释了为什么美国高级官员在G20峰会上与俄罗斯外长谢尔盖·拉夫罗夫（Sergei Lavrov）会晤的照片凸显了人们对美国支持乌克兰的担忧。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Particularly as President Trump and his envoys decline to call out Russian aggression.",
-          "zh": "尤其是当特朗普总统及其特使拒绝谴责俄罗斯的侵略行为时。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Armenia",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "gives",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "tour",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "suite",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
-          "exZh": "亚美尼亚总理参观特朗普多拉尔度假村的G20峰会套房",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-eCwD_4lmPL4",
-      "title": "Tiffany Trump’s father-in-law aids proposed us military sale",
-      "titleZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
+      "id": "video-C95qV-eej3g",
+      "title": "John Berman on what makes him nervous about AI",
+      "titleZh": "John Berman谈论让他对人工智能感到紧张的原因",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "minutes": 5,
-      "summary": "Tiffany Trump's father-in-law is proposing a $6 billion sale of military planes to Libya. Members of Congress are \"deeply concerned,\" questioning how the sale would work under the UN arms embargo, especially as the east, ruled by accused war criminal Khalifa Haftar, is openly allied with Russia. CNN's Katie Polglase looks deeper into this potential sale.",
+      "summary": "CNN’s John Berman explains why he’s beginning to fear AI. Have questions? Ask them to our experts live. Office Hours are open every Wednesday at 7p ET at https://cnn.it/4jEziw0.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=eCwD_4lmPL4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/eCwD_4lmPL4",
-      "articleUrl": "https://www.youtube.com/watch?v=eCwD_4lmPL4",
+      "videoUrl": "https://www.youtube.com/watch?v=C95qV-eej3g",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/C95qV-eej3g",
+      "articleUrl": "https://www.youtube.com/watch?v=C95qV-eej3g",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Tiffany Trump's father-in-law is proposing a $6 billion sale of military planes to Libya.\n\nMembers of Congress are \"deeply concerned,\" questioning how the sale would work under the UN arms embargo, especially as the east, ruled by accused war criminal Khalifa Haftar, is openly allied with Russia.\n\nCNN's Katie Polglase looks deeper into this potential sale.",
-      "readingTextZh": "蒂法尼·特朗普的岳父正提议向利比亚出售价值60亿美元的军用飞机。\n\n国会议员“深感关切”，质疑这笔交易如何在联合国武器禁运的情况下进行，特别是因为由被指控的战争罪犯哈利法·哈夫塔尔统治的东部地区公然与俄罗斯结盟。\n\nCNN的Katie Polglase深入探讨了这笔潜在的交易。",
+      "readingText": "CNN’s John Berman explains why he’s beginning to fear AI.\n\nHave questions?\n\nAsk them to our experts live.\n\nOffice Hours are open every Wednesday at 7p ET at",
+      "readingTextZh": "CNN的约翰·伯曼（John Berman）解释了他为何开始害怕人工智能。\n\n有问题吗？\n\n向我们的专家在线提问。\n\n办公时间为每周三晚上 7 点（美国东部时间），地点为",
       "sentences": [
         {
-          "en": "Tiffany Trump's father-in-law is proposing a $6 billion sale of military planes to Libya.",
-          "zh": "蒂法尼·特朗普的岳父正提议向利比亚出售价值60亿美元的军用飞机。",
+          "en": "CNN’s John Berman explains why he’s beginning to fear AI.",
+          "zh": "CNN的约翰·伯曼（John Berman）解释了他为何开始害怕人工智能。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Members of Congress are \"deeply concerned,\" questioning how the sale would work under the UN arms embargo, especially as the east, ruled by accused war criminal Khalifa Haftar, is openly allied with Russia.",
-          "zh": "国会议员“深感关切”，质疑这笔交易如何在联合国武器禁运的情况下进行，特别是因为由被指控的战争罪犯哈利法·哈夫塔尔统治的东部地区公然与俄罗斯结盟。",
+          "en": "Have questions?",
+          "zh": "有问题吗？",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN's Katie Polglase looks deeper into this potential sale.",
-          "zh": "CNN的Katie Polglase深入探讨了这笔潜在的交易。",
+          "en": "Ask them to our experts live.",
+          "zh": "向我们的专家在线提问。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Office Hours are open every Wednesday at 7p ET at",
+          "zh": "办公时间为每周三晚上 7 点（美国东部时间），地点为",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Tiffany",
+          "word": "John",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
-          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
+          "ex": "John Berman on what makes him nervous about AI",
+          "exZh": "John Berman谈论让他对人工智能感到紧张的原因",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Trump",
+          "word": "Berman",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
-          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
+          "ex": "John Berman on what makes him nervous about AI",
+          "exZh": "John Berman谈论让他对人工智能感到紧张的原因",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "father",
+          "word": "makes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
-          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
+          "ex": "John Berman on what makes him nervous about AI",
+          "exZh": "John Berman谈论让他对人工智能感到紧张的原因",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "aids",
+          "word": "nervous",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tiffany Trump’s father-in-law aids proposed us military sale",
-          "exZh": "蒂芙尼·特朗普的岳父协助推动美国军售",
+          "ex": "John Berman on what makes him nervous about AI",
+          "exZh": "John Berman谈论让他对人工智能感到紧张的原因",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-TNH6HaKxkrI",
+      "title": "Lutnick can’t blame Satan; he needs to explain: GOP Sen. before hearing",
+      "titleZh": "卢特尼克不能怪罪撒旦；他需要解释：共和党参议员在听证会前",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-17",
+      "minutes": 5,
+      "summary": "Commerce Secretary Howard Lutnick will sit alone before 24 senators on Thursday, as the first Trump administration official to testify publicly under oath about the widening Nvidia scandal.\n\nHis goal will be the same as it’s been for much of his tumultuous time in government: Survive and advance.\n\n0:00 Lutnick high-stakes hearing tomorrow\n1:44 GOP Senators strike harsh tone on Lutnick\n2:12 Lutnick's close tie to Nvidia and its CEO explained\n4:18 Trump reportedly backed off dumping Lutnick after $25M donation\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Congress #News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=TNH6HaKxkrI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/TNH6HaKxkrI",
+      "articleUrl": "https://www.youtube.com/watch?v=TNH6HaKxkrI",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Commerce Secretary Howard Lutnick will sit alone before 24 senators on Thursday, as the first Trump administration official to testify publicly under oath about the widening Nvidia scandal.\n\nHis goal will be the same as it’s been for much of his tumultuous time in government: Survive and advance.",
+      "readingTextZh": "周四，商务部长霍华德·卢特尼克将独自面对24名参议员，成为首位就不断发酵的英伟达丑闻公开宣誓作证的特朗普政府官员。\n\n他的目标将与他在政府任职期间的大部分动荡时期相同：生存并向前迈进。",
+      "sentences": [
+        {
+          "en": "Commerce Secretary Howard Lutnick will sit alone before 24 senators on Thursday, as the first Trump administration official to testify publicly under oath about the widening Nvidia scandal.",
+          "zh": "周四，商务部长霍华德·卢特尼克将独自面对24名参议员，成为首位就不断发酵的英伟达丑闻公开宣誓作证的特朗普政府官员。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "His goal will be the same as it’s been for much of his tumultuous time in government: Survive and advance.",
+          "zh": "他的目标将与他在政府任职期间的大部分动荡时期相同：生存并向前迈进。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Lutnick",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lutnick can’t blame Satan; he needs to explain: GOP Sen. before hearing",
+          "exZh": "卢特尼克不能怪罪撒旦；他需要解释：共和党参议员在听证会前",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "blame",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lutnick can’t blame Satan; he needs to explain: GOP Sen. before hearing",
+          "exZh": "卢特尼克不能怪罪撒旦；他需要解释：共和党参议员在听证会前",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Satan",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lutnick can’t blame Satan; he needs to explain: GOP Sen. before hearing",
+          "exZh": "卢特尼克不能怪罪撒旦；他需要解释：共和党参议员在听证会前",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "needs",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Lutnick can’t blame Satan; he needs to explain: GOP Sen. before hearing",
+          "exZh": "卢特尼克不能怪罪撒旦；他需要解释：共和党参议员在听证会前",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-biL2xKkg-ZA",
+      "title": "‘Kushner is flat out lying’: CNN panel debates Trump’s approach on Russia",
+      "titleZh": "“库什纳完全是在撒谎”：CNN小组辩论特朗普对俄方针",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-17",
+      "minutes": 5,
+      "summary": "When asked directly if Russia invaded Ukraine, Trump’s envoys Jared Kushner and Steve Witkoff refused to answer. Meanwhile, Trump describes himself as ‘neutral’ in the Russia-Ukraine conflict, and Congressional Republicans declare that Russia is the clear aggressor. Is Trump taking the right approach? A CNN NewsNight panel debates.\n\n0:00 Trump's chief negotiators refuse to say if Russia invaded Ukraine\n1:05 'Kushner is flat out lying'\n3:05 Is the Trump admin waiting for Ukraine to give in?\n6:48 The emerging GOP split on Trump's framing of the conflict\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Russia #Trump #News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=biL2xKkg-ZA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/biL2xKkg-ZA",
+      "articleUrl": "https://www.youtube.com/watch?v=biL2xKkg-ZA",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "When asked directly if Russia invaded Ukraine, Trump’s envoys Jared Kushner and Steve Witkoff refused to answer.\n\nMeanwhile, Trump describes himself as ‘neutral’ in the Russia-Ukraine conflict, and Congressional Republicans declare that Russia is the clear aggressor.\n\nIs Trump taking the right approach?\n\nA CNN NewsNight panel debates.",
+      "readingTextZh": "当被直接问及俄罗斯是否入侵乌克兰时，特朗普的特使贾里德·库什纳（Jared Kushner）和史蒂夫·维特科夫（Steve Witkoff）拒绝回答。\n\n与此同时，特朗普将自己在俄乌冲突中的立场描述为“中立”，而国会共和党人则宣称俄罗斯显然是侵略者。\n\n特朗普采取的方法是否正确？\n\nCNN《新闻夜线》的嘉宾讨论。",
+      "sentences": [
+        {
+          "en": "When asked directly if Russia invaded Ukraine, Trump’s envoys Jared Kushner and Steve Witkoff refused to answer.",
+          "zh": "当被直接问及俄罗斯是否入侵乌克兰时，特朗普的特使贾里德·库什纳（Jared Kushner）和史蒂夫·维特科夫（Steve Witkoff）拒绝回答。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Meanwhile, Trump describes himself as ‘neutral’ in the Russia-Ukraine conflict, and Congressional Republicans declare that Russia is the clear aggressor.",
+          "zh": "与此同时，特朗普将自己在俄乌冲突中的立场描述为“中立”，而国会共和党人则宣称俄罗斯显然是侵略者。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Is Trump taking the right approach?",
+          "zh": "特朗普采取的方法是否正确？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "A CNN NewsNight panel debates.",
+          "zh": "CNN《新闻夜线》的嘉宾讨论。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Kushner",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Kushner is flat out lying’: CNN panel debates Trump’s approach on Russia",
+          "exZh": "“库什纳完全是在撒谎”：CNN小组辩论特朗普对俄方针",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "flat",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Kushner is flat out lying’: CNN panel debates Trump’s approach on Russia",
+          "exZh": "“库什纳完全是在撒谎”：CNN小组辩论特朗普对俄方针",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "lying",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Kushner is flat out lying’: CNN panel debates Trump’s approach on Russia",
+          "exZh": "“库什纳完全是在撒谎”：CNN小组辩论特朗普对俄方针",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "panel",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Kushner is flat out lying’: CNN panel debates Trump’s approach on Russia",
+          "exZh": "“库什纳完全是在撒谎”：CNN小组辩论特朗普对俄方针",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-bkRAysGWjdg",
+      "title": "Fetterman says Huang ‘a very horny guy,’ but shouldn’t be ousted without more info",
+      "titleZh": "费特曼表示，黄“是个非常饥渴的男人”，但不应在没有更多信息的情况下将他开除。",
+      "level": "C1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-16",
+      "minutes": 5,
+      "summary": "Sen. John Fetterman said Wednesday that Nvidia CEO Jensen Huang is a “terrible husband” and a “very horny guy” — and that lawmakers shouldn’t push for his ouster until they learn more about his role in potential chip diversion to China.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=bkRAysGWjdg",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/bkRAysGWjdg",
+      "articleUrl": "https://www.youtube.com/watch?v=bkRAysGWjdg",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Sen.\n\nJohn Fetterman said Wednesday that Nvidia CEO Jensen Huang is a “terrible husband” and a “very horny guy” — and that lawmakers shouldn’t push for his ouster until they learn more about his role in potential chip diversion to China.",
+      "readingTextZh": "政协代表\n\n约翰·费特曼周三表示，英伟达首席执行官黄仁勋是一位“糟糕的丈夫”和“非常饥渴的男人”，在议员们进一步了解他在可能向中国转移芯片方面的作用之前，不应推动罢免他。",
+      "sentences": [
+        {
+          "en": "Sen.",
+          "zh": "政协代表",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "John Fetterman said Wednesday that Nvidia CEO Jensen Huang is a “terrible husband” and a “very horny guy” — and that lawmakers shouldn’t push for his ouster until they learn more about his role in potential chip diversion to China.",
+          "zh": "约翰·费特曼周三表示，英伟达首席执行官黄仁勋是一位“糟糕的丈夫”和“非常饥渴的男人”，在议员们进一步了解他在可能向中国转移芯片方面的作用之前，不应推动罢免他。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Fetterman",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fetterman says Huang ‘a very horny guy,’ but shouldn’t be ousted without more info",
+          "exZh": "费特曼表示，黄“是个非常饥渴的男人”，但不应在没有更多信息的情况下将他开除。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Huang",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fetterman says Huang ‘a very horny guy,’ but shouldn’t be ousted without more info",
+          "exZh": "费特曼表示，黄“是个非常饥渴的男人”，但不应在没有更多信息的情况下将他开除。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "very",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fetterman says Huang ‘a very horny guy,’ but shouldn’t be ousted without more info",
+          "exZh": "费特曼表示，黄“是个非常饥渴的男人”，但不应在没有更多信息的情况下将他开除。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "horny",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Fetterman says Huang ‘a very horny guy,’ but shouldn’t be ousted without more info",
+          "exZh": "费特曼表示，黄“是个非常饥渴的男人”，但不应在没有更多信息的情况下将他开除。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
