@@ -1,338 +1,55 @@
 {
-  "updated_at": "2026-12-18T01:29:25.280410+00:00",
+  "updated_at": "2026-12-19T01:16:22.699895+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-3G1EdYpVth4",
-      "title": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-17",
-      "minutes": 5,
-      "summary": "Our BBC correspondents look back over events since the start of the US-Israel war with Iran and asking what next for 2027? In this special edition of Iran War Today.  \n \nThe United States with Israel launched 'Epic Fury' on Iran with the intention of dismantling its military and forcing a capitulation, but Tehran fought back, closing the Strait of Hormuz and creating an 'economic war'.  \n \nWith our correspondents we discuss the diplomatic efforts to resolve the conflict, while in the wider region other military forces have come to the fore: Yemen's Houthis have proved themselves a force to be reckoned with. \n \nMeanwhile, Gulf States have found themselves right in the firing line. So against this backdrop, what have been the consequences for President Donald Trump and what might happen next, in the Iran war?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=3G1EdYpVth4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/3G1EdYpVth4",
-      "articleUrl": "https://www.youtube.com/watch?v=3G1EdYpVth4",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Our BBC correspondents look back over events since the start of the US-Israel war with Iran and asking what next for 2027?\n\nIn this special edition of Iran War Today.\n\nThe United States with Israel launched 'Epic Fury' on Iran with the intention of dismantling its military and forcing a capitulation, but Tehran fought back, closing the Strait of Hormuz and creating an 'economic war'.\n\nWith our correspondents we discuss the diplomatic efforts to resolve the conflict, while in the wider region other military forces have come to the fore: Yemen's Houthis have proved themselves a force to be reckoned with.\n\nMeanwhile, Gulf States have found themselves right in the firing line.\n\nSo against this backdrop, what have been the consequences for President Donald Trump and what might happen next, in the Iran war?\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Our BBC correspondents look back over events since the start of the US-Israel war with Iran and asking what next for 2027?",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In this special edition of Iran War Today.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The United States with Israel launched 'Epic Fury' on Iran with the intention of dismantling its military and forcing a capitulation, but Tehran fought back, closing the Strait of Hormuz and creating an 'economic war'.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "With our correspondents we discuss the diplomatic efforts to resolve the conflict, while in the wider region other military forces have come to the fore: Yemen's Houthis have proved themselves a force to be reckoned with.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Meanwhile, Gulf States have found themselves right in the firing line.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "So against this backdrop, what have been the consequences for President Donald Trump and what might happen next, in the Iran war?",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "happened",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Iran",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "year",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "bring",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-RemQquWVaM8",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-17",
-      "minutes": 5,
-      "summary": "An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administration to release more files concerning the late sex offender Jeffrey Epstein.\n \nThe rebuke of the US president by the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, in which he said the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".\n \nThe bill has now become law.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=RemQquWVaM8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/RemQquWVaM8",
-      "articleUrl": "https://www.youtube.com/watch?v=RemQquWVaM8",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administration to release more files concerning the late sex offender Jeffrey Epstein.\n\nThe rebuke of the US president by the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, in which he said the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".\n\nThe bill has now become law.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "An overwhelming majority of both chambers of Congress have voted to override Donald Trump's veto of a bill aimed at forcing his administration to release more files concerning the late sex offender Jeffrey Epstein.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The rebuke of the US president by the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, in which he said the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The bill has now become law.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Epstein",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "files",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "bill",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "becomes",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Epstein files bill becomes law after US Congress overrides Trump veto | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-VTRfYrLstsQ",
-      "title": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
+      "id": "video-dfWbOfLL5wc",
+      "title": "Republicans defy Trump over the Epstein Files | BBC Americast",
       "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-17",
+      "date": "2026-12-19",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "President Trump’s last minute attempt to stop the release of more Epstein files has been overwhelmingly rejected by Congress.\n\nIn a extraordinary rebuke of the president, both Republican controlled chambers of Congress voted to override President Trump's veto of a bill that would compel the US Justice Department to release more files on the sex offender Jeffrey Epstein.\n\nThe new law enables Epstein survivors, members of Congress and US states to sue the Justice Department over files it has held back or redacted. Trump called it unconstitutional and accused Senators and Representative of having “the Epstein yips”.\n\nIn this episode, Sarah and Anthony unpack what the new law does, what it means for release of the Epstein files, and the impact this will have on Trump and his grip over the Republican party.\n\nIs this the beginning of a major rupture between the president and Republicans?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=VTRfYrLstsQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/VTRfYrLstsQ",
-      "articleUrl": "https://www.youtube.com/watch?v=VTRfYrLstsQ",
+      "videoUrl": "https://www.youtube.com/watch?v=dfWbOfLL5wc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/dfWbOfLL5wc",
+      "articleUrl": "https://www.youtube.com/watch?v=dfWbOfLL5wc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
+      "readingText": "President Trump’s last minute attempt to stop the release of more Epstein files has been overwhelmingly rejected by Congress.\n\nIn a extraordinary rebuke of the president, both Republican controlled chambers of Congress voted to override President Trump's veto of a bill that would compel the US Justice Department to release more files on the sex offender Jeffrey Epstein.\n\nThe new law enables Epstein survivors, members of Congress and US states to sue the Justice Department over files it has held back or redacted.\n\nTrump called it unconstitutional and accused Senators and Representative of having “the Epstein yips”.\n\nIn this episode, Sarah and Anthony unpack what the new law does, what it means for release of the Epstein files, and the impact this will have on Trump and his grip over the Republican party.\n\nIs this the beginning of a major rupture between the president and Republicans?\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Congress",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "overrides",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "president",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "veto",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-WHG3Vfqeq0g",
-      "title": "Congress overrules Trump to release more Epstein files in humiliating rebuke for President |BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-17",
-      "minutes": 5,
-      "summary": "The US Congress has overwhelmingly overruled Donald Trump’s attempt to prevent the release of more files connected to Jeffery Epstein, in a humiliating defeat for the US President. \n\nTump had vetoed a bill to release the documents at the last minute, arguing that it risked the privacy protections afforded to survivors of Epstein’s abuse, and would allow US officials to come under legal “attack”. \n\nThere was an angry response from many lawmakers and in a rare show of almost complete unity, Democrats and Republicans in the House of Representative voted to override the veto, ensuring that the bill becomes law. \n\nThe Epstein Files Transparency Act II  gives survivors and government officials a legal route to compel the release of additional documents related to the late paedophile financier.\n\nDemocrats, who will control Congress come January, are already asking the US Justice Department to comply. And one Epstein survivor is now suing under the law to get all remaining files released.\n\nTrump has said he is \"not surprised\" by the decision, but stuck by his characterisation of the new law as \"unconstitutional\".\n\nClive Myrie presents BBC News at Ten reporting by Sarah Smith in Washington.  \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=WHG3Vfqeq0g",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/WHG3Vfqeq0g",
-      "articleUrl": "https://www.youtube.com/watch?v=WHG3Vfqeq0g",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The US Congress has overwhelmingly overruled Donald Trump’s attempt to prevent the release of more files connected to Jeffery Epstein, in a humiliating defeat for the US President.\n\nTump had vetoed a bill to release the documents at the last minute, arguing that it risked the privacy protections afforded to survivors of Epstein’s abuse, and would allow US officials to come under legal “attack”.\n\nThere was an angry response from many lawmakers and in a rare show of almost complete unity, Democrats and Republicans in the House of Representative voted to override the veto, ensuring that the bill becomes law.\n\nThe Epstein Files Transparency Act II  gives survivors and government officials a legal route to compel the release of additional documents related to the late paedophile financier.\n\nDemocrats, who will control Congress come January, are already asking the US Justice Department to comply.\n\nAnd one Epstein survivor is now suing under the law to get all remaining files released.\n\nTrump has said he is \"not surprised\" by the decision, but stuck by his characterisation of the new law as \"unconstitutional\".\n\nClive Myrie presents BBC News at Ten reporting by Sarah Smith in Washington.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "The US Congress has overwhelmingly overruled Donald Trump’s attempt to prevent the release of more files connected to Jeffery Epstein, in a humiliating defeat for the US President.",
+          "en": "President Trump’s last minute attempt to stop the release of more Epstein files has been overwhelmingly rejected by Congress.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Tump had vetoed a bill to release the documents at the last minute, arguing that it risked the privacy protections afforded to survivors of Epstein’s abuse, and would allow US officials to come under legal “attack”.",
+          "en": "In a extraordinary rebuke of the president, both Republican controlled chambers of Congress voted to override President Trump's veto of a bill that would compel the US Justice Department to release more files on the sex offender Jeffrey Epstein.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "There was an angry response from many lawmakers and in a rare show of almost complete unity, Democrats and Republicans in the House of Representative voted to override the veto, ensuring that the bill becomes law.",
+          "en": "The new law enables Epstein survivors, members of Congress and US states to sue the Justice Department over files it has held back or redacted.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The Epstein Files Transparency Act II  gives survivors and government officials a legal route to compel the release of additional documents related to the late paedophile financier.",
+          "en": "Trump called it unconstitutional and accused Senators and Representative of having “the Epstein yips”.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Democrats, who will control Congress come January, are already asking the US Justice Department to comply.",
+          "en": "In this episode, Sarah and Anthony unpack what the new law does, what it means for release of the Epstein files, and the impact this will have on Trump and his grip over the Republican party.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "And one Epstein survivor is now suing under the law to get all remaining files released.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Trump has said he is \"not surprised\" by the decision, but stuck by his characterisation of the new law as \"unconstitutional\".",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Clive Myrie presents BBC News at Ten reporting by Sarah Smith in Washington.",
+          "en": "Is this the beginning of a major rupture between the president and Republicans?",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
@@ -344,20 +61,20 @@
       ],
       "vocab": [
         {
-          "word": "Congress",
+          "word": "Republicans",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Congress overrules Trump to release more Epstein files in humiliating rebuke for President |BBC News",
+          "ex": "Republicans defy Trump over the Epstein Files | BBC Americast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "overrules",
+          "word": "defy",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Congress overrules Trump to release more Epstein files in humiliating rebuke for President |BBC News",
+          "ex": "Republicans defy Trump over the Epstein Files | BBC Americast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
@@ -366,16 +83,16 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Congress overrules Trump to release more Epstein files in humiliating rebuke for President |BBC News",
+          "ex": "Republicans defy Trump over the Epstein Files | BBC Americast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "release",
+          "word": "Epstein",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Congress overrules Trump to release more Epstein files in humiliating rebuke for President |BBC News",
+          "ex": "Republicans defy Trump over the Epstein Files | BBC Americast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
@@ -392,71 +109,86 @@
       ]
     },
     {
-      "id": "video--cBS7_k8SN8",
-      "title": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
+      "id": "video-novMdrXVwYY",
+      "title": "Is this fake space mission secretly racist? | Top Comment Podcast",
       "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-18",
+      "level": "B1",
+      "category": "TECHNOLOGY",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-19",
       "minutes": 5,
-      "summary": "Commerce Secretary Howard Lutnick told lawmakers he merely implements export policies set by other Cabinet officials, prompting Democratic Sen. Elizabeth Warren to challenge his oversight responsibilities amid the congressional investigation into the Nvidia scandal.",
+      "summary": "Four streamers and a brain rot character on a secret Nasa mission which turned fatal - this fake narrative, known as the 2011 Jupiter Incident, has taken TikTok by storm in recent weeks. \n\nTold mostly through AI-generated content, from black box audio to news reports and anthropomorphic keys, Matt and Marianna ask why so-called 'creepypasta' folklore can be so appealing in the kayfabe culture of social media. \n\nAnd, they explain how those participating in the trend may be unaware of underlying racist themes which can be traced back to imageboard sites like 4chan.\n\nAlso this week, Nicky Hilton Rothschild has been facing major backlash online over comments she made about her former nanny on a podcast. \n\nWe discuss how the 'lobster salad' drama fits into a familiar niche on social media, where celebrity stories go viral due to the perception that they're out of touch.\n\n00:00 - Introduction\n\n00:27 - The 2011 Jupiter Incident Explained\n\n12:56 - Nicky Hilton's Lobster Salad Drama\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews #ai #brainrot",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=-cBS7_k8SN8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/-cBS7_k8SN8",
-      "articleUrl": "https://www.youtube.com/watch?v=-cBS7_k8SN8",
+      "videoUrl": "https://www.youtube.com/watch?v=novMdrXVwYY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/novMdrXVwYY",
+      "articleUrl": "https://www.youtube.com/watch?v=novMdrXVwYY",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Commerce Secretary Howard Lutnick told lawmakers he merely implements export policies set by other Cabinet officials, prompting Democratic Sen.\n\nElizabeth Warren to challenge his oversight responsibilities amid the congressional investigation into the Nvidia scandal.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "Four streamers and a brain rot character on a secret Nasa mission which turned fatal - this fake narrative, known as the 2011 Jupiter Incident, has taken TikTok by storm in recent weeks.\n\nTold mostly through AI-generated content, from black box audio to news reports and anthropomorphic keys, Matt and Marianna ask why so-called 'creepypasta' folklore can be so appealing in the kayfabe culture of social media.\n\nAnd, they explain how those participating in the trend may be unaware of underlying racist themes which can be traced back to imageboard sites like 4chan.\n\nAlso this week, Nicky Hilton Rothschild has been facing major backlash online over comments she made about her former nanny on a podcast.\n\nWe discuss how the 'lobster salad' drama fits into a familiar niche on social media, where celebrity stories go viral due to the perception that they're out of touch.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Commerce Secretary Howard Lutnick told lawmakers he merely implements export policies set by other Cabinet officials, prompting Democratic Sen.",
+          "en": "Four streamers and a brain rot character on a secret Nasa mission which turned fatal - this fake narrative, known as the 2011 Jupiter Incident, has taken TikTok by storm in recent weeks.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Elizabeth Warren to challenge his oversight responsibilities amid the congressional investigation into the Nvidia scandal.",
+          "en": "Told mostly through AI-generated content, from black box audio to news reports and anthropomorphic keys, Matt and Marianna ask why so-called 'creepypasta' folklore can be so appealing in the kayfabe culture of social media.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "And, they explain how those participating in the trend may be unaware of underlying racist themes which can be traced back to imageboard sites like 4chan.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Also this week, Nicky Hilton Rothschild has been facing major backlash online over comments she made about her former nanny on a podcast.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "We discuss how the 'lobster salad' drama fits into a familiar niche on social media, where celebrity stories go viral due to the perception that they're out of touch.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "just",
+          "word": "fake",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
+          "ex": "Is this fake space mission secretly racist? | Top Comment Podcast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "kiddie",
+          "word": "space",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
+          "ex": "Is this fake space mission secretly racist? | Top Comment Podcast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "table",
+          "word": "mission",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
+          "ex": "Is this fake space mission secretly racist? | Top Comment Podcast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Warren",
+          "word": "secretly",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
+          "ex": "Is this fake space mission secretly racist? | Top Comment Podcast",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
@@ -473,220 +205,541 @@
       ]
     },
     {
-      "id": "video-Y0jP-bjLrjM",
-      "title": "A mom learns to ‘live alongside’ grief, not replace it",
+      "id": "video-1pkS3G0qHA0",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-18",
+      "minutes": 5,
+      "summary": "Iran has attacked at least eight oil tankers in the space of 24 hours, according to maritime security sources. That's the highest number in a single day since the war began in February. Iranian state television has also released footage apparently showing Iranian forces laying mines in the Strait of Hormuz.\n \nAs the conflict grinds on, US media reports that the deployment of the US aircraft carrier USS George H.W. Bush has been extended for a third time, raising questions about the strain the war is putting on the American military.\n \nForeign ministers from eight countries have met in Berlin to discuss diplomatic efforts to protect international shipping. Meanwhile, Yemen's Iran-backed Houthis claim to have carried out fresh attacks on energy infrastructure across Saudi Arabia.\n \nSubscribe to our channel here: https://bbc.in/bbcnews\n \nFor the latest news download the BBC News app or visit BBC.com/news\n \n#Iran #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/1pkS3G0qHA0",
+      "articleUrl": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Iran has attacked at least eight oil tankers in the space of 24 hours, according to maritime security sources.\n\nThat's the highest number in a single day since the war began in February.\n\nIranian state television has also released footage apparently showing Iranian forces laying mines in the Strait of Hormuz.\n\nAs the conflict grinds on, US media reports that the deployment of the US aircraft carrier USS George H.W.\n\nBush has been extended for a third time, raising questions about the strain the war is putting on the American military.\n\nForeign ministers from eight countries have met in Berlin to discuss diplomatic efforts to protect international shipping.\n\nMeanwhile, Yemen's Iran-backed Houthis claim to have carried out fresh attacks on energy infrastructure across Saudi Arabia.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Iran has attacked at least eight oil tankers in the space of 24 hours, according to maritime security sources.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "That's the highest number in a single day since the war began in February.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Iranian state television has also released footage apparently showing Iranian forces laying mines in the Strait of Hormuz.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "As the conflict grinds on, US media reports that the deployment of the US aircraft carrier USS George H.W.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Bush has been extended for a third time, raising questions about the strain the war is putting on the American military.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Foreign ministers from eight countries have met in Berlin to discuss diplomatic efforts to protect international shipping.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Meanwhile, Yemen's Iran-backed Houthis claim to have carried out fresh attacks on energy infrastructure across Saudi Arabia.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Iran",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "steps",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "attacks",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "shipping",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-L5fnuGe3wTo",
+      "title": "Luigi Mangione jailed for 35 years for gunning down health insurance exec in New York | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
+      "category": "HEALTH",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-18",
+      "minutes": 5,
+      "summary": "Luigi Mangione, the man who shot and killed a health insurance executive in New York in 2024, has been sentenced to 35 years in jail.\n\n The 28 year old had admitted charges of stalking resulting in death, after Brian Thompson was gunned down in Manhattan. \n\nMangione shot dead UnitedHealthcare CEO Brian Thompson in cold blood. The prosecution had been pursuing a life sentence.\n\nThe case gripped America, shining a light on deep public frustration with the health insurance industry.\n\nClive Myrie presents BBC News at Ten reporting by Nada Tawfik from the courthouse in New York. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=L5fnuGe3wTo",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/L5fnuGe3wTo",
+      "articleUrl": "https://www.youtube.com/watch?v=L5fnuGe3wTo",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Luigi Mangione, the man who shot and killed a health insurance executive in New York in 2024, has been sentenced to 35 years in jail.\n\nThe 28 year old had admitted charges of stalking resulting in death, after Brian Thompson was gunned down in Manhattan.\n\nMangione shot dead UnitedHealthcare CEO Brian Thompson in cold blood.\n\nThe prosecution had been pursuing a life sentence.\n\nThe case gripped America, shining a light on deep public frustration with the health insurance industry.\n\nClive Myrie presents BBC News at Ten reporting by Nada Tawfik from the courthouse in New York.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Luigi Mangione, the man who shot and killed a health insurance executive in New York in 2024, has been sentenced to 35 years in jail.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The 28 year old had admitted charges of stalking resulting in death, after Brian Thompson was gunned down in Manhattan.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Mangione shot dead UnitedHealthcare CEO Brian Thompson in cold blood.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The prosecution had been pursuing a life sentence.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The case gripped America, shining a light on deep public frustration with the health insurance industry.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Clive Myrie presents BBC News at Ten reporting by Nada Tawfik from the courthouse in New York.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Luigi",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione jailed for 35 years for gunning down health insurance exec in New York | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Mangione",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione jailed for 35 years for gunning down health insurance exec in New York | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "jailed",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione jailed for 35 years for gunning down health insurance exec in New York | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "years",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione jailed for 35 years for gunning down health insurance exec in New York | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-E3McaGLiI3U",
+      "title": "Farm bill offers states SNAP relief, but millions remain without benefits",
       "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "minutes": 5,
-      "summary": "Lindsay Adeyiga’s six-year-old daughter, Lola, died suddenly in 2022. Four years later she says, “You’re not less sad. You simply learn to grieve more quietly.” Hear more on the full episode of our streaming show, All There Is Live, tonight at 9:15pm ET at cnn.com/allthereis",
+      "summary": "Congress has passed the farm bill, delaying some of the financial burdens President Donald Trump's \"big, beautiful bill\" placed on states. But with expanded SNAP work requirements still in place and enrollment at a 17-year low, anti-hunger advocates are looking to the incoming Congress to reverse the cuts.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Y0jP-bjLrjM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Y0jP-bjLrjM",
-      "articleUrl": "https://www.youtube.com/watch?v=Y0jP-bjLrjM",
+      "videoUrl": "https://www.youtube.com/watch?v=E3McaGLiI3U",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/E3McaGLiI3U",
+      "articleUrl": "https://www.youtube.com/watch?v=E3McaGLiI3U",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Lindsay Adeyiga’s six-year-old daughter, Lola, died suddenly in 2022.\n\nFour years later she says, “You’re not less sad.\n\nYou simply learn to grieve more quietly.” Hear more on the full episode of our streaming show, All There Is Live, tonight at 9:15pm ET at cnn.com/allthereis",
+      "readingText": "Congress has passed the farm bill, delaying some of the financial burdens President Donald Trump's \"big, beautiful bill\" placed on states.\n\nBut with expanded SNAP work requirements still in place and enrollment at a 17-year low, anti-hunger advocates are looking to the incoming Congress to reverse the cuts.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Congress has passed the farm bill, delaying some of the financial burdens President Donald Trump's \"big, beautiful bill\" placed on states.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "But with expanded SNAP work requirements still in place and enrollment at a 17-year low, anti-hunger advocates are looking to the incoming Congress to reverse the cuts.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Farm",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Farm bill offers states SNAP relief, but millions remain without benefits",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "bill",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Farm bill offers states SNAP relief, but millions remain without benefits",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "offers",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Farm bill offers states SNAP relief, but millions remain without benefits",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "states",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Farm bill offers states SNAP relief, but millions remain without benefits",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-EJFezc4auMg",
+      "title": "Massive sinkhole opens on a Brooklyn street",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-18",
+      "minutes": 5,
+      "summary": "After a water main broke, a large sinkhole opened on a Brooklyn street, prompting building evacuations and temporary water outages.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=EJFezc4auMg",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/EJFezc4auMg",
+      "articleUrl": "https://www.youtube.com/watch?v=EJFezc4auMg",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "After a water main broke, a large sinkhole opened on a Brooklyn street, prompting building evacuations and temporary water outages.",
+      "readingTextZh": "该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "After a water main broke, a large sinkhole opened on a Brooklyn street, prompting building evacuations and temporary water outages.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Massive",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Massive sinkhole opens on a Brooklyn street",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "sinkhole",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Massive sinkhole opens on a Brooklyn street",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "opens",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Massive sinkhole opens on a Brooklyn street",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Brooklyn",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Massive sinkhole opens on a Brooklyn street",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-rOWaruyNCR8",
+      "title": "Luigi Mangione sentenced to 35+ years in prison",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-18",
+      "minutes": 5,
+      "summary": "Luigi Mangione has been sentenced to just over 35 years in federal prison for charges stemming from the 2024 killing of UnitedHealthcare CEO Brian Thompson. Prosecutors had sought the maximum sentence of life in prison.\n\nBefore sentencing, Mangione addressed the courtroom, saying his apology to Thompson’s family was sincere and rejecting suggestions that he is a hero. Thompson’s loved ones delivered emotional statements, including his widow, Paulette, who condemned “inaccurate and dehumanizing” portrayals of her late husband.\n\n0:00 Judge sentences Luigi Mangione to over 35 years in prison\n1:45 What’s next in Mangione’s state murder case\n4:08 John Miller analyzes sentencing decision and state charges\n5:51 Judge says federal and state sentences should run concurrently\n7:17 Elie Honig breaks down sentencing math and impact on family\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #Mangione #Justice",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=rOWaruyNCR8",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/rOWaruyNCR8",
+      "articleUrl": "https://www.youtube.com/watch?v=rOWaruyNCR8",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Luigi Mangione has been sentenced to just over 35 years in federal prison for charges stemming from the 2024 killing of UnitedHealthcare CEO Brian Thompson.\n\nProsecutors had sought the maximum sentence of life in prison.\n\nBefore sentencing, Mangione addressed the courtroom, saying his apology to Thompson’s family was sincere and rejecting suggestions that he is a hero.\n\nThompson’s loved ones delivered emotional statements, including his widow, Paulette, who condemned “inaccurate and dehumanizing” portrayals of her late husband.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Luigi Mangione has been sentenced to just over 35 years in federal prison for charges stemming from the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Prosecutors had sought the maximum sentence of life in prison.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Before sentencing, Mangione addressed the courtroom, saying his apology to Thompson’s family was sincere and rejecting suggestions that he is a hero.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Thompson’s loved ones delivered emotional statements, including his widow, Paulette, who condemned “inaccurate and dehumanizing” portrayals of her late husband.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Luigi",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione sentenced to 35+ years in prison",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Mangione",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione sentenced to 35+ years in prison",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "sentenced",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione sentenced to 35+ years in prison",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "years",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Luigi Mangione sentenced to 35+ years in prison",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Ic6Y3N6mBmY",
+      "title": "Trump faces Republican rebellion on two fronts",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-18",
+      "minutes": 5,
+      "summary": "For perhaps the first time in his presidency, President Donald Trump appears to be losing his hold on the Republican Party. \n\nIn a striking rebuke, the House voted 415–5 and the Senate 98–1 on Thursday to override his veto of the Epstein files bill. \nAnd earlier this week, Commerce Secretary Howard Lutnick also faced tough questioning from both Democratic and Republican senators on the Senate Banking Committee.\n\n0:00 GOP rebellion over Epstein veto and Lutnick testimony\n1:39 The panel discusses Republicans' override of Trump's Epstein veto\n6:17 Sen. Chris Van Hollen on veto override and Lutnick\n7:27 Panel: Veto override and Lutnick Nvidia scandal\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#trump #republican #News",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Ic6Y3N6mBmY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ic6Y3N6mBmY",
+      "articleUrl": "https://www.youtube.com/watch?v=Ic6Y3N6mBmY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "For perhaps the first time in his presidency, President Donald Trump appears to be losing his hold on the Republican Party.\n\nIn a striking rebuke, the House voted 415–5 and the Senate 98–1 on Thursday to override his veto of the Epstein files bill.\n\nAnd earlier this week, Commerce Secretary Howard Lutnick also faced tough questioning from both Democratic and Republican senators on the Senate Banking Committee.",
       "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Lindsay Adeyiga’s six-year-old daughter, Lola, died suddenly in 2022.",
+          "en": "For perhaps the first time in his presidency, President Donald Trump appears to be losing his hold on the Republican Party.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Four years later she says, “You’re not less sad.",
+          "en": "In a striking rebuke, the House voted 415–5 and the Senate 98–1 on Thursday to override his veto of the Epstein files bill.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "You simply learn to grieve more quietly.” Hear more on the full episode of our streaming show, All There Is Live, tonight at 9:15pm ET at cnn.com/allthereis",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "learns",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A mom learns to ‘live alongside’ grief, not replace it",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "live",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A mom learns to ‘live alongside’ grief, not replace it",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "alongside",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A mom learns to ‘live alongside’ grief, not replace it",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "grief",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "A mom learns to ‘live alongside’ grief, not replace it",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-uzppcdw_oxo",
-      "title": "How Lutnick just expanded the Nvidia blast radius",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-18",
-      "minutes": 5,
-      "summary": "Defending himself from accusations of dereliction of duty, Commerce Secretary Howard Lutnick has fallen back on a simple claim: it wasn't his fault. CNN's Kevin Liptak explains.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=uzppcdw_oxo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/uzppcdw_oxo",
-      "articleUrl": "https://www.youtube.com/watch?v=uzppcdw_oxo",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Defending himself from accusations of dereliction of duty, Commerce Secretary Howard Lutnick has fallen back on a simple claim: it wasn't his fault.\n\nCNN's Kevin Liptak explains.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Defending himself from accusations of dereliction of duty, Commerce Secretary Howard Lutnick has fallen back on a simple claim: it wasn't his fault.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN's Kevin Liptak explains.",
+          "en": "And earlier this week, Commerce Secretary Howard Lutnick also faced tough questioning from both Democratic and Republican senators on the Senate Banking Committee.",
           "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Lutnick",
+          "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Lutnick just expanded the Nvidia blast radius",
+          "ex": "Trump faces Republican rebellion on two fronts",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "just",
+          "word": "faces",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Lutnick just expanded the Nvidia blast radius",
+          "ex": "Trump faces Republican rebellion on two fronts",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "expanded",
+          "word": "Republican",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Lutnick just expanded the Nvidia blast radius",
+          "ex": "Trump faces Republican rebellion on two fronts",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Nvidia",
+          "word": "rebellion",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Lutnick just expanded the Nvidia blast radius",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-xGZNsc__mR0",
-      "title": "Can we survive an AI Cyber War?",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "A2",
-      "category": "TECHNOLOGY",
-      "source": "CNN · Official Video",
-      "date": "2026-12-18",
-      "minutes": 5,
-      "summary": "Governments and corporations are scrambling to contain an increasing barrage of AI-enabled cyberattacks. CNN’s Phil Mattingly talks with Hadas Gold and Matt Egan about what can be done to combat the burgeoning threat.\n\n0:00 Supercharged attacks\n12:13 Cracking the code\n19:00 Different banks, same threat\n25:04 What comes next?\n\nSponsored by State Street.\n\nStream the rest of CNN Breaks It Down on the CNN app: https://cnn.it/4AJnWfP\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #ai",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=xGZNsc__mR0",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/xGZNsc__mR0",
-      "articleUrl": "https://www.youtube.com/watch?v=xGZNsc__mR0",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Governments and corporations are scrambling to contain an increasing barrage of AI-enabled cyberattacks.\n\nCNN’s Phil Mattingly talks with Hadas Gold and Matt Egan about what can be done to combat the burgeoning threat.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Governments and corporations are scrambling to contain an increasing barrage of AI-enabled cyberattacks.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Phil Mattingly talks with Hadas Gold and Matt Egan about what can be done to combat the burgeoning threat.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "survive",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can we survive an AI Cyber War?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Cyber",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can we survive an AI Cyber War?",
+          "ex": "Trump faces Republican rebellion on two fronts",
           "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
