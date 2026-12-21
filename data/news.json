@@ -1,190 +1,69 @@
 {
-  "updated_at": "2026-12-20T00:55:44.540813+00:00",
+  "updated_at": "2026-12-21T01:14:50.717907+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-DwsKuZsFT-w",
-      "title": "How Houston's surveillance network was uncovered | Behind The Investigation",
-      "titleZh": "休斯顿的监控网络是如何被揭露的 | 调查幕后",
+      "id": "video-MQAk1cqpGTQ",
+      "title": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
-      "category": "WORLD",
+      "category": "SCIENCE",
       "source": "BBC News · Official Video",
-      "date": "2026-12-19",
-      "minutes": 5,
-      "summary": "Across Houston, black poles with small black boxes have been appearing on roads and in neighbourhoods. They're Flock cameras: AI-powered licence plate readers that record every car that passes, including its make, model, colour and even bumper stickers. Police say the cameras help find stolen cars, missing people and crime suspects. Critics say they invade innocent people's privacy. In some places, people have cut the cameras down in the middle of the night.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nOn BBC News Behind The Investigation, Melanie Stewart-Smith talks to journalist Ellie House from the BBC World Service podcast Assignment about her reporting in Houston and Atlanta. Ellie explains how Flock's shared national database works and covers reported misuse, including a police officer accused of stalking his ex. She also pressed Flock CEO Garrett Langley on how many cameras there are in the US. \n\nEllie details how she used 19 Texas Public Information Act requests to measure how fast the network has grown. The same requests revealed the Harris County Sheriff's Office's use of Clearview AI facial recognition, which had not been confirmed before.\n\n0:00 Why are people cutting down these cameras?\n1:03 The cameras popping up across America\n2:04 What is Flock Safety?\n3:04 More than a number plate: the \"vehicle fingerprint\"\n3:44 A nationwide shared database\n4:42 Who can buy access?\n6:13 Safety vs privacy\n7:19 Evidence of misuse\n8:58 How many cameras are there?\n9:54 The DeFlock app\n10:25 Inside Flock HQ: pressing the CEO\n12:26 Using the Texas Public Information Act\n15:22 What the records showed\n16:49 How fast the network grew\n19:50 Sorting through the paperwork\n20:56 Finding Clearview AI\n22:13 Takeaway: trust and the \"tech-lash\"\n\nFor more on this investigation, search for \"Big Surveillance, Flock and ICE\" from Assignment on BBC Sounds or wherever you get your podcasts.\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews #Flock #Surveillance #Privacy #Houston #Texas #AI #Assignment",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/DwsKuZsFT-w",
-      "articleUrl": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Across Houston, black poles with small black boxes have been appearing on roads and in neighbourhoods.\n\nThey're Flock cameras: AI-powered licence plate readers that record every car that passes, including its make, model, colour and even bumper stickers.\n\nPolice say the cameras help find stolen cars, missing people and crime suspects.\n\nCritics say they invade innocent people's privacy.\n\nIn some places, people have cut the cameras down in the middle of the night.\n\nOn BBC News Behind The Investigation, Melanie Stewart-Smith talks to journalist Ellie House from the BBC World Service podcast Assignment about her reporting in Houston and Atlanta.\n\nEllie explains how Flock's shared national database works and covers reported misuse, including a police officer accused of stalking his ex.\n\nShe also pressed Flock CEO Garrett Langley on how many cameras there are in the US.\n\nEllie details how she used 19 Texas Public Information Act requests to measure how fast the network has grown.\n\nThe same requests revealed the Harris County Sheriff's Office's use of Clearview AI facial recognition, which had not been confirmed before.",
-      "readingTextZh": "在休斯敦各地，带有小黑盒的黑杆出现在道路和街区。\n\n它们是Flock摄像头：由人工智能驱动的车牌识别器，可以记录每辆驶过的汽车，包括其品牌、型号、颜色，甚至保险杠贴纸。\n\n警方表示，摄像头有助于找到被盗车辆、失踪人员和犯罪嫌疑人。\n\n批评者称，它们侵犯了无辜者的隐私。\n\n在一些地方，人们在半夜把摄像头剪了下来。\n\n在BBC新闻《调查幕后》（Behind The Investigation）节目中，Melanie Stewart-Smith与BBC世界服务播客《任务》（Assignment）的记者Ellie House就她在休斯敦和亚特兰大的报道进行了访谈。\n\nEllie解释了Flock的共享国家数据库是如何运作的，并介绍了所报告的滥用情况，包括一名被指控跟踪其前任的警官。\n\n她还向Flock首席执行官加勒特·兰利（Garrett Langley）询问了美国境内摄像头数量。\n\nEllie详细介绍了她如何利用19项《德克萨斯州公共信息法》申请来衡量该网络的增长速度。\n\n同样的请求还揭示了哈里斯县警长办公室使用Clearview AI面部识别技术的情况，此前这一情况尚未得到证实。",
-      "sentences": [
-        {
-          "en": "Across Houston, black poles with small black boxes have been appearing on roads and in neighbourhoods.",
-          "zh": "在休斯敦各地，带有小黑盒的黑杆出现在道路和街区。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "They're Flock cameras: AI-powered licence plate readers that record every car that passes, including its make, model, colour and even bumper stickers.",
-          "zh": "它们是Flock摄像头：由人工智能驱动的车牌识别器，可以记录每辆驶过的汽车，包括其品牌、型号、颜色，甚至保险杠贴纸。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Police say the cameras help find stolen cars, missing people and crime suspects.",
-          "zh": "警方表示，摄像头有助于找到被盗车辆、失踪人员和犯罪嫌疑人。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Critics say they invade innocent people's privacy.",
-          "zh": "批评者称，它们侵犯了无辜者的隐私。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In some places, people have cut the cameras down in the middle of the night.",
-          "zh": "在一些地方，人们在半夜把摄像头剪了下来。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "On BBC News Behind The Investigation, Melanie Stewart-Smith talks to journalist Ellie House from the BBC World Service podcast Assignment about her reporting in Houston and Atlanta.",
-          "zh": "在BBC新闻《调查幕后》（Behind The Investigation）节目中，Melanie Stewart-Smith与BBC世界服务播客《任务》（Assignment）的记者Ellie House就她在休斯敦和亚特兰大的报道进行了访谈。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Ellie explains how Flock's shared national database works and covers reported misuse, including a police officer accused of stalking his ex.",
-          "zh": "Ellie解释了Flock的共享国家数据库是如何运作的，并介绍了所报告的滥用情况，包括一名被指控跟踪其前任的警官。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "She also pressed Flock CEO Garrett Langley on how many cameras there are in the US.",
-          "zh": "她还向Flock首席执行官加勒特·兰利（Garrett Langley）询问了美国境内摄像头数量。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Ellie details how she used 19 Texas Public Information Act requests to measure how fast the network has grown.",
-          "zh": "Ellie详细介绍了她如何利用19项《德克萨斯州公共信息法》申请来衡量该网络的增长速度。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The same requests revealed the Harris County Sheriff's Office's use of Clearview AI facial recognition, which had not been confirmed before.",
-          "zh": "同样的请求还揭示了哈里斯县警长办公室使用Clearview AI面部识别技术的情况，此前这一情况尚未得到证实。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Houston's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Houston's surveillance network was uncovered | Behind The Investigation",
-          "exZh": "休斯顿的监控网络是如何被揭露的 | 调查幕后",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "surveillance",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Houston's surveillance network was uncovered | Behind The Investigation",
-          "exZh": "休斯顿的监控网络是如何被揭露的 | 调查幕后",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "network",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Houston's surveillance network was uncovered | Behind The Investigation",
-          "exZh": "休斯顿的监控网络是如何被揭露的 | 调查幕后",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "uncovered",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How Houston's surveillance network was uncovered | Behind The Investigation",
-          "exZh": "休斯顿的监控网络是如何被揭露的 | 调查幕后",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-PBVCzJxYmW4",
-      "title": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-      "titleZh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=PBVCzJxYmW4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/PBVCzJxYmW4",
-      "articleUrl": "https://www.youtube.com/watch?v=PBVCzJxYmW4",
+      "videoUrl": "https://www.youtube.com/watch?v=MQAk1cqpGTQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/MQAk1cqpGTQ",
+      "articleUrl": "https://www.youtube.com/watch?v=MQAk1cqpGTQ",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-      "readingTextZh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
+      "readingText": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-          "zh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
+          "en": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "avengers",
+          "word": "Tomasz",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-          "exZh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
+          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "assemble",
+          "word": "Schafernaker",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-          "exZh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
+          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "jobs",
+          "word": "presents",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-          "exZh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
+          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "film",
+          "word": "final",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
-          "exZh": "复仇者联盟能否为英国电影行业创造更多就业机会？#BBC新闻",
+          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -200,82 +79,82 @@
       ]
     },
     {
-      "id": "video-CCBWpF-QpJI",
-      "title": "Judge suspends legendary explorer's wife's power of attorney | BBC News",
-      "titleZh": "法官暂停传奇探险家妻子的授权委托书|BBC新闻",
-      "level": "B1",
+      "id": "video-EACITtxkvlw",
+      "title": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "minutes": 5,
-      "summary": "The family of Sir Ranulph Fiennes say they're hopeful they'll see him at Christmas, after a judge's decision to suspend his wife's power of attorney. \n\nThe Court of Protection ruled that there were sufficient grounds to intervene after the 82-year-old's family raised concerns about his welfare.\n\nThe explorer has not been seen in public in nearly two years, shortly after he opened up about living with Parkinson's disease, and friends and family say they have been unable to visit him.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews #ranulphfiennes",
+      "summary": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.\n\nThe calls came as the New York Times reported that US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion.\n\nA Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=CCBWpF-QpJI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/CCBWpF-QpJI",
-      "articleUrl": "https://www.youtube.com/watch?v=CCBWpF-QpJI",
+      "videoUrl": "https://www.youtube.com/watch?v=EACITtxkvlw",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/EACITtxkvlw",
+      "articleUrl": "https://www.youtube.com/watch?v=EACITtxkvlw",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The family of Sir Ranulph Fiennes say they're hopeful they'll see him at Christmas, after a judge's decision to suspend his wife's power of attorney.\n\nThe Court of Protection ruled that there were sufficient grounds to intervene after the 82-year-old's family raised concerns about his welfare.\n\nThe explorer has not been seen in public in nearly two years, shortly after he opened up about living with Parkinson's disease, and friends and family say they have been unable to visit him.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "在法官决定暂停其妻子代理权之后，Ranulph Fiennes爵士的家人表示，他们希望能在圣诞节见到他。\n\n在82岁老人的家人对其福祉表示担忧后，保护法院裁定有充分理由进行干预。\n\n这位探险家在公开谈论自己患有帕金森病后不久，就近两年未曾公开露面，他的朋友和家人表示，他们一直无法探望他。\n\n如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "readingText": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.\n\nThe calls came as the New York Times reported that US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion.\n\nA Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "The family of Sir Ranulph Fiennes say they're hopeful they'll see him at Christmas, after a judge's decision to suspend his wife's power of attorney.",
-          "zh": "在法官决定暂停其妻子代理权之后，Ranulph Fiennes爵士的家人表示，他们希望能在圣诞节见到他。",
+          "en": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The Court of Protection ruled that there were sufficient grounds to intervene after the 82-year-old's family raised concerns about his welfare.",
-          "zh": "在82岁老人的家人对其福祉表示担忧后，保护法院裁定有充分理由进行干预。",
+          "en": "The calls came as the New York Times reported that US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The explorer has not been seen in public in nearly two years, shortly after he opened up about living with Parkinson's disease, and friends and family say they have been unable to visit him.",
-          "zh": "这位探险家在公开谈论自己患有帕金森病后不久，就近两年未曾公开露面，他的朋友和家人表示，他们一直无法探望他。",
+          "en": "A Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
           "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Judge",
+          "word": "Serbia",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Judge suspends legendary explorer's wife's power of attorney | BBC News",
-          "exZh": "法官暂停传奇探险家妻子的授权委托书|BBC新闻",
+          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "suspends",
+          "word": "probes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Judge suspends legendary explorer's wife's power of attorney | BBC News",
-          "exZh": "法官暂停传奇探险家妻子的授权委托书|BBC新闻",
+          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "legendary",
+          "word": "factory",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Judge suspends legendary explorer's wife's power of attorney | BBC News",
-          "exZh": "法官暂停传奇探险家妻子的授权委托书|BBC新闻",
+          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "explorer's",
+          "word": "blast",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Judge suspends legendary explorer's wife's power of attorney | BBC News",
-          "exZh": "法官暂停传奇探险家妻子的授权委托书|BBC新闻",
+          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -291,87 +170,67 @@
       ]
     },
     {
-      "id": "video-xFG7gZWL8tA",
-      "title": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
-      "titleZh": "间谍、黑客和生存威胁：人工智能混乱的一年 | BBC新闻",
-      "level": "B2",
+      "id": "video-dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "minutes": 5,
-      "summary": "2026 was the year AI changed everything. But was it also the year we began to lose control?\n\nFrom extraordinary medical breakthroughs to AI agents hacking computer systems without human instructions, artificial intelligence advanced at a breathtaking pace. Chatbots became digital assistants, AI began conducting its own scientific research, and fears grew that increasingly powerful systems could soon outpace human control.\n\nIn this video\n0:00 - The breakthroughs\n4:47 - The rogue agents\n8:45 - Could AI 'kill us all'\n13:10 - The Nvidia scandal\n18:00 - The public anger\n22:10 - What comes next?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=xFG7gZWL8tA",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/xFG7gZWL8tA",
-      "articleUrl": "https://www.youtube.com/watch?v=xFG7gZWL8tA",
+      "videoUrl": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/dVCgSQTxMfo",
+      "articleUrl": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "2026 was the year AI changed everything.\n\nBut was it also the year we began to lose control?\n\nFrom extraordinary medical breakthroughs to AI agents hacking computer systems without human instructions, artificial intelligence advanced at a breathtaking pace.\n\nChatbots became digital assistants, AI began conducting its own scientific research, and fears grew that increasingly powerful systems could soon outpace human control.\n\nIn this video",
-      "readingTextZh": "2026年是人工智能改变一切的一年。\n\n但那一年是否也是我们开始失去控制的一年？\n\n从非凡的医学突破到无需人类指令即可入侵计算机系统的人工智能代理，人工智能正以令人惊叹的速度发展。\n\n聊天机器人变成了数字助理，人工智能开始自行开展科学研究，人们越来越担心日益强大的系统很快就会超出人类的控制范围。\n\n在这个视频中",
+      "readingText": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "2026 was the year AI changed everything.",
-          "zh": "2026年是人工智能改变一切的一年。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "But was it also the year we began to lose control?",
-          "zh": "但那一年是否也是我们开始失去控制的一年？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "From extraordinary medical breakthroughs to AI agents hacking computer systems without human instructions, artificial intelligence advanced at a breathtaking pace.",
-          "zh": "从非凡的医学突破到无需人类指令即可入侵计算机系统的人工智能代理，人工智能正以令人惊叹的速度发展。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Chatbots became digital assistants, AI began conducting its own scientific research, and fears grew that increasingly powerful systems could soon outpace human control.",
-          "zh": "聊天机器人变成了数字助理，人工智能开始自行开展科学研究，人们越来越担心日益强大的系统很快就会超出人类的控制范围。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In this video",
-          "zh": "在这个视频中",
+          "en": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Spies",
+          "word": "Tens",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
-          "exZh": "间谍、黑客和生存威胁：人工智能混乱的一年 | BBC新闻",
+          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "hacks",
+          "word": "thousands",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
-          "exZh": "间谍、黑客和生存威胁：人工智能混乱的一年 | BBC新闻",
+          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "existential",
+          "word": "Hezbollah",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
-          "exZh": "间谍、黑客和生存威胁：人工智能混乱的一年 | BBC新闻",
+          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "threats",
+          "word": "supporters",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
-          "exZh": "间谍、黑客和生存威胁：人工智能混乱的一年 | BBC新闻",
+          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -387,67 +246,168 @@
       ]
     },
     {
-      "id": "video-8SG8wttZY3Y",
-      "title": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
-      "titleZh": "JD·万斯在Turning Point USA的2026年AmericaFest演讲中遭到与会者喝倒彩",
+      "id": "video-v4YQIZmOedI",
+      "title": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-20",
+      "minutes": 5,
+      "summary": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.\n \nThe Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".\n \nConservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".\n \nAfter No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings”.\n \nSubscribe to our channel here: https://bbc.in/bbcnews\n \nFor the latest news download the BBC News app or visit BBC.com/news\n \n#KingCharles #AndyBurnham #UKPolitics #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=v4YQIZmOedI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/v4YQIZmOedI",
+      "articleUrl": "https://www.youtube.com/watch?v=v4YQIZmOedI",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.\n\nThe Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".\n\nConservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".\n\nAfter No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings”.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Conservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "After No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings”.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Briefings",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "King",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Charles",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "House",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-pyYNQnATepg",
+      "title": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "minutes": 5,
-      "summary": "The vice president on Saturday challenged audience members who frequently interrupted his speech to join him on stage, after calling them “ankle biters.”",
+      "summary": "Many of those who jeered Vice President JD Vance at a young conservative conference this weekend were followers of the far-right White nationalist streamer Nick Fuentes. CNN’s Donie O’Sullivan hears from a Fuentes fan at the conference.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=8SG8wttZY3Y",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/8SG8wttZY3Y",
-      "articleUrl": "https://www.youtube.com/watch?v=8SG8wttZY3Y",
+      "videoUrl": "https://www.youtube.com/watch?v=pyYNQnATepg",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/pyYNQnATepg",
+      "articleUrl": "https://www.youtube.com/watch?v=pyYNQnATepg",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The vice president on Saturday challenged audience members who frequently interrupted his speech to join him on stage, after calling them “ankle biters.”",
-      "readingTextZh": "周六，副总统称那些经常打断他讲话的听众为“捣蛋鬼”，并邀请他们上台。",
+      "readingText": "Many of those who jeered Vice President JD Vance at a young conservative conference this weekend were followers of the far-right White nationalist streamer Nick Fuentes.\n\nCNN’s Donie O’Sullivan hears from a Fuentes fan at the conference.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "The vice president on Saturday challenged audience members who frequently interrupted his speech to join him on stage, after calling them “ankle biters.”",
-          "zh": "周六，副总统称那些经常打断他讲话的听众为“捣蛋鬼”，并邀请他们上台。",
+          "en": "Many of those who jeered Vice President JD Vance at a young conservative conference this weekend were followers of the far-right White nationalist streamer Nick Fuentes.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Donie O’Sullivan hears from a Fuentes fan at the conference.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Vance",
+          "word": "supporters",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
-          "exZh": "JD·万斯在Turning Point USA的2026年AmericaFest演讲中遭到与会者喝倒彩",
+          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "heckled",
+          "word": "right",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
-          "exZh": "JD·万斯在Turning Point USA的2026年AmericaFest演讲中遭到与会者喝倒彩",
+          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "attendees",
+          "word": "streamer",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
-          "exZh": "JD·万斯在Turning Point USA的2026年AmericaFest演讲中遭到与会者喝倒彩",
+          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "during",
+          "word": "Nick",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
-          "exZh": "JD·万斯在Turning Point USA的2026年AmericaFest演讲中遭到与会者喝倒彩",
+          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -463,82 +423,97 @@
       ]
     },
     {
-      "id": "video-ynejeXPWK6U",
-      "title": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
-      "titleZh": "据报道，五角大楼计划对古巴采取行动，特朗普暗示要颠覆该国政权",
+      "id": "video-lrU1UTzMEy4",
+      "title": "Israel: Netanyahu rallies right-wing anti-government protests",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "minutes": 5,
-      "summary": "High-level military planning is underway for a potential US operation in Cuba, according to three current US officials and one former official familiar with the discussions, but the goals and timing of such an operation remain unclear.\n\nThe discussions about a potential mission there are being kept extremely close hold, all four of the sources said, but the planning has so far leaned heavily on the use of special operations forces, they noted. That could change, though, depending on how objectives evolve.\nAsked for comment, a Pentagon official said, “Due to operations security, we do not speculate on hypothetical situations or future operations.”\n\n0:00 What Trump said about regime change\n0:51 CNN senior political reporter Aaron Blake’s analysis\n4:42 Invasion or persuasion? CNN’s Michael Smerconish offers his commentary\n9:08 Smerconish speaks with Rep. Nicole Malliotakis (R-NY) on what the US should do in Cuba\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Cuba #News",
+      "summary": "Barely 10 days after losing power, Benjamin Netanyahu has taken his fight against the government that replaced him to the streets. Police were deployed in force across Tel Aviv Saturday night as large crowds gathered at a right-wing rally against Prime Minister Gadi Eisenkot’s new government. The rally came after a week of protests that repeatedly turned violent, with attacks on Arab citizens, police officers and journalists. The new government denounced Netanyahu after the Saturday protests, which saw 45 “rioters” arrested and 43 police officers injured.\n\nNetanyahu first condemned the violence on Thursday, saying it “must stop immediately.” On Friday, in a video urging supporters to turn out on Saturday, he asked “not to act violently” and said he would join them. He made the same promise before previous rallies, but never delivered, sending video messages from afar, citing security concerns. On Saturday, in another video message, he said protests will continue until “we bring down the fraud government,” describing it as a “danger for our very existence.”\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Israel #Protest #News",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ynejeXPWK6U",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ynejeXPWK6U",
-      "articleUrl": "https://www.youtube.com/watch?v=ynejeXPWK6U",
+      "videoUrl": "https://www.youtube.com/watch?v=lrU1UTzMEy4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/lrU1UTzMEy4",
+      "articleUrl": "https://www.youtube.com/watch?v=lrU1UTzMEy4",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "High-level military planning is underway for a potential US operation in Cuba, according to three current US officials and one former official familiar with the discussions, but the goals and timing of such an operation remain unclear.\n\nThe discussions about a potential mission there are being kept extremely close hold, all four of the sources said, but the planning has so far leaned heavily on the use of special operations forces, they noted.\n\nThat could change, though, depending on how objectives evolve.\n\nAsked for comment, a Pentagon official said, “Due to operations security, we do not speculate on hypothetical situations or future operations.”",
-      "readingTextZh": "据三名现任美国官员和一名熟悉相关讨论的前任官员透露，美国正在进行针对古巴的潜在行动的高级别军事规划，但此类行动的目标和时机仍不明确。\n\n所有四位消息人士均表示，关于在那里可能执行的任务的讨论都极为保密，但他们指出，迄今为止的规划工作主要侧重于使用特种作战部队。\n\n不过，这可能会发生变化，具体取决于目标的变化情况。\n\n当被要求置评时，一位五角大楼官员表示：“出于行动安全的考虑，我们不对假设情况或未来行动进行猜测。”",
+      "readingText": "Barely 10 days after losing power, Benjamin Netanyahu has taken his fight against the government that replaced him to the streets.\n\nPolice were deployed in force across Tel Aviv Saturday night as large crowds gathered at a right-wing rally against Prime Minister Gadi Eisenkot’s new government.\n\nThe rally came after a week of protests that repeatedly turned violent, with attacks on Arab citizens, police officers and journalists.\n\nThe new government denounced Netanyahu after the Saturday protests, which saw 45 “rioters” arrested and 43 police officers injured.\n\nNetanyahu first condemned the violence on Thursday, saying it “must stop immediately.” On Friday, in a video urging supporters to turn out on Saturday, he asked “not to act violently” and said he would join them.\n\nHe made the same promise before previous rallies, but never delivered, sending video messages from afar, citing security concerns.\n\nOn Saturday, in another video message, he said protests will continue until “we bring down the fraud government,” describing it as a “danger for our very existence.”\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "High-level military planning is underway for a potential US operation in Cuba, according to three current US officials and one former official familiar with the discussions, but the goals and timing of such an operation remain unclear.",
-          "zh": "据三名现任美国官员和一名熟悉相关讨论的前任官员透露，美国正在进行针对古巴的潜在行动的高级别军事规划，但此类行动的目标和时机仍不明确。",
+          "en": "Barely 10 days after losing power, Benjamin Netanyahu has taken his fight against the government that replaced him to the streets.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The discussions about a potential mission there are being kept extremely close hold, all four of the sources said, but the planning has so far leaned heavily on the use of special operations forces, they noted.",
-          "zh": "所有四位消息人士均表示，关于在那里可能执行的任务的讨论都极为保密，但他们指出，迄今为止的规划工作主要侧重于使用特种作战部队。",
+          "en": "Police were deployed in force across Tel Aviv Saturday night as large crowds gathered at a right-wing rally against Prime Minister Gadi Eisenkot’s new government.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "That could change, though, depending on how objectives evolve.",
-          "zh": "不过，这可能会发生变化，具体取决于目标的变化情况。",
+          "en": "The rally came after a week of protests that repeatedly turned violent, with attacks on Arab citizens, police officers and journalists.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Asked for comment, a Pentagon official said, “Due to operations security, we do not speculate on hypothetical situations or future operations.”",
-          "zh": "当被要求置评时，一位五角大楼官员表示：“出于行动安全的考虑，我们不对假设情况或未来行动进行猜测。”",
+          "en": "The new government denounced Netanyahu after the Saturday protests, which saw 45 “rioters” arrested and 43 police officers injured.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Netanyahu first condemned the violence on Thursday, saying it “must stop immediately.” On Friday, in a video urging supporters to turn out on Saturday, he asked “not to act violently” and said he would join them.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "He made the same promise before previous rallies, but never delivered, sending video messages from afar, citing security concerns.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "On Saturday, in another video message, he said protests will continue until “we bring down the fraud government,” describing it as a “danger for our very existence.”\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Trump",
+          "word": "Israel",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
-          "exZh": "据报道，五角大楼计划对古巴采取行动，特朗普暗示要颠覆该国政权",
+          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "teases",
+          "word": "Netanyahu",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
-          "exZh": "据报道，五角大楼计划对古巴采取行动，特朗普暗示要颠覆该国政权",
+          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "regime",
+          "word": "rallies",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
-          "exZh": "据报道，五角大楼计划对古巴采取行动，特朗普暗示要颠覆该国政权",
+          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "change",
+          "word": "right",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump teases regime change as Pentagon reportedly plans Cuba operation",
-          "exZh": "据报道，五角大楼计划对古巴采取行动，特朗普暗示要颠覆该国政权",
+          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -554,72 +529,72 @@
       ]
     },
     {
-      "id": "video-pvhUZx3D_gQ",
-      "title": "How do young conservatives feel about Vance for president?",
-      "titleZh": "年轻的保守派人士对万斯竞选总统有何看法？",
+      "id": "video-G0k9lkQNR6E",
+      "title": "The hidden G20 summit taking place without Trump | Fareed’s Take",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "minutes": 5,
-      "summary": "As Vice President JD Vance considers a 2028 presidential run, young conservatives at Turning Point USA’s AmericaFest share what they think of him as a potential candidate. Some are excited to see him lead the party, while others question whether he can separate himself from the Trump administration.",
+      "summary": "President Trump made the G20 summit meeting in Florida this week all about his long-standing preoccupation: himself. CNN’s Fareed Zakaria notes that “world leaders got to see a 15-foot gold statue of Trump” and entered “a replica of the Oval Office.” Zakaria goes on to say that behind the scenes, most world leaders “were actually taking part in another summit — a set of meetings designed to wean their nations away from an excessive dependence on the United States.”\n\nAlso, Fareed talks with former Secretary of State Antony Blinken about the summits and the state of American foreign policy.\n\n0:00 How the G20 summit revealed what Trump’s passionate about: Trump\n2:11 Canada and India’s strategic moves away from the US\n4:32 America has achieved almost nothing in foreign policy this year\n5:29 Fareed talks with former Secretary of State Blinken about the G20 summits\n7:22 Former Secretary of State Blinken on Putin & Ukraine\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #ForeignPolicy #News",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=pvhUZx3D_gQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/pvhUZx3D_gQ",
-      "articleUrl": "https://www.youtube.com/watch?v=pvhUZx3D_gQ",
+      "videoUrl": "https://www.youtube.com/watch?v=G0k9lkQNR6E",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/G0k9lkQNR6E",
+      "articleUrl": "https://www.youtube.com/watch?v=G0k9lkQNR6E",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "As Vice President JD Vance considers a 2028 presidential run, young conservatives at Turning Point USA’s AmericaFest share what they think of him as a potential candidate.\n\nSome are excited to see him lead the party, while others question whether he can separate himself from the Trump administration.",
-      "readingTextZh": "随着副总统JD·万斯考虑竞选2028年总统，Turning Point USA的AmericaFest活动上的年轻保守派人士分享了他们对这位潜在候选人的看法。\n\n一些人很高兴看到他领导该党，而另一些人则质疑他能否与特朗普政府划清界限。",
+      "readingText": "President Trump made the G20 summit meeting in Florida this week all about his long-standing preoccupation: himself.\n\nCNN’s Fareed Zakaria notes that “world leaders got to see a 15-foot gold statue of Trump” and entered “a replica of the Oval Office.” Zakaria goes on to say that behind the scenes, most world leaders “were actually taking part in another summit — a set of meetings designed to wean their nations away from an excessive dependence on the United States.”\n\nAlso, Fareed talks with former Secretary of State Antony Blinken about the summits and the state of American foreign policy.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "As Vice President JD Vance considers a 2028 presidential run, young conservatives at Turning Point USA’s AmericaFest share what they think of him as a potential candidate.",
-          "zh": "随着副总统JD·万斯考虑竞选2028年总统，Turning Point USA的AmericaFest活动上的年轻保守派人士分享了他们对这位潜在候选人的看法。",
+          "en": "President Trump made the G20 summit meeting in Florida this week all about his long-standing preoccupation: himself.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Some are excited to see him lead the party, while others question whether he can separate himself from the Trump administration.",
-          "zh": "一些人很高兴看到他领导该党，而另一些人则质疑他能否与特朗普政府划清界限。",
+          "en": "CNN’s Fareed Zakaria notes that “world leaders got to see a 15-foot gold statue of Trump” and entered “a replica of the Oval Office.” Zakaria goes on to say that behind the scenes, most world leaders “were actually taking part in another summit — a set of meetings designed to wean their nations away from an excessive dependence on the United States.”\n\nAlso, Fareed talks with former Secretary of State Antony Blinken about the summits and the state of American foreign policy.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "young",
+          "word": "hidden",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How do young conservatives feel about Vance for president?",
-          "exZh": "年轻的保守派人士对万斯竞选总统有何看法？",
+          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "conservatives",
+          "word": "summit",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How do young conservatives feel about Vance for president?",
-          "exZh": "年轻的保守派人士对万斯竞选总统有何看法？",
+          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "feel",
+          "word": "taking",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How do young conservatives feel about Vance for president?",
-          "exZh": "年轻的保守派人士对万斯竞选总统有何看法？",
+          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Vance",
+          "word": "place",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How do young conservatives feel about Vance for president?",
-          "exZh": "年轻的保守派人士对万斯竞选总统有何看法？",
+          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -635,67 +610,72 @@
       ]
     },
     {
-      "id": "video-uLyjKnEjJRI",
-      "title": "Lightning round: Speaker Johnson’s exit interview",
-      "titleZh": "闪电问答：约翰逊议长的离任访谈",
-      "level": "A2",
+      "id": "video-zRu1uYR5D8Q",
+      "title": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "minutes": 5,
-      "summary": "CNN’s Jake Tapper sits down with outgoing House Speaker Mike Johnson for a lightning round of questions about his day-to-day over the course of his tenure as Speaker.",
+      "summary": "The premiere of “Dune: Part Three” in China, along with several advance screenings, was scrapped ahead of the film’s general release at the end of the month, with little information provided by cinemas or distributors as to why. Fans on Chinese social media are now speculating whether the cancellations could be connected to sensitive remarks made by the film’s costume designer. \n\n“Dune: Part Three” is distributed by Warner Bros., which, like CNN, is owned by Skydance.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=uLyjKnEjJRI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/uLyjKnEjJRI",
-      "articleUrl": "https://www.youtube.com/watch?v=uLyjKnEjJRI",
+      "videoUrl": "https://www.youtube.com/watch?v=zRu1uYR5D8Q",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/zRu1uYR5D8Q",
+      "articleUrl": "https://www.youtube.com/watch?v=zRu1uYR5D8Q",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN’s Jake Tapper sits down with outgoing House Speaker Mike Johnson for a lightning round of questions about his day-to-day over the course of his tenure as Speaker.",
-      "readingTextZh": "CNN的杰克·塔珀与即将卸任的众议院议长迈克·约翰逊坐下来，就其担任议长期间的日常工作进行了一轮快速问答。",
+      "readingText": "The premiere of “Dune: Part Three” in China, along with several advance screenings, was scrapped ahead of the film’s general release at the end of the month, with little information provided by cinemas or distributors as to why.\n\nFans on Chinese social media are now speculating whether the cancellations could be connected to sensitive remarks made by the film’s costume designer. \n\n“Dune: Part Three” is distributed by Warner Bros., which, like CNN, is owned by Skydance.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "CNN’s Jake Tapper sits down with outgoing House Speaker Mike Johnson for a lightning round of questions about his day-to-day over the course of his tenure as Speaker.",
-          "zh": "CNN的杰克·塔珀与即将卸任的众议院议长迈克·约翰逊坐下来，就其担任议长期间的日常工作进行了一轮快速问答。",
+          "en": "The premiere of “Dune: Part Three” in China, along with several advance screenings, was scrapped ahead of the film’s general release at the end of the month, with little information provided by cinemas or distributors as to why.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Fans on Chinese social media are now speculating whether the cancellations could be connected to sensitive remarks made by the film’s costume designer. \n\n“Dune: Part Three” is distributed by Warner Bros., which, like CNN, is owned by Skydance.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Lightning",
+          "word": "Dune",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lightning round: Speaker Johnson’s exit interview",
-          "exZh": "闪电问答：约翰逊议长的离任访谈",
+          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "round",
+          "word": "Part",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lightning round: Speaker Johnson’s exit interview",
-          "exZh": "闪电问答：约翰逊议长的离任访谈",
+          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Speaker",
+          "word": "Three",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lightning round: Speaker Johnson’s exit interview",
-          "exZh": "闪电问答：约翰逊议长的离任访谈",
+          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Johnson",
+          "word": "screenings",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Lightning round: Speaker Johnson’s exit interview",
-          "exZh": "闪电问答：约翰逊议长的离任访谈",
+          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
