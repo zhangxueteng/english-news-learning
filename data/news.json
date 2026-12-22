@@ -1,13 +1,245 @@
 {
-  "updated_at": "2026-12-21T01:14:50.717907+00:00",
+  "updated_at": "2026-12-22T03:19:55.162142+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-MQAk1cqpGTQ",
-      "title": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-4bToPScwQqY",
+      "title": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+      "titleZh": "卫生官员称，以色列对加沙的空袭造成至少7人死亡 | BBC新闻",
+      "level": "B2",
+      "category": "HEALTH",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-22",
+      "minutes": 5,
+      "summary": "Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say.\n \nThe strikes came a day after Israel's new Prime Minister Gadi Eisenkot held talks with senior members of the US-led Board of Peace in Jerusalem to discuss President Donald Trump's stalled plan for ending the Gaza war.\n \nEisenkot will meet Trump in the US for the first time on Tuesday, 22 December.\n \nIsraeli forces have continued their strikes against what they say are Hamas operatives and infrastructure since Eisenkot took office 11 days ago. The attacks have killed at least 53 people, according to Gaza's Hamas-run health ministry.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=4bToPScwQqY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/4bToPScwQqY",
+      "articleUrl": "https://www.youtube.com/watch?v=4bToPScwQqY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say.\n\nThe strikes came a day after Israel's new Prime Minister Gadi Eisenkot held talks with senior members of the US-led Board of Peace in Jerusalem to discuss President Donald Trump's stalled plan for ending the Gaza war.\n\nEisenkot will meet Trump in the US for the first time on Tuesday, 22 December.\n\nIsraeli forces have continued their strikes against what they say are Hamas operatives and infrastructure since Eisenkot took office 11 days ago.\n\nThe attacks have killed at least 53 people, according to Gaza's Hamas-run health ministry.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "急救人员和卫生官员表示，以色列对加沙的空袭已造成至少七名巴勒斯坦人死亡。\n\n此次空袭发生在以色列新任总理加迪·艾森科特（Gadi Eisenkot）与美国主导的耶路撒冷和平委员会高级成员举行会谈的次日，双方讨论了唐纳德·特朗普总统结束加沙战争的停滞计划。\n\n艾森科特将于12月22日星期二首次在美国与特朗普会面。\n\n自艾森科特11天前上任以来，以色列军队一直在继续打击他们所称的哈马斯武装人员和基础设施。\n\n据加沙地带由哈马斯掌控的卫生部称，这些袭击已造成至少53人死亡。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say.",
+          "zh": "急救人员和卫生官员表示，以色列对加沙的空袭已造成至少七名巴勒斯坦人死亡。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The strikes came a day after Israel's new Prime Minister Gadi Eisenkot held talks with senior members of the US-led Board of Peace in Jerusalem to discuss President Donald Trump's stalled plan for ending the Gaza war.",
+          "zh": "此次空袭发生在以色列新任总理加迪·艾森科特（Gadi Eisenkot）与美国主导的耶路撒冷和平委员会高级成员举行会谈的次日，双方讨论了唐纳德·特朗普总统结束加沙战争的停滞计划。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Eisenkot will meet Trump in the US for the first time on Tuesday, 22 December.",
+          "zh": "艾森科特将于12月22日星期二首次在美国与特朗普会面。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Israeli forces have continued their strikes against what they say are Hamas operatives and infrastructure since Eisenkot took office 11 days ago.",
+          "zh": "自艾森科特11天前上任以来，以色列军队一直在继续打击他们所称的哈马斯武装人员和基础设施。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The attacks have killed at least 53 people, according to Gaza's Hamas-run health ministry.",
+          "zh": "据加沙地带由哈马斯掌控的卫生部称，这些袭击已造成至少53人死亡。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Israeli",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+          "exZh": "卫生官员称，以色列对加沙的空袭造成至少7人死亡 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "strikes",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+          "exZh": "卫生官员称，以色列对加沙的空袭造成至少7人死亡 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Gaza",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+          "exZh": "卫生官员称，以色列对加沙的空袭造成至少7人死亡 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "kill",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Israeli strikes in Gaza kill at least seven, health officials say | BBC News",
+          "exZh": "卫生官员称，以色列对加沙的空袭造成至少7人死亡 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-QF-bapgcNQM",
+      "title": "Drug drones - the smugglers' deadly new tactic fuelling a heroin epidemic | BBC News",
+      "titleZh": "毒品无人机——走私者助长海洛因泛滥的新型致命手段 | BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-21",
+      "minutes": 5,
+      "summary": "Drones used to smuggle heroin from South Asia are fuelling a deadly drug crisis, with growing quantities of the opiate reaching communities and families losing their children to overdoses.\n\nFigures obtained by the BBC from India's Border Security Force show that more than three times as much heroin was seized from drone drops in the northern Indian state of Punjab in the first 11 months of 2026 as in the whole of 2025.  India's Narcotics Control Bureau figures show that interceptions of drug-carrying drones rose tenfold between 2022 and 2025.\n\nDrones have largely replaced traditional cross-border smuggling methods. Despite the deployment of anti-drone technology along the border, security personnel on the ground acknowledge that they are intercepting only a fraction of the drugs being smuggled into India.\n\nPunjab has faced a drug addiction crisis for decades. A 2022 study found that one in six people in the state used substances. While more recent figures are unavailable, the surge in heroin supplies is deepening a crisis that is devastating a generation of men and affecting growing numbers of women.\n\nThe most widely used drug in the affected communities is heroin mixed with other chemicals. Injecting it is cheaper than inhaling it but carries a greater risk of fatal overdose.\n\nPunjab's health minister says longstanding links between politicians, police and drug smugglers have fuelled the crisis, but that his government is cracking down. He says the government has also decriminalised drug use in an effort to tackle addiction, with a big increase in admissions to drug treatment centres.\n\nClive Myrie presents BBC News at Ten reporting by Yogita Limaye in Punjab. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=QF-bapgcNQM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/QF-bapgcNQM",
+      "articleUrl": "https://www.youtube.com/watch?v=QF-bapgcNQM",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Drones used to smuggle heroin from South Asia are fuelling a deadly drug crisis, with growing quantities of the opiate reaching communities and families losing their children to overdoses.\n\nFigures obtained by the BBC from India's Border Security Force show that more than three times as much heroin was seized from drone drops in the northern Indian state of Punjab in the first 11 months of 2026 as in the whole of 2025.\n\nIndia's Narcotics Control Bureau figures show that interceptions of drug-carrying drones rose tenfold between 2022 and 2025.\n\nDrones have largely replaced traditional cross-border smuggling methods.\n\nDespite the deployment of anti-drone technology along the border, security personnel on the ground acknowledge that they are intercepting only a fraction of the drugs being smuggled into India.\n\nPunjab has faced a drug addiction crisis for decades.\n\nA 2022 study found that one in six people in the state used substances.\n\nWhile more recent figures are unavailable, the surge in heroin supplies is deepening a crisis that is devastating a generation of men and affecting growing numbers of women.\n\nThe most widely used drug in the affected communities is heroin mixed with other chemicals.\n\nInjecting it is cheaper than inhaling it but carries a greater risk of fatal overdose.\n\nPunjab's health minister says longstanding links between politicians, police and drug smugglers have fuelled the crisis, but that his government is cracking down.\n\nHe says the government has also decriminalised drug use in an effort to tackle addiction, with a big increase in admissions to drug treatment centres.",
+      "readingTextZh": "用于从南亚走私海洛因的无人机正在助长一场致命的毒品危机，越来越多的鸦片类药物进入社区，许多家庭因吸毒过量而失去子女。\n\nBBC从印度边防安全部队获得的数据显示，2026年前11个月，印度北部旁遮普邦从无人机空投中缉获的海洛因数量是2025年全年的三倍多。\n\n印度麻醉品管制局的数据显示，2022年至2025年间，截获的运毒无人机数量增加了十倍。\n\n无人机已在很大程度上取代了传统的跨境走私方式。\n\n尽管在边境部署了反无人机技术，但地面安保人员承认，他们拦截的只是走私到印度的毒品的一小部分。\n\n旁遮普邦数十年来一直面临毒品成瘾危机。\n\n2022年的一项研究发现，该州有六分之一的人使用过毒品。\n\n虽然尚无最新数据，但海洛因供应量的激增正在加剧一场危机，这场危机正在摧毁一代男性，并影响着越来越多的女性。\n\n在受影响的社区中，使用最广泛的毒品是掺有其他化学物质的海洛因。\n\n注射比吸入便宜，但致命性过量的风险更大。\n\n旁遮普邦卫生部长表示，政界人士、警方和毒品走私者之间长期存在的联系加剧了这场危机，但他的政府正在严厉打击。\n\n他说，政府还对吸毒行为实行非刑罪化，以期解决吸毒成瘾问题，导致戒毒中心收治人数大幅增加。",
+      "sentences": [
+        {
+          "en": "Drones used to smuggle heroin from South Asia are fuelling a deadly drug crisis, with growing quantities of the opiate reaching communities and families losing their children to overdoses.",
+          "zh": "用于从南亚走私海洛因的无人机正在助长一场致命的毒品危机，越来越多的鸦片类药物进入社区，许多家庭因吸毒过量而失去子女。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Figures obtained by the BBC from India's Border Security Force show that more than three times as much heroin was seized from drone drops in the northern Indian state of Punjab in the first 11 months of 2026 as in the whole of 2025.",
+          "zh": "BBC从印度边防安全部队获得的数据显示，2026年前11个月，印度北部旁遮普邦从无人机空投中缉获的海洛因数量是2025年全年的三倍多。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "India's Narcotics Control Bureau figures show that interceptions of drug-carrying drones rose tenfold between 2022 and 2025.",
+          "zh": "印度麻醉品管制局的数据显示，2022年至2025年间，截获的运毒无人机数量增加了十倍。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Drones have largely replaced traditional cross-border smuggling methods.",
+          "zh": "无人机已在很大程度上取代了传统的跨境走私方式。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Despite the deployment of anti-drone technology along the border, security personnel on the ground acknowledge that they are intercepting only a fraction of the drugs being smuggled into India.",
+          "zh": "尽管在边境部署了反无人机技术，但地面安保人员承认，他们拦截的只是走私到印度的毒品的一小部分。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Punjab has faced a drug addiction crisis for decades.",
+          "zh": "旁遮普邦数十年来一直面临毒品成瘾危机。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "A 2022 study found that one in six people in the state used substances.",
+          "zh": "2022年的一项研究发现，该州有六分之一的人使用过毒品。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "While more recent figures are unavailable, the surge in heroin supplies is deepening a crisis that is devastating a generation of men and affecting growing numbers of women.",
+          "zh": "虽然尚无最新数据，但海洛因供应量的激增正在加剧一场危机，这场危机正在摧毁一代男性，并影响着越来越多的女性。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The most widely used drug in the affected communities is heroin mixed with other chemicals.",
+          "zh": "在受影响的社区中，使用最广泛的毒品是掺有其他化学物质的海洛因。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Injecting it is cheaper than inhaling it but carries a greater risk of fatal overdose.",
+          "zh": "注射比吸入便宜，但致命性过量的风险更大。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Punjab's health minister says longstanding links between politicians, police and drug smugglers have fuelled the crisis, but that his government is cracking down.",
+          "zh": "旁遮普邦卫生部长表示，政界人士、警方和毒品走私者之间长期存在的联系加剧了这场危机，但他的政府正在严厉打击。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "He says the government has also decriminalised drug use in an effort to tackle addiction, with a big increase in admissions to drug treatment centres.",
+          "zh": "他说，政府还对吸毒行为实行非刑罪化，以期解决吸毒成瘾问题，导致戒毒中心收治人数大幅增加。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Drug",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Drug drones - the smugglers' deadly new tactic fuelling a heroin epidemic | BBC News",
+          "exZh": "毒品无人机——走私者助长海洛因泛滥的新型致命手段 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "drones",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Drug drones - the smugglers' deadly new tactic fuelling a heroin epidemic | BBC News",
+          "exZh": "毒品无人机——走私者助长海洛因泛滥的新型致命手段 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "smugglers'",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Drug drones - the smugglers' deadly new tactic fuelling a heroin epidemic | BBC News",
+          "exZh": "毒品无人机——走私者助长海洛因泛滥的新型致命手段 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "deadly",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Drug drones - the smugglers' deadly new tactic fuelling a heroin epidemic | BBC News",
+          "exZh": "毒品无人机——走私者助长海洛因泛滥的新型致命手段 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-jlL_1Ply2RY",
+      "title": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+      "titleZh": "SpaceX在星际飞船火箭发射后成功回收助推器。#BBC新闻",
       "level": "B1",
-      "category": "SCIENCE",
+      "category": "TECHNOLOGY",
       "source": "BBC News · Official Video",
       "date": "2026-12-21",
       "minutes": 5,
@@ -15,55 +247,55 @@
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=MQAk1cqpGTQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/MQAk1cqpGTQ",
-      "articleUrl": "https://www.youtube.com/watch?v=MQAk1cqpGTQ",
+      "videoUrl": "https://www.youtube.com/watch?v=jlL_1Ply2RY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/jlL_1Ply2RY",
+      "articleUrl": "https://www.youtube.com/watch?v=jlL_1Ply2RY",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
+      "readingText": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+      "readingTextZh": "SpaceX在星舰火箭发射后成功回收助推器。#BBC新闻",
       "sentences": [
         {
-          "en": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+          "zh": "SpaceX在星舰火箭发射后成功回收助推器。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Tomasz",
+          "word": "SpaceX",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+          "exZh": "SpaceX在星际飞船火箭发射后成功回收助推器。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Schafernaker",
+          "word": "successfully",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+          "exZh": "SpaceX在星际飞船火箭发射后成功回收助推器。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "presents",
+          "word": "catches",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+          "exZh": "SpaceX在星际飞船火箭发射后成功回收助推器。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "final",
+          "word": "booster",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews",
+          "exZh": "SpaceX在星际飞船火箭发射后成功回收助推器。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -79,335 +311,67 @@
       ]
     },
     {
-      "id": "video-EACITtxkvlw",
-      "title": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
+      "id": "video-vd1jm6I6Ij0",
+      "title": "Winter storm threatens holiday travel in US. #BBCNews",
+      "titleZh": "冬季风暴威胁美国假日出行。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-20",
-      "minutes": 5,
-      "summary": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.\n\nThe calls came as the New York Times reported that US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion.\n\nA Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=EACITtxkvlw",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/EACITtxkvlw",
-      "articleUrl": "https://www.youtube.com/watch?v=EACITtxkvlw",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.\n\nThe calls came as the New York Times reported that US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion.\n\nA Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Serbia is seeking international assistance with an investigation into a massive explosion at a factory near Belgrade that killed 16 people and injured more than 1,700 a week ago.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The calls came as the New York Times reported that US intelligence believes Russia's military intelligence agency, known as the GRU, was responsible for the explosion.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "A Russian spokeswoman said Moscow was outraged by suggestions of a \"Russian connection\" to the deadly blast.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Serbia",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "probes",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "factory",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "blast",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Serbia probes factory blast as NYT report says US suspects Russia | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-20",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/dVCgSQTxMfo",
-      "articleUrl": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Tens",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "thousands",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Hezbollah",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "supporters",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-v4YQIZmOedI",
-      "title": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-20",
-      "minutes": 5,
-      "summary": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.\n \nThe Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".\n \nConservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".\n \nAfter No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings”.\n \nSubscribe to our channel here: https://bbc.in/bbcnews\n \nFor the latest news download the BBC News app or visit BBC.com/news\n \n#KingCharles #AndyBurnham #UKPolitics #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=v4YQIZmOedI",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/v4YQIZmOedI",
-      "articleUrl": "https://www.youtube.com/watch?v=v4YQIZmOedI",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.\n\nThe Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".\n\nConservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".\n\nAfter No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings”.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The Times newspaper quoted an unnamed \"senior government source\" as saying on Saturday that people would not feel a \"huge amount of sympathy\" for an \"unelected monarch\" defending \"unelected peers\".",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Conservative Party leader Kemi Badenoch had called for a leak inquiry into the quotes, accusing the government of \"picking a fight with the Palace\".",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "After No 10 distanced itself from those comments, the Palace thanked Andy Burnham for his \"strong support over the issue of unauthorised briefings”.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Briefings",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "King",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Charles",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "House",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Briefings against King Charles over House of Lords plan must stop, says Downing Street | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-pyYNQnATepg",
-      "title": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
       "date": "2026-12-21",
       "minutes": 5,
-      "summary": "Many of those who jeered Vice President JD Vance at a young conservative conference this weekend were followers of the far-right White nationalist streamer Nick Fuentes. CNN’s Donie O’Sullivan hears from a Fuentes fan at the conference.",
+      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=pyYNQnATepg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/pyYNQnATepg",
-      "articleUrl": "https://www.youtube.com/watch?v=pyYNQnATepg",
+      "videoUrl": "https://www.youtube.com/watch?v=vd1jm6I6Ij0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/vd1jm6I6Ij0",
+      "articleUrl": "https://www.youtube.com/watch?v=vd1jm6I6Ij0",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Many of those who jeered Vice President JD Vance at a young conservative conference this weekend were followers of the far-right White nationalist streamer Nick Fuentes.\n\nCNN’s Donie O’Sullivan hears from a Fuentes fan at the conference.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Many of those who jeered Vice President JD Vance at a young conservative conference this weekend were followers of the far-right White nationalist streamer Nick Fuentes.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Donie O’Sullivan hears from a Fuentes fan at the conference.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "supporters",
+          "word": "Winter",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Winter storm threatens holiday travel in US. #BBCNews",
+          "exZh": "冬季风暴威胁美国假日出行。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "right",
+          "word": "storm",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Winter storm threatens holiday travel in US. #BBCNews",
+          "exZh": "冬季风暴威胁美国假日出行。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "streamer",
+          "word": "threatens",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Winter storm threatens holiday travel in US. #BBCNews",
+          "exZh": "冬季风暴威胁美国假日出行。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Nick",
+          "word": "holiday",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Winter storm threatens holiday travel in US. #BBCNews",
+          "exZh": "冬季风暴威胁美国假日出行。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -423,97 +387,72 @@
       ]
     },
     {
-      "id": "video-lrU1UTzMEy4",
-      "title": "Israel: Netanyahu rallies right-wing anti-government protests",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B1",
+      "id": "video-r4IyVrAu53w",
+      "title": "Trump org to buy Red Cross building at quarter of assessed value",
+      "titleZh": "特朗普组织以评估价值的四分之一收购红十字会大楼",
+      "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "minutes": 5,
-      "summary": "Barely 10 days after losing power, Benjamin Netanyahu has taken his fight against the government that replaced him to the streets. Police were deployed in force across Tel Aviv Saturday night as large crowds gathered at a right-wing rally against Prime Minister Gadi Eisenkot’s new government. The rally came after a week of protests that repeatedly turned violent, with attacks on Arab citizens, police officers and journalists. The new government denounced Netanyahu after the Saturday protests, which saw 45 “rioters” arrested and 43 police officers injured.\n\nNetanyahu first condemned the violence on Thursday, saying it “must stop immediately.” On Friday, in a video urging supporters to turn out on Saturday, he asked “not to act violently” and said he would join them. He made the same promise before previous rallies, but never delivered, sending video messages from afar, citing security concerns. On Saturday, in another video message, he said protests will continue until “we bring down the fraud government,” describing it as a “danger for our very existence.”\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Israel #Protest #News",
+      "summary": "The Trump administration has approved a deal for the General Services administration to sell the Red Cross's historic Washington headquarters—a three-building complex near the White House—to Donald Trump's library foundation. The legality of the deal is in question and the Red Cross says they were not consulted.\n\n0:00 Trump org gets approval from Trump admin to buy Red Cross headquarters\n0:42 The approved price is less than a quarter of its assessed value\n5:56 'Low handing fruit' for the Democrats\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Congress #News",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=lrU1UTzMEy4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/lrU1UTzMEy4",
-      "articleUrl": "https://www.youtube.com/watch?v=lrU1UTzMEy4",
+      "videoUrl": "https://www.youtube.com/watch?v=r4IyVrAu53w",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/r4IyVrAu53w",
+      "articleUrl": "https://www.youtube.com/watch?v=r4IyVrAu53w",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Barely 10 days after losing power, Benjamin Netanyahu has taken his fight against the government that replaced him to the streets.\n\nPolice were deployed in force across Tel Aviv Saturday night as large crowds gathered at a right-wing rally against Prime Minister Gadi Eisenkot’s new government.\n\nThe rally came after a week of protests that repeatedly turned violent, with attacks on Arab citizens, police officers and journalists.\n\nThe new government denounced Netanyahu after the Saturday protests, which saw 45 “rioters” arrested and 43 police officers injured.\n\nNetanyahu first condemned the violence on Thursday, saying it “must stop immediately.” On Friday, in a video urging supporters to turn out on Saturday, he asked “not to act violently” and said he would join them.\n\nHe made the same promise before previous rallies, but never delivered, sending video messages from afar, citing security concerns.\n\nOn Saturday, in another video message, he said protests will continue until “we bring down the fraud government,” describing it as a “danger for our very existence.”\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "The Trump administration has approved a deal for the General Services administration to sell the Red Cross's historic Washington headquarters—a three-building complex near the White House—to Donald Trump's library foundation.\n\nThe legality of the deal is in question and the Red Cross says they were not consulted.",
+      "readingTextZh": "特朗普政府已批准一项协议，允许美国总务管理局将红十字会位于华盛顿的历史悠久的总部——位于白宫附近的一个由三栋建筑组成的建筑群——出售给唐纳德·特朗普的图书馆基金会。\n\n该交易的合法性存在疑问，红十字会表示他们未被征求意见。",
       "sentences": [
         {
-          "en": "Barely 10 days after losing power, Benjamin Netanyahu has taken his fight against the government that replaced him to the streets.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "The Trump administration has approved a deal for the General Services administration to sell the Red Cross's historic Washington headquarters—a three-building complex near the White House—to Donald Trump's library foundation.",
+          "zh": "特朗普政府已批准一项协议，允许美国总务管理局将红十字会位于华盛顿的历史悠久的总部——位于白宫附近的一个由三栋建筑组成的建筑群——出售给唐纳德·特朗普的图书馆基金会。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Police were deployed in force across Tel Aviv Saturday night as large crowds gathered at a right-wing rally against Prime Minister Gadi Eisenkot’s new government.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The rally came after a week of protests that repeatedly turned violent, with attacks on Arab citizens, police officers and journalists.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The new government denounced Netanyahu after the Saturday protests, which saw 45 “rioters” arrested and 43 police officers injured.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Netanyahu first condemned the violence on Thursday, saying it “must stop immediately.” On Friday, in a video urging supporters to turn out on Saturday, he asked “not to act violently” and said he would join them.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "He made the same promise before previous rallies, but never delivered, sending video messages from afar, citing security concerns.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "On Saturday, in another video message, he said protests will continue until “we bring down the fraud government,” describing it as a “danger for our very existence.”\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "The legality of the deal is in question and the Red Cross says they were not consulted.",
+          "zh": "该交易的合法性存在疑问，红十字会表示他们未被征求意见。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Israel",
+          "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Trump org to buy Red Cross building at quarter of assessed value",
+          "exZh": "特朗普组织以评估价值的四分之一收购红十字会大楼",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Netanyahu",
+          "word": "Cross",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Trump org to buy Red Cross building at quarter of assessed value",
+          "exZh": "特朗普组织以评估价值的四分之一收购红十字会大楼",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "rallies",
+          "word": "building",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Trump org to buy Red Cross building at quarter of assessed value",
+          "exZh": "特朗普组织以评估价值的四分之一收购红十字会大楼",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "right",
+          "word": "quarter",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Israel: Netanyahu rallies right-wing anti-government protests",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Trump org to buy Red Cross building at quarter of assessed value",
+          "exZh": "特朗普组织以评估价值的四分之一收购红十字会大楼",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -529,72 +468,77 @@
       ]
     },
     {
-      "id": "video-G0k9lkQNR6E",
-      "title": "The hidden G20 summit taking place without Trump | Fareed’s Take",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B1",
+      "id": "video-4MTyT-osY3Y",
+      "title": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+      "titleZh": "《华盛顿邮报》：特朗普政府签署协议，将红十字会总部出售给总统图书馆基金会",
+      "level": "B2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "minutes": 5,
-      "summary": "President Trump made the G20 summit meeting in Florida this week all about his long-standing preoccupation: himself. CNN’s Fareed Zakaria notes that “world leaders got to see a 15-foot gold statue of Trump” and entered “a replica of the Oval Office.” Zakaria goes on to say that behind the scenes, most world leaders “were actually taking part in another summit — a set of meetings designed to wean their nations away from an excessive dependence on the United States.”\n\nAlso, Fareed talks with former Secretary of State Antony Blinken about the summits and the state of American foreign policy.\n\n0:00 How the G20 summit revealed what Trump’s passionate about: Trump\n2:11 Canada and India’s strategic moves away from the US\n4:32 America has achieved almost nothing in foreign policy this year\n5:29 Fareed talks with former Secretary of State Blinken about the G20 summits\n7:22 Former Secretary of State Blinken on Putin & Ukraine\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #ForeignPolicy #News",
+      "summary": "New reporting from The Washington Post, the president's library foundation has signed a deal to buy The Red Cross’ Washington, D.C. headquarters for $25 million. According to the report, the sales price is less than a quarter of the site’s assessed value. Plus, poetry, the \"birth\" of a daughter and a “wedding.\" Sounds lovely until you learn that all three were the creation of rouge AI agents, who didn’t follow what they were tasked to do.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=G0k9lkQNR6E",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/G0k9lkQNR6E",
-      "articleUrl": "https://www.youtube.com/watch?v=G0k9lkQNR6E",
+      "videoUrl": "https://www.youtube.com/watch?v=4MTyT-osY3Y",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/4MTyT-osY3Y",
+      "articleUrl": "https://www.youtube.com/watch?v=4MTyT-osY3Y",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Trump made the G20 summit meeting in Florida this week all about his long-standing preoccupation: himself.\n\nCNN’s Fareed Zakaria notes that “world leaders got to see a 15-foot gold statue of Trump” and entered “a replica of the Oval Office.” Zakaria goes on to say that behind the scenes, most world leaders “were actually taking part in another summit — a set of meetings designed to wean their nations away from an excessive dependence on the United States.”\n\nAlso, Fareed talks with former Secretary of State Antony Blinken about the summits and the state of American foreign policy.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "New reporting from The Washington Post, the president's library foundation has signed a deal to buy The Red Cross’ Washington, D.C. headquarters for $25 million.\n\nAccording to the report, the sales price is less than a quarter of the site’s assessed value.\n\nPlus, poetry, the \"birth\" of a daughter and a “wedding.\" Sounds lovely until you learn that all three were the creation of rouge AI agents, who didn’t follow what they were tasked to do.",
+      "readingTextZh": "据《华盛顿邮报》最新报道，总统图书馆基金会已签署协议，以2500万美元的价格收购红十字会在华盛顿特区的总部。\n\n据该报告称，售价不到该地块评估价值的四分之一。\n\n此外，还有诗歌、女儿的“诞生”和一场“婚礼”。听起来很美好，直到你得知这三件事都是不听话的“淘气”人工智能代理的杰作。",
       "sentences": [
         {
-          "en": "President Trump made the G20 summit meeting in Florida this week all about his long-standing preoccupation: himself.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "New reporting from The Washington Post, the president's library foundation has signed a deal to buy The Red Cross’ Washington, D.C. headquarters for $25 million.",
+          "zh": "据《华盛顿邮报》最新报道，总统图书馆基金会已签署协议，以2500万美元的价格收购红十字会在华盛顿特区的总部。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Fareed Zakaria notes that “world leaders got to see a 15-foot gold statue of Trump” and entered “a replica of the Oval Office.” Zakaria goes on to say that behind the scenes, most world leaders “were actually taking part in another summit — a set of meetings designed to wean their nations away from an excessive dependence on the United States.”\n\nAlso, Fareed talks with former Secretary of State Antony Blinken about the summits and the state of American foreign policy.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "According to the report, the sales price is less than a quarter of the site’s assessed value.",
+          "zh": "据该报告称，售价不到该地块评估价值的四分之一。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Plus, poetry, the \"birth\" of a daughter and a “wedding.\" Sounds lovely until you learn that all three were the creation of rouge AI agents, who didn’t follow what they were tasked to do.",
+          "zh": "此外，还有诗歌、女儿的“诞生”和一场“婚礼”。听起来很美好，直到你得知这三件事都是不听话的“淘气”人工智能代理的杰作。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "hidden",
+          "word": "WAPO",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+          "exZh": "《华盛顿邮报》：特朗普政府签署协议，将红十字会总部出售给总统图书馆基金会",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "summit",
+          "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+          "exZh": "《华盛顿邮报》：特朗普政府签署协议，将红十字会总部出售给总统图书馆基金会",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "taking",
+          "word": "Admin",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+          "exZh": "《华盛顿邮报》：特朗普政府签署协议，将红十字会总部出售给总统图书馆基金会",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "place",
+          "word": "Signs",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The hidden G20 summit taking place without Trump | Fareed’s Take",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "WAPO: Trump Admin. Signs Deal to Sell Red Cross HQ to President's Library Foundation",
+          "exZh": "《华盛顿邮报》：特朗普政府签署协议，将红十字会总部出售给总统图书馆基金会",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -610,72 +554,148 @@
       ]
     },
     {
-      "id": "video-zRu1uYR5D8Q",
-      "title": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-v1u2M-U6724",
+      "title": "Cuba vows ‘hell on Earth,’ Trump gaslights & more | CNN Primetime Roundup",
+      "titleZh": "古巴誓言“人间炼狱”，特朗普的“煤气灯效应”等 | CNN黄金时段新闻综述",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "minutes": 5,
-      "summary": "The premiere of “Dune: Part Three” in China, along with several advance screenings, was scrapped ahead of the film’s general release at the end of the month, with little information provided by cinemas or distributors as to why. Fans on Chinese social media are now speculating whether the cancellations could be connected to sensitive remarks made by the film’s costume designer. \n\n“Dune: Part Three” is distributed by Warner Bros., which, like CNN, is owned by Skydance.",
+      "summary": "CNN’s primetime roundup for December 21, 2026\n\n0:00 Cuban president vows “hell on Earth for any invaders”\n9:30 Trump gaslights on Iran war, his popularity and MAGA unity\n20:15 House passes AI chip smuggling crackdown 331-0 amid Nvidia scandal\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #Cuba #Trump",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=zRu1uYR5D8Q",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/zRu1uYR5D8Q",
-      "articleUrl": "https://www.youtube.com/watch?v=zRu1uYR5D8Q",
+      "videoUrl": "https://www.youtube.com/watch?v=v1u2M-U6724",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/v1u2M-U6724",
+      "articleUrl": "https://www.youtube.com/watch?v=v1u2M-U6724",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The premiere of “Dune: Part Three” in China, along with several advance screenings, was scrapped ahead of the film’s general release at the end of the month, with little information provided by cinemas or distributors as to why.\n\nFans on Chinese social media are now speculating whether the cancellations could be connected to sensitive remarks made by the film’s costume designer. \n\n“Dune: Part Three” is distributed by Warner Bros., which, like CNN, is owned by Skydance.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "CNN’s primetime roundup for December 21, 2026",
+      "readingTextZh": "CNN 2026 年 12 月 21 日黄金时段新闻综述",
       "sentences": [
         {
-          "en": "The premiere of “Dune: Part Three” in China, along with several advance screenings, was scrapped ahead of the film’s general release at the end of the month, with little information provided by cinemas or distributors as to why.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Fans on Chinese social media are now speculating whether the cancellations could be connected to sensitive remarks made by the film’s costume designer. \n\n“Dune: Part Three” is distributed by Warner Bros., which, like CNN, is owned by Skydance.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "CNN’s primetime roundup for December 21, 2026",
+          "zh": "CNN 2026 年 12 月 21 日黄金时段新闻综述",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Dune",
+          "word": "Cuba",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Cuba vows ‘hell on Earth,’ Trump gaslights & more | CNN Primetime Roundup",
+          "exZh": "古巴誓言“人间炼狱”，特朗普的“煤气灯效应”等 | CNN黄金时段新闻综述",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Part",
+          "word": "vows",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Cuba vows ‘hell on Earth,’ Trump gaslights & more | CNN Primetime Roundup",
+          "exZh": "古巴誓言“人间炼狱”，特朗普的“煤气灯效应”等 | CNN黄金时段新闻综述",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Three",
+          "word": "hell",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Cuba vows ‘hell on Earth,’ Trump gaslights & more | CNN Primetime Roundup",
+          "exZh": "古巴誓言“人间炼狱”，特朗普的“煤气灯效应”等 | CNN黄金时段新闻综述",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "screenings",
+          "word": "Earth",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Cuba vows ‘hell on Earth,’ Trump gaslights & more | CNN Primetime Roundup",
+          "exZh": "古巴誓言“人间炼狱”，特朗普的“煤气灯效应”等 | CNN黄金时段新闻综述",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-6SO5sj2tyVY",
+      "title": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+      "titleZh": "埃隆·马斯克和SpaceX向特朗普的儿童基金账户捐赠股份",
+      "level": "B1",
+      "category": "TECHNOLOGY",
+      "source": "CNN · Official Video",
+      "date": "2026-12-22",
+      "minutes": 5,
+      "summary": "Millions of claimed Trump Accounts, the new federal savings and investment vehicle for children, now have SpaceX shares donated by Elon Musk and his company. CNN’s Kevin Liptak reports.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=6SO5sj2tyVY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/6SO5sj2tyVY",
+      "articleUrl": "https://www.youtube.com/watch?v=6SO5sj2tyVY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Millions of claimed Trump Accounts, the new federal savings and investment vehicle for children, now have SpaceX shares donated by Elon Musk and his company.\n\nCNN’s Kevin Liptak reports.",
+      "readingTextZh": "数百万个已开立的特朗普账户（面向儿童的全新联邦储蓄和投资工具）现已获得埃隆·马斯克及其公司捐赠的SpaceX股份。\n\nCNN的Kevin Liptak报道。",
+      "sentences": [
+        {
+          "en": "Millions of claimed Trump Accounts, the new federal savings and investment vehicle for children, now have SpaceX shares donated by Elon Musk and his company.",
+          "zh": "数百万个已开立的特朗普账户（面向儿童的全新联邦储蓄和投资工具）现已获得埃隆·马斯克及其公司捐赠的SpaceX股份。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Kevin Liptak reports.",
+          "zh": "CNN的Kevin Liptak报道。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Elon",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+          "exZh": "埃隆·马斯克和SpaceX向特朗普的儿童基金账户捐赠股份",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Musk",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+          "exZh": "埃隆·马斯克和SpaceX向特朗普的儿童基金账户捐赠股份",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "SpaceX",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+          "exZh": "埃隆·马斯克和SpaceX向特朗普的儿童基金账户捐赠股份",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "donate",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+          "exZh": "埃隆·马斯克和SpaceX向特朗普的儿童基金账户捐赠股份",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
