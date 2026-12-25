@@ -1,51 +1,198 @@
 {
-  "updated_at": "2026-12-23T02:17:22.495614+00:00",
+  "updated_at": "2026-12-25T02:32:17.124713+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-8Jlg24GBWPQ",
-      "title": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation | BBC News",
-      "titleZh": "特朗普确认将出售美国红十字会历史悠久的总部大楼给他的图书馆基金会 | BBC新闻",
-      "level": "C1",
+      "id": "video-7Q7Y4GY_Zn8",
+      "title": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+      "titleZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "minutes": 5,
-      "summary": "US President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.\n \nIn a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.\n \nThe General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.\n \nDemocrats have vowed to block the sale, calling it \"the classic definition of corrupt self-dealing\". \n \nThe GSA said it \"followed all applicable laws\".\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=8Jlg24GBWPQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/8Jlg24GBWPQ",
-      "articleUrl": "https://www.youtube.com/watch?v=8Jlg24GBWPQ",
+      "videoUrl": "https://www.youtube.com/watch?v=7Q7Y4GY_Zn8",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/7Q7Y4GY_Zn8",
+      "articleUrl": "https://www.youtube.com/watch?v=7Q7Y4GY_Zn8",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "US President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.\n\nIn a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.\n\nThe General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.\n\nDemocrats have vowed to block the sale, calling it \"the classic definition of corrupt self-dealing\".\n\nThe GSA said it \"followed all applicable laws\".\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "美国总统唐纳德·特朗普表示，他的政府已同意将位于华盛顿特区的美国红十字会历史悠久的总部大楼出售给特朗普总统图书馆基金会。\n\n总统周二发表声明称，此举的主要目的是扩建白宫，但该交易引发了法律和伦理问题。\n\n据英国广播公司的美国合作伙伴CBS新闻报道，美国总务管理局（GSA）计划以2500万美元（约合2000万英镑）的价格将该房产出售给特朗普基金会，这不到其评估价值的四分之一。\n\n民主党人誓言阻止这笔交易，称其为“腐败的自肥行为的经典定义”。\n\nGSA 表示其“遵守了所有适用法律”。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+      "readingTextZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
       "sentences": [
         {
-          "en": "US President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
-          "zh": "美国总统唐纳德·特朗普表示，他的政府已同意将位于华盛顿特区的美国红十字会历史悠久的总部大楼出售给特朗普总统图书馆基金会。",
+          "en": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+          "zh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Trump",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "answers",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "children's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "calls",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
+          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-WvUtffYd3cQ",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+      "titleZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-24",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=WvUtffYd3cQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/WvUtffYd3cQ",
+      "articleUrl": "https://www.youtube.com/watch?v=WvUtffYd3cQ",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+      "readingTextZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+          "zh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Kremlin",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "dismisses",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "calls",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "extend",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
+          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-39n5BNubF8k",
+      "title": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
+      "titleZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-24",
+      "minutes": 5,
+      "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect, offering millions of Ukrainians a brief respite from the fighting.\n\nPresident Zelensky and European leaders have called for the ceasefire to be extended to cover the entire festive period, but the Kremlin says there have been no discussions about an extension.\n\nThere are also concerns in Ukraine that Russia could use the pauses in the fighting to prepare for further attacks.\n\nMeanwhile, Elon Musk's SpaceX has admitted for the first time that it imposed restrictions on Ukraine's Starlink satellite internet service in October, which Kyiv says severely disrupted its ability to counter Russian attacks.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Ukraine #Russia #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=39n5BNubF8k",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/39n5BNubF8k",
+      "articleUrl": "https://www.youtube.com/watch?v=39n5BNubF8k",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect, offering millions of Ukrainians a brief respite from the fighting.\n\nPresident Zelensky and European leaders have called for the ceasefire to be extended to cover the entire festive period, but the Kremlin says there have been no discussions about an extension.\n\nThere are also concerns in Ukraine that Russia could use the pauses in the fighting to prepare for further attacks.\n\nMeanwhile, Elon Musk's SpaceX has admitted for the first time that it imposed restrictions on Ukraine's Starlink satellite internet service in October, which Kyiv says severely disrupted its ability to counter Russian attacks.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "俄罗斯与乌克兰之间的48小时圣诞停火已经生效，为数百万乌克兰人提供了短暂的喘息机会。\n\n泽连斯基总统和欧洲领导人呼吁将停火延长至整个节日期间，但克里姆林宫表示，双方尚未就延长停火进行讨论。\n\n乌克兰方面也担心俄罗斯可能会利用战斗间歇期来为进一步的进攻做准备。\n\n与此同时，埃隆·马斯克的SpaceX首次承认，该公司于10月对乌克兰的星链卫星互联网服务实施了限制，基辅方面表示，这严重削弱了乌克兰抵御俄罗斯袭击的能力。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect, offering millions of Ukrainians a brief respite from the fighting.",
+          "zh": "俄罗斯与乌克兰之间的48小时圣诞停火已经生效，为数百万乌克兰人提供了短暂的喘息机会。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "In a statement on Tuesday, the president said the main purpose was the expansion of the White House, but the deal has raised legal and ethical questions.",
-          "zh": "总统周二发表声明称，此举的主要目的是扩建白宫，但该交易引发了法律和伦理问题。",
+          "en": "President Zelensky and European leaders have called for the ceasefire to be extended to cover the entire festive period, but the Kremlin says there have been no discussions about an extension.",
+          "zh": "泽连斯基总统和欧洲领导人呼吁将停火延长至整个节日期间，但克里姆林宫表示，双方尚未就延长停火进行讨论。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "The General Services Administration (GSA) plans to sell the property to Trump's foundation for $25m (£20m), less than a quarter of its assessed value, according to the BBC's US partner CBS News.",
-          "zh": "据英国广播公司的美国合作伙伴CBS新闻报道，美国总务管理局（GSA）计划以2500万美元（约合2000万英镑）的价格将该房产出售给特朗普基金会，这不到其评估价值的四分之一。",
+          "en": "There are also concerns in Ukraine that Russia could use the pauses in the fighting to prepare for further attacks.",
+          "zh": "乌克兰方面也担心俄罗斯可能会利用战斗间歇期来为进一步的进攻做准备。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Democrats have vowed to block the sale, calling it \"the classic definition of corrupt self-dealing\".",
-          "zh": "民主党人誓言阻止这笔交易，称其为“腐败的自肥行为的经典定义”。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The GSA said it \"followed all applicable laws\".",
-          "zh": "GSA 表示其“遵守了所有适用法律”。",
+          "en": "Meanwhile, Elon Musk's SpaceX has admitted for the first time that it imposed restrictions on Ukraine's Starlink satellite internet service in October, which Kyiv says severely disrupted its ability to counter Russian attacks.",
+          "zh": "与此同时，埃隆·马斯克的SpaceX首次承认，该公司于10月对乌克兰的星链卫星互联网服务实施了限制，基辅方面表示，这严重削弱了乌克兰抵御俄罗斯袭击的能力。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -56,39 +203,39 @@
       ],
       "vocab": [
         {
-          "word": "Trump",
+          "word": "Ukraine",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation | BBC News",
-          "exZh": "特朗普确认将出售美国红十字会历史悠久的总部大楼给他的图书馆基金会 | BBC新闻",
+          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
+          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "confirms",
+          "word": "Christmas",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation | BBC News",
-          "exZh": "特朗普确认将出售美国红十字会历史悠久的总部大楼给他的图书馆基金会 | BBC新闻",
+          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
+          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "deal",
+          "word": "ceasefire",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation | BBC News",
-          "exZh": "特朗普确认将出售美国红十字会历史悠久的总部大楼给他的图书馆基金会 | BBC新闻",
+          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
+          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "sell",
+          "word": "begins",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation | BBC News",
-          "exZh": "特朗普确认将出售美国红十字会历史悠久的总部大楼给他的图书馆基金会 | BBC新闻",
+          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
+          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -104,67 +251,67 @@
       ]
     },
     {
-      "id": "video-dL-HoZ7sNow",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-      "titleZh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
-      "level": "C1",
+      "id": "video-M5v2hMnWCrk",
+      "title": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+      "titleZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+      "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=dL-HoZ7sNow",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/dL-HoZ7sNow",
-      "articleUrl": "https://www.youtube.com/watch?v=dL-HoZ7sNow",
+      "videoUrl": "https://www.youtube.com/watch?v=M5v2hMnWCrk",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/M5v2hMnWCrk",
+      "articleUrl": "https://www.youtube.com/watch?v=M5v2hMnWCrk",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-      "readingTextZh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
+      "readingText": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+      "readingTextZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
       "sentences": [
         {
-          "en": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-          "zh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
+          "en": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+          "zh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Trump",
+          "word": "Ukrainians",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-          "exZh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
+          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "confirms",
+          "word": "wish",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-          "exZh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
+          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "deal",
+          "word": "ceasefire",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-          "exZh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
+          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "sell",
+          "word": "Russia",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-          "exZh": "特朗普确认将白宫附近的历史建筑出售给其图书馆基金会的交易。#BBC新闻",
+          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
+          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -180,159 +327,58 @@
       ]
     },
     {
-      "id": "video-J0L6xs0vr2Y",
-      "title": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
-      "titleZh": "美国和中国是否会因人工智能芯片而重回贸易战？|全球新闻播客",
+      "id": "video-HCO7zCMEBqs",
+      "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
+      "titleZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
       "level": "C1",
-      "category": "BUSINESS",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-23",
-      "minutes": 5,
-      "summary": "The US Senate and House of Representatives have voted unanimously to approve new restrictions on the export of advanced AI chips - the latest step in the artificial intelligence race between Washington and Beijing. China has threatened to retaliate, stoking fears that the two superpowers could return to an all-out trade war. \n\nThis all comes in the wake of revelations about Nvidia founder Jensen Huang's affair with alleged Chinese spy Alice Huang, and accusations that her former company Megaspeed illegally funnelled Nvidia technology to China. Megaspeed denies any wrongdoing. Last week, senators questioned Commerce Secretary Howard Lutnick over the Trump administration's failure to prevent the smuggling of US chips. \n\nIn this video, we hear from a reporter in Washington about the new restrictions, ask an analyst in Beijing how China's leaders could respond, and look at the global consequences. \n\n00:00 Introduction\n01:43 New AI export restrictions \n02:40 What China has said \n03:17 How could Beijing retaliate over US chip laws? \n05:25 Global significance of the AI chip crackdown\n\nThe Global News Podcast brings you the best of the BBC’s news coverage and analysis from around the world. \n\nNew audio episodes of the Global News Podcast are published twice a day. You can listen here: https://link.mgln.ai/GNP-YT \n\nAnd you can find more of our YouTube episodes here: https://bbc.in/GlobalNewsPodcast \n\nIf you would like to get in touch, you can email us at globalpodcast@bbc.co.uk. \n\nSubscribe to our channel here: https://bbc.in/bbcnews \n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=J0L6xs0vr2Y",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/J0L6xs0vr2Y",
-      "articleUrl": "https://www.youtube.com/watch?v=J0L6xs0vr2Y",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The US Senate and House of Representatives have voted unanimously to approve new restrictions on the export of advanced AI chips - the latest step in the artificial intelligence race between Washington and Beijing.\n\nChina has threatened to retaliate, stoking fears that the two superpowers could return to an all-out trade war.\n\nThis all comes in the wake of revelations about Nvidia founder Jensen Huang's affair with alleged Chinese spy Alice Huang, and accusations that her former company Megaspeed illegally funnelled Nvidia technology to China.\n\nMegaspeed denies any wrongdoing.\n\nLast week, senators questioned Commerce Secretary Howard Lutnick over the Trump administration's failure to prevent the smuggling of US chips.\n\nIn this video, we hear from a reporter in Washington about the new restrictions, ask an analyst in Beijing how China's leaders could respond, and look at the global consequences.",
-      "readingTextZh": "美国参议院和众议院一致投票批准对先进人工智能芯片出口实施新限制，这是华盛顿与北京之间人工智能竞赛的最新举措。\n\n中国已威胁要采取报复措施，这加剧了人们对这两个超级大国可能重回全面贸易战的担忧。\n\n这一切都源于有关Nvidia创始人黄仁勋与涉嫌为中国间谍的Alice Huang有染的爆料，以及对其前公司Megaspeed非法将Nvidia技术输送到中国的指控。\n\nMegaspeed否认有任何不当行为。\n\n上周，参议员们就特朗普政府未能阻止美国芯片走私一事质询了商务部长霍华德·卢特尼克（Howard Lutnick）。\n\n在这段视频中，我们将听取华盛顿一位记者对新限制措施的报道，询问北京一位分析师中国领导人可能作出的回应，并了解其全球影响。",
-      "sentences": [
-        {
-          "en": "The US Senate and House of Representatives have voted unanimously to approve new restrictions on the export of advanced AI chips - the latest step in the artificial intelligence race between Washington and Beijing.",
-          "zh": "美国参议院和众议院一致投票批准对先进人工智能芯片出口实施新限制，这是华盛顿与北京之间人工智能竞赛的最新举措。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "China has threatened to retaliate, stoking fears that the two superpowers could return to an all-out trade war.",
-          "zh": "中国已威胁要采取报复措施，这加剧了人们对这两个超级大国可能重回全面贸易战的担忧。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "This all comes in the wake of revelations about Nvidia founder Jensen Huang's affair with alleged Chinese spy Alice Huang, and accusations that her former company Megaspeed illegally funnelled Nvidia technology to China.",
-          "zh": "这一切都源于有关Nvidia创始人黄仁勋与涉嫌为中国间谍的Alice Huang有染的爆料，以及对其前公司Megaspeed非法将Nvidia技术输送到中国的指控。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Megaspeed denies any wrongdoing.",
-          "zh": "Megaspeed否认有任何不当行为。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Last week, senators questioned Commerce Secretary Howard Lutnick over the Trump administration's failure to prevent the smuggling of US chips.",
-          "zh": "上周，参议员们就特朗普政府未能阻止美国芯片走私一事质询了商务部长霍华德·卢特尼克（Howard Lutnick）。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In this video, we hear from a reporter in Washington about the new restrictions, ask an analyst in Beijing how China's leaders could respond, and look at the global consequences.",
-          "zh": "在这段视频中，我们将听取华盛顿一位记者对新限制措施的报道，询问北京一位分析师中国领导人可能作出的回应，并了解其全球影响。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "China",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
-          "exZh": "美国和中国是否会因人工智能芯片而重回贸易战？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "headed",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
-          "exZh": "美国和中国是否会因人工智能芯片而重回贸易战？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "back",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
-          "exZh": "美国和中国是否会因人工智能芯片而重回贸易战？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "trade",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
-          "exZh": "美国和中国是否会因人工智能芯片而重回贸易战？|全球新闻播客",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-VI-ZDcS5Jbo",
-      "title": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-      "titleZh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
-      "level": "B1",
       "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-22",
+      "source": "CNN · Official Video",
+      "date": "2026-12-25",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "President Donald Trump dismissed a report from the New York Times earlier this week that Iranian-made drones examined by his intelligence agencies were powered by Nvidia chips, shrugging off concerns over how chips produced by a US manufacturer were obtained by a hostile regime.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=VI-ZDcS5Jbo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/VI-ZDcS5Jbo",
-      "articleUrl": "https://www.youtube.com/watch?v=VI-ZDcS5Jbo",
+      "videoUrl": "https://www.youtube.com/watch?v=HCO7zCMEBqs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/HCO7zCMEBqs",
+      "articleUrl": "https://www.youtube.com/watch?v=HCO7zCMEBqs",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-      "readingTextZh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
+      "readingText": "President Donald Trump dismissed a report from the New York Times earlier this week that Iranian-made drones examined by his intelligence agencies were powered by Nvidia chips, shrugging off concerns over how chips produced by a US manufacturer were obtained by a hostile regime.",
+      "readingTextZh": "本周早些时候，《纽约时报》报道称，美国情报机构检查的伊朗制造的无人机由Nvidia芯片提供动力，而唐纳德·特朗普总统对此不屑一顾，对美国制造商生产的芯片如何落入敌对政权之手的担忧置若罔闻。",
       "sentences": [
         {
-          "en": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-          "zh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
+          "en": "President Donald Trump dismissed a report from the New York Times earlier this week that Iranian-made drones examined by his intelligence agencies were powered by Nvidia chips, shrugging off concerns over how chips produced by a US manufacturer were obtained by a hostile regime.",
+          "zh": "本周早些时候，《纽约时报》报道称，美国情报机构检查的伊朗制造的无人机由Nvidia芯片提供动力，而唐纳德·特朗普总统对此不屑一顾，对美国制造商生产的芯片如何落入敌对政权之手的担忧置若罔闻。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Israeli",
+          "word": "very",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-          "exZh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
+          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
+          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Eisenkot",
+          "word": "good",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-          "exZh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
+          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
+          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "meets",
+          "word": "chips",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-          "exZh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
+          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
+          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -340,8 +386,8 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "New Israeli PM Eisenkot meets Trump for first time. #BBCNews",
-          "exZh": "以色列新任总理艾森科特首次与特朗普会晤。#BBC新闻",
+          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
+          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -357,72 +403,67 @@
       ]
     },
     {
-      "id": "video-_i5YX6txqiU",
-      "title": "Trump defends inside deal for bargain-priced Red Cross complex",
-      "titleZh": "特朗普为以低价购得红十字会大楼的内部交易辩护",
+      "id": "video-p-L9n56LtIc",
+      "title": "Listen to Trump’s phone calls with kids on Christmas Eve",
+      "titleZh": "聆听特朗普在平安夜与孩子们通话的内容",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "minutes": 5,
-      "summary": "President Donald Trump said Tuesday that the historic headquarters of the American Red Cross is being sold to his library’s foundation so it can serve as an extension of the White House complex.\n\nWhat’s not clear is why it would need to leave the government’s possession — and instead be owned by an organization led by Trump’s son — for that to happen.\n\n0:00 Scrutiny of Trump's attempted sale to himself increases\n2:39 The appraisal company now also facing calls for investigation\n4:17 The law that restricts the deal Trump is trying to make\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Congress #News",
+      "summary": "President Donald Trump spoke with children across the country on Christmas Eve, and he updated them on Santa’s whereabouts with some help from NORAD.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=_i5YX6txqiU",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/_i5YX6txqiU",
-      "articleUrl": "https://www.youtube.com/watch?v=_i5YX6txqiU",
+      "videoUrl": "https://www.youtube.com/watch?v=p-L9n56LtIc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/p-L9n56LtIc",
+      "articleUrl": "https://www.youtube.com/watch?v=p-L9n56LtIc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump said Tuesday that the historic headquarters of the American Red Cross is being sold to his library’s foundation so it can serve as an extension of the White House complex.\n\nWhat’s not clear is why it would need to leave the government’s possession — and instead be owned by an organization led by Trump’s son — for that to happen.",
-      "readingTextZh": "唐纳德·特朗普总统周二表示，美国红十字会的历史总部正被出售给他的图书馆基金会，以便作为白宫建筑群的延伸。\n\n尚不清楚的是，为什么它需要脱离政府的掌控——而是由特朗普之子领导的组织拥有——才能做到这一点。",
+      "readingText": "President Donald Trump spoke with children across the country on Christmas Eve, and he updated them on Santa’s whereabouts with some help from NORAD.",
+      "readingTextZh": "唐纳德·特朗普总统在圣诞前夜与全国各地的孩子们进行了交谈，并在北美防空司令部的帮助下，向他们介绍了圣诞老人的行踪。",
       "sentences": [
         {
-          "en": "President Donald Trump said Tuesday that the historic headquarters of the American Red Cross is being sold to his library’s foundation so it can serve as an extension of the White House complex.",
-          "zh": "唐纳德·特朗普总统周二表示，美国红十字会的历史总部正被出售给他的图书馆基金会，以便作为白宫建筑群的延伸。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "What’s not clear is why it would need to leave the government’s possession — and instead be owned by an organization led by Trump’s son — for that to happen.",
-          "zh": "尚不清楚的是，为什么它需要脱离政府的掌控——而是由特朗普之子领导的组织拥有——才能做到这一点。",
+          "en": "President Donald Trump spoke with children across the country on Christmas Eve, and he updated them on Santa’s whereabouts with some help from NORAD.",
+          "zh": "唐纳德·特朗普总统在圣诞前夜与全国各地的孩子们进行了交谈，并在北美防空司令部的帮助下，向他们介绍了圣诞老人的行踪。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
+          "word": "Listen",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
+          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
           "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump defends inside deal for bargain-priced Red Cross complex",
-          "exZh": "特朗普为以低价购得红十字会大楼的内部交易辩护",
+          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
+          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "defends",
+          "word": "phone",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump defends inside deal for bargain-priced Red Cross complex",
-          "exZh": "特朗普为以低价购得红十字会大楼的内部交易辩护",
+          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
+          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "inside",
+          "word": "calls",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump defends inside deal for bargain-priced Red Cross complex",
-          "exZh": "特朗普为以低价购得红十字会大楼的内部交易辩护",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "deal",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump defends inside deal for bargain-priced Red Cross complex",
-          "exZh": "特朗普为以低价购得红十字会大楼的内部交易辩护",
+          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
+          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -438,148 +479,72 @@
       ]
     },
     {
-      "id": "video-huDUK8E1fNo",
-      "title": "Trump says he’d support Israel in disarming Hamas under new Israeli PM",
-      "titleZh": "特朗普表示，他将支持以色列在新任以色列总理的领导下解除哈马斯的武装。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-23",
-      "minutes": 5,
-      "summary": "President Donald Trump on Tuesday said the disarmament of Hamas is “a real possibility,” indicating he would support an Israeli military campaign against the militant group if they do not disarm.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=huDUK8E1fNo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/huDUK8E1fNo",
-      "articleUrl": "https://www.youtube.com/watch?v=huDUK8E1fNo",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump on Tuesday said the disarmament of Hamas is “a real possibility,” indicating he would support an Israeli military campaign against the militant group if they do not disarm.",
-      "readingTextZh": "唐纳德·特朗普总统周二表示，哈马斯解除武装“确实有可能”，这意味着如果哈马斯不解除武装，他将支持以色列对该武装组织发动军事行动。",
-      "sentences": [
-        {
-          "en": "President Donald Trump on Tuesday said the disarmament of Hamas is “a real possibility,” indicating he would support an Israeli military campaign against the militant group if they do not disarm.",
-          "zh": "唐纳德·特朗普总统周二表示，哈马斯解除武装“确实有可能”，这意味着如果哈马斯不解除武装，他将支持以色列对该武装组织发动军事行动。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he’d support Israel in disarming Hamas under new Israeli PM",
-          "exZh": "特朗普表示，他将支持以色列在新任以色列总理的领导下解除哈马斯的武装。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "support",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he’d support Israel in disarming Hamas under new Israeli PM",
-          "exZh": "特朗普表示，他将支持以色列在新任以色列总理的领导下解除哈马斯的武装。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Israel",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he’d support Israel in disarming Hamas under new Israeli PM",
-          "exZh": "特朗普表示，他将支持以色列在新任以色列总理的领导下解除哈马斯的武装。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "disarming",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he’d support Israel in disarming Hamas under new Israeli PM",
-          "exZh": "特朗普表示，他将支持以色列在新任以色列总理的领导下解除哈马斯的武装。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-3zhf66kIDJs",
-      "title": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-      "titleZh": "特朗普在与以色列新总理会晤时吹捧与内塔尼亚胡的友谊",
+      "id": "video-2rb8wRGT4Fo",
+      "title": "The story behind Magic Johnson’s shopping sprees for families",
+      "titleZh": "关于魔术师约翰逊为家人疯狂购物的故事",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "minutes": 5,
-      "summary": "President Donald Trump said Tuesday that former Israeli Prime Minister Benjamin Netanyahu has “a lot of respect” for his successor, Gadi Eisenkot. Netanyahu has harshly attacked Eisenkot since he formed a government that replaced him, branding it a “national disaster.”",
+      "summary": "In Los Angeles, NBA legend Earvin “Magic” Johnson hosted 150 families from low-income neighborhoods for his annual holiday shopping spree. In an emotional interview, Johnson tells CNN’s Elex Michaelson that his parents’ generosity inspires him.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=3zhf66kIDJs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/3zhf66kIDJs",
-      "articleUrl": "https://www.youtube.com/watch?v=3zhf66kIDJs",
+      "videoUrl": "https://www.youtube.com/watch?v=2rb8wRGT4Fo",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/2rb8wRGT4Fo",
+      "articleUrl": "https://www.youtube.com/watch?v=2rb8wRGT4Fo",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump said Tuesday that former Israeli Prime Minister Benjamin Netanyahu has “a lot of respect” for his successor, Gadi Eisenkot.\n\nNetanyahu has harshly attacked Eisenkot since he formed a government that replaced him, branding it a “national disaster.”",
-      "readingTextZh": "唐纳德·特朗普总统周二表示，以色列前总理本雅明·内塔尼亚胡“非常尊重”他的继任者加迪·艾森科特。\n\n自艾森科特组建新政府取代内塔尼亚胡以来，内塔尼亚胡一直严厉抨击艾森科特，称其为“国家灾难”。",
+      "readingText": "In Los Angeles, NBA legend Earvin “Magic” Johnson hosted 150 families from low-income neighborhoods for his annual holiday shopping spree.\n\nIn an emotional interview, Johnson tells CNN’s Elex Michaelson that his parents’ generosity inspires him.",
+      "readingTextZh": "在洛杉矶，NBA传奇人物埃尔文·“魔术师”·约翰逊 (Earvin “Magic” Johnson) 邀请了来自低收入社区的150个家庭参加他每年一度的节日购物狂欢活动。\n\n在一次充满情感的采访中，约翰逊向CNN的Elex Michaelson表示，他父母的慷慨大方激励了他。",
       "sentences": [
         {
-          "en": "President Donald Trump said Tuesday that former Israeli Prime Minister Benjamin Netanyahu has “a lot of respect” for his successor, Gadi Eisenkot.",
-          "zh": "唐纳德·特朗普总统周二表示，以色列前总理本雅明·内塔尼亚胡“非常尊重”他的继任者加迪·艾森科特。",
+          "en": "In Los Angeles, NBA legend Earvin “Magic” Johnson hosted 150 families from low-income neighborhoods for his annual holiday shopping spree.",
+          "zh": "在洛杉矶，NBA传奇人物埃尔文·“魔术师”·约翰逊 (Earvin “Magic” Johnson) 邀请了来自低收入社区的150个家庭参加他每年一度的节日购物狂欢活动。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Netanyahu has harshly attacked Eisenkot since he formed a government that replaced him, branding it a “national disaster.”",
-          "zh": "自艾森科特组建新政府取代内塔尼亚胡以来，内塔尼亚胡一直严厉抨击艾森科特，称其为“国家灾难”。",
+          "en": "In an emotional interview, Johnson tells CNN’s Elex Michaelson that his parents’ generosity inspires him.",
+          "zh": "在一次充满情感的采访中，约翰逊向CNN的Elex Michaelson表示，他父母的慷慨大方激励了他。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Trump",
+          "word": "story",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-          "exZh": "特朗普在与以色列新总理会晤时吹捧与内塔尼亚胡的友谊",
+          "ex": "The story behind Magic Johnson’s shopping sprees for families",
+          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "touts",
+          "word": "behind",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-          "exZh": "特朗普在与以色列新总理会晤时吹捧与内塔尼亚胡的友谊",
+          "ex": "The story behind Magic Johnson’s shopping sprees for families",
+          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "friendship",
+          "word": "Magic",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-          "exZh": "特朗普在与以色列新总理会晤时吹捧与内塔尼亚胡的友谊",
+          "ex": "The story behind Magic Johnson’s shopping sprees for families",
+          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Netanyahu",
+          "word": "Johnson",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-          "exZh": "特朗普在与以色列新总理会晤时吹捧与内塔尼亚胡的友谊",
+          "ex": "The story behind Magic Johnson’s shopping sprees for families",
+          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -595,72 +560,67 @@
       ]
     },
     {
-      "id": "video-t5Gex-iScHY",
-      "title": "The most ‘despicable’ thing Trump has done? Panel debates ‘graveyard’ post",
-      "titleZh": "特朗普所做过的最“卑鄙”的事情是什么？专家组就“墓地”帖子展开辩论",
+      "id": "video-EWqTzS2yPQc",
+      "title": "First responders work to rescue driver from flooded car",
+      "titleZh": "急救人员努力将驾驶员从被淹的汽车中救出",
       "level": "B1",
-      "category": "WORLD",
+      "category": "SCIENCE",
       "source": "CNN · Official Video",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "minutes": 5,
-      "summary": "In the wake of historic losses for Republicans during the 2026 midterm elections, Trump makes a controversial post showing names of members of his own party on tombstones in “Trump’s graveyard.” Is Trump contributing to the demise of his own party? A CNN NewsNight panel debates.\n\n0:00 The conservatives on the panel won't defend Trump's 'graveyard' post\n1:27 His lack of shame 'got him to the presidency'\n4:24 Does Donald Trump care about his party anymore? \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Congress #News",
+      "summary": "A driver was rescued from a flooded roadway in Saddle River, New Jersey as the region continues to experience heavy rainfall.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=t5Gex-iScHY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/t5Gex-iScHY",
-      "articleUrl": "https://www.youtube.com/watch?v=t5Gex-iScHY",
+      "videoUrl": "https://www.youtube.com/watch?v=EWqTzS2yPQc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/EWqTzS2yPQc",
+      "articleUrl": "https://www.youtube.com/watch?v=EWqTzS2yPQc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "In the wake of historic losses for Republicans during the 2026 midterm elections, Trump makes a controversial post showing names of members of his own party on tombstones in “Trump’s graveyard.” Is Trump contributing to the demise of his own party?\n\nA CNN NewsNight panel debates.",
-      "readingTextZh": "在共和党于2026年中期选举中遭遇历史性失利后，特朗普发布了一条有争议的帖子，其中显示“特朗普墓地”的墓碑上刻有其所在党派成员的名字。特朗普是否正在助长自己所在政党的衰亡？\n\nCNN《晚间新闻》的嘉宾讨论。",
+      "readingText": "A driver was rescued from a flooded roadway in Saddle River, New Jersey as the region continues to experience heavy rainfall.",
+      "readingTextZh": "在新泽西州萨德尔河，一名司机从被洪水淹没的道路上获救，该地区持续遭遇强降雨。",
       "sentences": [
         {
-          "en": "In the wake of historic losses for Republicans during the 2026 midterm elections, Trump makes a controversial post showing names of members of his own party on tombstones in “Trump’s graveyard.” Is Trump contributing to the demise of his own party?",
-          "zh": "在共和党于2026年中期选举中遭遇历史性失利后，特朗普发布了一条有争议的帖子，其中显示“特朗普墓地”的墓碑上刻有其所在党派成员的名字。特朗普是否正在助长自己所在政党的衰亡？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "A CNN NewsNight panel debates.",
-          "zh": "CNN《晚间新闻》的嘉宾讨论。",
+          "en": "A driver was rescued from a flooded roadway in Saddle River, New Jersey as the region continues to experience heavy rainfall.",
+          "zh": "在新泽西州萨德尔河，一名司机从被洪水淹没的道路上获救，该地区持续遭遇强降雨。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "despicable",
+          "word": "First",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The most ‘despicable’ thing Trump has done? Panel debates ‘graveyard’ post",
-          "exZh": "特朗普所做过的最“卑鄙”的事情是什么？专家组就“墓地”帖子展开辩论",
+          "ex": "First responders work to rescue driver from flooded car",
+          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "thing",
+          "word": "responders",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The most ‘despicable’ thing Trump has done? Panel debates ‘graveyard’ post",
-          "exZh": "特朗普所做过的最“卑鄙”的事情是什么？专家组就“墓地”帖子展开辩论",
+          "ex": "First responders work to rescue driver from flooded car",
+          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Trump",
+          "word": "work",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The most ‘despicable’ thing Trump has done? Panel debates ‘graveyard’ post",
-          "exZh": "特朗普所做过的最“卑鄙”的事情是什么？专家组就“墓地”帖子展开辩论",
+          "ex": "First responders work to rescue driver from flooded car",
+          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "done",
+          "word": "rescue",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The most ‘despicable’ thing Trump has done? Panel debates ‘graveyard’ post",
-          "exZh": "特朗普所做过的最“卑鄙”的事情是什么？专家组就“墓地”帖子展开辩论",
+          "ex": "First responders work to rescue driver from flooded car",
+          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
