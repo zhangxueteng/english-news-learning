@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T02:32:17.124713+00:00",
+  "updated_at": "2026-12-26T02:19:24.621650+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-7Q7Y4GY_Zn8",
-      "title": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-      "titleZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+      "id": "video-nBgpxhNsJzk",
+      "title": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
@@ -15,55 +15,55 @@
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=7Q7Y4GY_Zn8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/7Q7Y4GY_Zn8",
-      "articleUrl": "https://www.youtube.com/watch?v=7Q7Y4GY_Zn8",
+      "videoUrl": "https://www.youtube.com/watch?v=nBgpxhNsJzk",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/nBgpxhNsJzk",
+      "articleUrl": "https://www.youtube.com/watch?v=nBgpxhNsJzk",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-      "readingTextZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+      "readingText": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-          "zh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "en": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Trump",
+          "word": "tell",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "ex": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "answers",
+          "word": "wrapping",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "ex": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "children's",
+          "word": "paper",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "ex": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "calls",
+          "word": "recyclable",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-          "exZh": "特朗普在平安夜接听孩子们关于圣诞老人的电话。#BBC新闻",
+          "ex": "How can you tell if your wrapping paper is recyclable? #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -79,136 +79,84 @@
       ]
     },
     {
-      "id": "video-WvUtffYd3cQ",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-      "titleZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
-      "level": "B1",
+      "id": "video-DhPvRqxozkM",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "C1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "Russia and Ukraine have said their Christmas ceasefire is holding despite accusing each other of violating the 48-hour truce.\n \nOn Friday, Russia said Ukraine has broken the ceasefire 3,210 times, while claiming its own troops had observed it fully. Ukraine alleged over 500 violations by Russia - but neither side has reported major strikes.\n \nThe ceasefire is due to end at 21:01 GMT on Friday. A total of three short truces - covering Christmas, the New Year and the Orthodox Christmas on 7 January - were brokered by the US earlier this month.\n \nOn Thursday Ukraine and its European allies called for a \"full and continuous ceasefire\" between the Christmases. Russia has resisted calls for an extension.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Ukraine #Russia #BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=WvUtffYd3cQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/WvUtffYd3cQ",
-      "articleUrl": "https://www.youtube.com/watch?v=WvUtffYd3cQ",
+      "videoUrl": "https://www.youtube.com/watch?v=DhPvRqxozkM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/DhPvRqxozkM",
+      "articleUrl": "https://www.youtube.com/watch?v=DhPvRqxozkM",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-      "readingTextZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
+      "readingText": "Russia and Ukraine have said their Christmas ceasefire is holding despite accusing each other of violating the 48-hour truce.\n\nOn Friday, Russia said Ukraine has broken the ceasefire 3,210 times, while claiming its own troops had observed it fully.\n\nUkraine alleged over 500 violations by Russia - but neither side has reported major strikes.\n\nThe ceasefire is due to end at 21:01 GMT on Friday.\n\nA total of three short truces - covering Christmas, the New Year and the Orthodox Christmas on 7 January - were brokered by the US earlier this month.\n\nOn Thursday Ukraine and its European allies called for a \"full and continuous ceasefire\" between the Christmases.\n\nRussia has resisted calls for an extension.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-          "zh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Kremlin",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "dismisses",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "calls",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "extend",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-          "exZh": "克里姆林宫驳回延长乌克兰48小时停火的呼吁。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-39n5BNubF8k",
-      "title": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
-      "titleZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-24",
-      "minutes": 5,
-      "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect, offering millions of Ukrainians a brief respite from the fighting.\n\nPresident Zelensky and European leaders have called for the ceasefire to be extended to cover the entire festive period, but the Kremlin says there have been no discussions about an extension.\n\nThere are also concerns in Ukraine that Russia could use the pauses in the fighting to prepare for further attacks.\n\nMeanwhile, Elon Musk's SpaceX has admitted for the first time that it imposed restrictions on Ukraine's Starlink satellite internet service in October, which Kyiv says severely disrupted its ability to counter Russian attacks.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Ukraine #Russia #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=39n5BNubF8k",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/39n5BNubF8k",
-      "articleUrl": "https://www.youtube.com/watch?v=39n5BNubF8k",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect, offering millions of Ukrainians a brief respite from the fighting.\n\nPresident Zelensky and European leaders have called for the ceasefire to be extended to cover the entire festive period, but the Kremlin says there have been no discussions about an extension.\n\nThere are also concerns in Ukraine that Russia could use the pauses in the fighting to prepare for further attacks.\n\nMeanwhile, Elon Musk's SpaceX has admitted for the first time that it imposed restrictions on Ukraine's Starlink satellite internet service in October, which Kyiv says severely disrupted its ability to counter Russian attacks.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "俄罗斯与乌克兰之间的48小时圣诞停火已经生效，为数百万乌克兰人提供了短暂的喘息机会。\n\n泽连斯基总统和欧洲领导人呼吁将停火延长至整个节日期间，但克里姆林宫表示，双方尚未就延长停火进行讨论。\n\n乌克兰方面也担心俄罗斯可能会利用战斗间歇期来为进一步的进攻做准备。\n\n与此同时，埃隆·马斯克的SpaceX首次承认，该公司于10月对乌克兰的星链卫星互联网服务实施了限制，基辅方面表示，这严重削弱了乌克兰抵御俄罗斯袭击的能力。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect, offering millions of Ukrainians a brief respite from the fighting.",
-          "zh": "俄罗斯与乌克兰之间的48小时圣诞停火已经生效，为数百万乌克兰人提供了短暂的喘息机会。",
+          "en": "Russia and Ukraine have said their Christmas ceasefire is holding despite accusing each other of violating the 48-hour truce.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "President Zelensky and European leaders have called for the ceasefire to be extended to cover the entire festive period, but the Kremlin says there have been no discussions about an extension.",
-          "zh": "泽连斯基总统和欧洲领导人呼吁将停火延长至整个节日期间，但克里姆林宫表示，双方尚未就延长停火进行讨论。",
+          "en": "On Friday, Russia said Ukraine has broken the ceasefire 3,210 times, while claiming its own troops had observed it fully.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "There are also concerns in Ukraine that Russia could use the pauses in the fighting to prepare for further attacks.",
-          "zh": "乌克兰方面也担心俄罗斯可能会利用战斗间歇期来为进一步的进攻做准备。",
+          "en": "Ukraine alleged over 500 violations by Russia - but neither side has reported major strikes.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Meanwhile, Elon Musk's SpaceX has admitted for the first time that it imposed restrictions on Ukraine's Starlink satellite internet service in October, which Kyiv says severely disrupted its ability to counter Russian attacks.",
-          "zh": "与此同时，埃隆·马斯克的SpaceX首次承认，该公司于10月对乌克兰的星链卫星互联网服务实施了限制，基辅方面表示，这严重削弱了乌克兰抵御俄罗斯袭击的能力。",
+          "en": "The ceasefire is due to end at 21:01 GMT on Friday.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "A total of three short truces - covering Christmas, the New Year and the Orthodox Christmas on 7 January - were brokered by the US earlier this month.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "On Thursday Ukraine and its European allies called for a \"full and continuous ceasefire\" between the Christmases.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Russia has resisted calls for an extension.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
           "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
+        {
+          "word": "Russia",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
         {
           "word": "Ukraine",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
-          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
+          "ex": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -216,26 +164,17 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
-          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
+          "ex": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "ceasefire",
+          "word": "truce",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
-          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "begins",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukraine Christmas ceasefire begins as calls grow for a longer truce | BBC News",
-          "exZh": "随着呼吁延长停火的声音日益高涨，乌克兰圣诞停火开始 | BBC新闻",
+          "ex": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it | BBC News",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -251,29 +190,338 @@
       ]
     },
     {
-      "id": "video-M5v2hMnWCrk",
-      "title": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-      "titleZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+      "id": "video-rDdtOd5ugkc",
+      "title": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=M5v2hMnWCrk",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/M5v2hMnWCrk",
-      "articleUrl": "https://www.youtube.com/watch?v=M5v2hMnWCrk",
+      "videoUrl": "https://www.youtube.com/watch?v=rDdtOd5ugkc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/rDdtOd5ugkc",
+      "articleUrl": "https://www.youtube.com/watch?v=rDdtOd5ugkc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-      "readingTextZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+      "readingText": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-          "zh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+          "en": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "does",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Christmas",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "dinner",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "make",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-dbmhHzPaHSI",
+      "title": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "TECHNOLOGY",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-25",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=dbmhHzPaHSI",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/dbmhHzPaHSI",
+      "articleUrl": "https://www.youtube.com/watch?v=dbmhHzPaHSI",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+      "readingTextZh": "该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "King",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Charles",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "delivers",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Christmas",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "King Charles III delivers Christmas message for 2026 #AI Technology #BBCNews",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-pqU-BFrQs5I",
+      "title": "See king tide waves smash past seawall in Pacifica, California",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-26",
+      "minutes": 5,
+      "summary": "Aerial footage captures king tide waves smash against a seawall in Pacifica, California on Christmas day.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=pqU-BFrQs5I",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/pqU-BFrQs5I",
+      "articleUrl": "https://www.youtube.com/watch?v=pqU-BFrQs5I",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Aerial footage captures king tide waves smash against a seawall in Pacifica, California on Christmas day.",
+      "readingTextZh": "该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Aerial footage captures king tide waves smash against a seawall in Pacifica, California on Christmas day.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "king",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "See king tide waves smash past seawall in Pacifica, California",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "tide",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "See king tide waves smash past seawall in Pacifica, California",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "waves",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "See king tide waves smash past seawall in Pacifica, California",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "smash",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "See king tide waves smash past seawall in Pacifica, California",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-aLIE_JB8nYY",
+      "title": "Heavy rain caused Hudson River to overflow in upstate New York",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-25",
+      "minutes": 5,
+      "summary": "Streets in Cold Spring, New York, flooded after heavy rainfall on Thursday.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=aLIE_JB8nYY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/aLIE_JB8nYY",
+      "articleUrl": "https://www.youtube.com/watch?v=aLIE_JB8nYY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Streets in Cold Spring, New York, flooded after heavy rainfall on Thursday.",
+      "readingTextZh": "该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Streets in Cold Spring, New York, flooded after heavy rainfall on Thursday.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Heavy",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Heavy rain caused Hudson River to overflow in upstate New York",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "rain",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Heavy rain caused Hudson River to overflow in upstate New York",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "caused",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Heavy rain caused Hudson River to overflow in upstate New York",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Hudson",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Heavy rain caused Hudson River to overflow in upstate New York",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Ypjcwm0M_Tw",
+      "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "level": "A2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-25",
+      "minutes": 5,
+      "summary": "Ukrainians celebrate Christmas in Kyiv during the first of three 48-hour ceasefires, agreed upon by Russia and Ukraine. The truce seemed to be holding, but both countries have accused the other of violations along the front line.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Ypjcwm0M_Tw",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ypjcwm0M_Tw",
+      "articleUrl": "https://www.youtube.com/watch?v=Ypjcwm0M_Tw",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Ukrainians celebrate Christmas in Kyiv during the first of three 48-hour ceasefires, agreed upon by Russia and Ukraine.\n\nThe truce seemed to be holding, but both countries have accused the other of violations along the front line.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "sentences": [
+        {
+          "en": "Ukrainians celebrate Christmas in Kyiv during the first of three 48-hour ceasefires, agreed upon by Russia and Ukraine.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The truce seemed to be holding, but both countries have accused the other of violations along the front line.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
@@ -283,35 +531,35 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+          "ex": "How Ukrainians celebrated Christmas during brief ceasefire",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "wish",
+          "word": "celebrated",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+          "ex": "How Ukrainians celebrated Christmas during brief ceasefire",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "ceasefire",
+          "word": "Christmas",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+          "ex": "How Ukrainians celebrated Christmas during brief ceasefire",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Russia",
+          "word": "during",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-          "exZh": "乌克兰人希望与俄罗斯的停火“能持续更久”。#乌克兰 #俄罗斯 #BBC新闻",
+          "ex": "How Ukrainians celebrated Christmas during brief ceasefire",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -327,300 +575,72 @@
       ]
     },
     {
-      "id": "video-HCO7zCMEBqs",
-      "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
-      "titleZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-25",
-      "minutes": 5,
-      "summary": "President Donald Trump dismissed a report from the New York Times earlier this week that Iranian-made drones examined by his intelligence agencies were powered by Nvidia chips, shrugging off concerns over how chips produced by a US manufacturer were obtained by a hostile regime.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=HCO7zCMEBqs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/HCO7zCMEBqs",
-      "articleUrl": "https://www.youtube.com/watch?v=HCO7zCMEBqs",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump dismissed a report from the New York Times earlier this week that Iranian-made drones examined by his intelligence agencies were powered by Nvidia chips, shrugging off concerns over how chips produced by a US manufacturer were obtained by a hostile regime.",
-      "readingTextZh": "本周早些时候，《纽约时报》报道称，美国情报机构检查的伊朗制造的无人机由Nvidia芯片提供动力，而唐纳德·特朗普总统对此不屑一顾，对美国制造商生产的芯片如何落入敌对政权之手的担忧置若罔闻。",
-      "sentences": [
-        {
-          "en": "President Donald Trump dismissed a report from the New York Times earlier this week that Iranian-made drones examined by his intelligence agencies were powered by Nvidia chips, shrugging off concerns over how chips produced by a US manufacturer were obtained by a hostile regime.",
-          "zh": "本周早些时候，《纽约时报》报道称，美国情报机构检查的伊朗制造的无人机由Nvidia芯片提供动力，而唐纳德·特朗普总统对此不屑一顾，对美国制造商生产的芯片如何落入敌对政权之手的担忧置若罔闻。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "very",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
-          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "good",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
-          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "chips",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
-          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
-          "exZh": "“不是什么好芯片”：特朗普回应有关英伟达芯片被用于伊朗无人机的报道",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-p-L9n56LtIc",
-      "title": "Listen to Trump’s phone calls with kids on Christmas Eve",
-      "titleZh": "聆听特朗普在平安夜与孩子们通话的内容",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-25",
-      "minutes": 5,
-      "summary": "President Donald Trump spoke with children across the country on Christmas Eve, and he updated them on Santa’s whereabouts with some help from NORAD.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=p-L9n56LtIc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/p-L9n56LtIc",
-      "articleUrl": "https://www.youtube.com/watch?v=p-L9n56LtIc",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump spoke with children across the country on Christmas Eve, and he updated them on Santa’s whereabouts with some help from NORAD.",
-      "readingTextZh": "唐纳德·特朗普总统在圣诞前夜与全国各地的孩子们进行了交谈，并在北美防空司令部的帮助下，向他们介绍了圣诞老人的行踪。",
-      "sentences": [
-        {
-          "en": "President Donald Trump spoke with children across the country on Christmas Eve, and he updated them on Santa’s whereabouts with some help from NORAD.",
-          "zh": "唐纳德·特朗普总统在圣诞前夜与全国各地的孩子们进行了交谈，并在北美防空司令部的帮助下，向他们介绍了圣诞老人的行踪。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Listen",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
-          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
-          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "phone",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
-          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "calls",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Listen to Trump’s phone calls with kids on Christmas Eve",
-          "exZh": "聆听特朗普在平安夜与孩子们通话的内容",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-2rb8wRGT4Fo",
-      "title": "The story behind Magic Johnson’s shopping sprees for families",
-      "titleZh": "关于魔术师约翰逊为家人疯狂购物的故事",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-25",
-      "minutes": 5,
-      "summary": "In Los Angeles, NBA legend Earvin “Magic” Johnson hosted 150 families from low-income neighborhoods for his annual holiday shopping spree. In an emotional interview, Johnson tells CNN’s Elex Michaelson that his parents’ generosity inspires him.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=2rb8wRGT4Fo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/2rb8wRGT4Fo",
-      "articleUrl": "https://www.youtube.com/watch?v=2rb8wRGT4Fo",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "In Los Angeles, NBA legend Earvin “Magic” Johnson hosted 150 families from low-income neighborhoods for his annual holiday shopping spree.\n\nIn an emotional interview, Johnson tells CNN’s Elex Michaelson that his parents’ generosity inspires him.",
-      "readingTextZh": "在洛杉矶，NBA传奇人物埃尔文·“魔术师”·约翰逊 (Earvin “Magic” Johnson) 邀请了来自低收入社区的150个家庭参加他每年一度的节日购物狂欢活动。\n\n在一次充满情感的采访中，约翰逊向CNN的Elex Michaelson表示，他父母的慷慨大方激励了他。",
-      "sentences": [
-        {
-          "en": "In Los Angeles, NBA legend Earvin “Magic” Johnson hosted 150 families from low-income neighborhoods for his annual holiday shopping spree.",
-          "zh": "在洛杉矶，NBA传奇人物埃尔文·“魔术师”·约翰逊 (Earvin “Magic” Johnson) 邀请了来自低收入社区的150个家庭参加他每年一度的节日购物狂欢活动。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In an emotional interview, Johnson tells CNN’s Elex Michaelson that his parents’ generosity inspires him.",
-          "zh": "在一次充满情感的采访中，约翰逊向CNN的Elex Michaelson表示，他父母的慷慨大方激励了他。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "story",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The story behind Magic Johnson’s shopping sprees for families",
-          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "behind",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The story behind Magic Johnson’s shopping sprees for families",
-          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Magic",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The story behind Magic Johnson’s shopping sprees for families",
-          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Johnson",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "The story behind Magic Johnson’s shopping sprees for families",
-          "exZh": "关于魔术师约翰逊为家人疯狂购物的故事",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-EWqTzS2yPQc",
-      "title": "First responders work to rescue driver from flooded car",
-      "titleZh": "急救人员努力将驾驶员从被淹的汽车中救出",
+      "id": "video-rTTs9tnyBlM",
+      "title": "Flooding, power outages and flight cancellations are disrupting holiday travel",
+      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
       "level": "B1",
       "category": "SCIENCE",
       "source": "CNN · Official Video",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "minutes": 5,
-      "summary": "A driver was rescued from a flooded roadway in Saddle River, New Jersey as the region continues to experience heavy rainfall.",
+      "summary": "A cross-country storm that buried the Seattle area in snow, unleashed a tornado in Texas and caused hundreds of crashes in Minnesota is now battering the Northeast and snarling Christmas plans nationwide. Here’s what to know and what to expect.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=EWqTzS2yPQc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/EWqTzS2yPQc",
-      "articleUrl": "https://www.youtube.com/watch?v=EWqTzS2yPQc",
+      "videoUrl": "https://www.youtube.com/watch?v=rTTs9tnyBlM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/rTTs9tnyBlM",
+      "articleUrl": "https://www.youtube.com/watch?v=rTTs9tnyBlM",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A driver was rescued from a flooded roadway in Saddle River, New Jersey as the region continues to experience heavy rainfall.",
-      "readingTextZh": "在新泽西州萨德尔河，一名司机从被洪水淹没的道路上获救，该地区持续遭遇强降雨。",
+      "readingText": "A cross-country storm that buried the Seattle area in snow, unleashed a tornado in Texas and caused hundreds of crashes in Minnesota is now battering the Northeast and snarling Christmas plans nationwide.\n\nHere’s what to know and what to expect.",
+      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
       "sentences": [
         {
-          "en": "A driver was rescued from a flooded roadway in Saddle River, New Jersey as the region continues to experience heavy rainfall.",
-          "zh": "在新泽西州萨德尔河，一名司机从被洪水淹没的道路上获救，该地区持续遭遇强降雨。",
+          "en": "A cross-country storm that buried the Seattle area in snow, unleashed a tornado in Texas and caused hundreds of crashes in Minnesota is now battering the Northeast and snarling Christmas plans nationwide.",
+          "zh": "该句中文翻译暂不可用。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Here’s what to know and what to expect.",
+          "zh": "该句中文翻译暂不可用。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "First",
+          "word": "Flooding",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "First responders work to rescue driver from flooded car",
-          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
+          "ex": "Flooding, power outages and flight cancellations are disrupting holiday travel",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "responders",
+          "word": "power",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "First responders work to rescue driver from flooded car",
-          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
+          "ex": "Flooding, power outages and flight cancellations are disrupting holiday travel",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "work",
+          "word": "outages",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "First responders work to rescue driver from flooded car",
-          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
+          "ex": "Flooding, power outages and flight cancellations are disrupting holiday travel",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "rescue",
+          "word": "flight",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "First responders work to rescue driver from flooded car",
-          "exZh": "急救人员努力将驾驶员从被淹的汽车中救出",
+          "ex": "Flooding, power outages and flight cancellations are disrupting holiday travel",
+          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
