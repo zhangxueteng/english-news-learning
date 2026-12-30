@@ -1,405 +1,31 @@
 {
-  "updated_at": "2026-12-28T02:07:47.431446+00:00",
+  "updated_at": "2026-12-30T02:41:11.440195+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-MszlN0vhs_I",
-      "title": "Why reindeer in Finland are getting 5G | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-FHKzQm4bhpc",
+      "title": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+      "titleZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-27",
-      "minutes": 5,
-      "summary": "For centuries, reindeer have been an important way of life in Lapland.\n \nWhile the animals live in local districts, for much of the year they are left to wander the wilderness, and they can be at risk from predators or becoming injured. \n \nTech Now's Adrienne Murray visits Finland's remote forests to see how high-tech tools are helping reindeer herders keep track of their animals.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Reindeer #Lapland #TechNow #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=MszlN0vhs_I",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/MszlN0vhs_I",
-      "articleUrl": "https://www.youtube.com/watch?v=MszlN0vhs_I",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "For centuries, reindeer have been an important way of life in Lapland.\n\nWhile the animals live in local districts, for much of the year they are left to wander the wilderness, and they can be at risk from predators or becoming injured.\n\nTech Now's Adrienne Murray visits Finland's remote forests to see how high-tech tools are helping reindeer herders keep track of their animals.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "For centuries, reindeer have been an important way of life in Lapland.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "While the animals live in local districts, for much of the year they are left to wander the wilderness, and they can be at risk from predators or becoming injured.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Tech Now's Adrienne Murray visits Finland's remote forests to see how high-tech tools are helping reindeer herders keep track of their animals.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "reindeer",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why reindeer in Finland are getting 5G | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Finland",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why reindeer in Finland are getting 5G | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "getting",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why reindeer in Finland are getting 5G | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "News",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why reindeer in Finland are getting 5G | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-cqp13fyfRfg",
-      "title": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-27",
-      "minutes": 5,
-      "summary": "Speculation is growing that US President Donald Trump's administration is considering taking military action to topple the communist government in Cuba.\n \nUS ambassador to the UN Mike Waltz said on Saturday the country was \"the most diplomatically isolated that it has ever been\".\n \nThe US military said it was conducting \"maritime and amphibious training events\" in the Caribbean, including near Guantanamo Bay. \n \nA US Navy warship was also spotted off the coast of Cuba this week filmed by a cruise ship passenger.\n \nCuban President Miguel Díaz-Canel said his country would not surrender in the face of \"the latent danger of aggression\".\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Cuba #US #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=cqp13fyfRfg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/cqp13fyfRfg",
-      "articleUrl": "https://www.youtube.com/watch?v=cqp13fyfRfg",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Speculation is growing that US President Donald Trump's administration is considering taking military action to topple the communist government in Cuba.\n\nUS ambassador to the UN Mike Waltz said on Saturday the country was \"the most diplomatically isolated that it has ever been\".\n\nThe US military said it was conducting \"maritime and amphibious training events\" in the Caribbean, including near Guantanamo Bay.\n\nA US Navy warship was also spotted off the coast of Cuba this week filmed by a cruise ship passenger.\n\nCuban President Miguel Díaz-Canel said his country would not surrender in the face of \"the latent danger of aggression\".\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Speculation is growing that US President Donald Trump's administration is considering taking military action to topple the communist government in Cuba.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "US ambassador to the UN Mike Waltz said on Saturday the country was \"the most diplomatically isolated that it has ever been\".",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The US military said it was conducting \"maritime and amphibious training events\" in the Caribbean, including near Guantanamo Bay.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "A US Navy warship was also spotted off the coast of Cuba this week filmed by a cruise ship passenger.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Cuban President Miguel Díaz-Canel said his country would not surrender in the face of \"the latent danger of aggression\".",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "stepped",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "pressure",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Cuba",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "happen",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-kJbjN67pDZg",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-27",
+      "date": "2026-12-29",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=kJbjN67pDZg",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/kJbjN67pDZg",
-      "articleUrl": "https://www.youtube.com/watch?v=kJbjN67pDZg",
+      "videoUrl": "https://www.youtube.com/watch?v=FHKzQm4bhpc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/FHKzQm4bhpc",
+      "articleUrl": "https://www.youtube.com/watch?v=FHKzQm4bhpc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-      "readingTextZh": "该句中文翻译暂不可用。",
+      "readingText": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+      "readingTextZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
       "sentences": [
         {
-          "en": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "least",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "elderly",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "people",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "killed",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "At least 14 elderly people killed in retirement home fire in Brazil. #Brazil #BBCNews",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-1VnqXZOD_tk",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return | BBC News",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "C1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-27",
-      "minutes": 5,
-      "summary": "The chief prosecutor of Bangladesh has said the ousted Prime Minister Sheikh Hasina faces immediate arrest if she returns from exile in India.\n\nSecurity across key highways and border areas in Bangladesh has been ramped up ahead of her planned return on Monday.\n\nThousands of her supporters have blocked major roads and the government has deployed army personnel and paramilitary forces amid the continuing unrest.\n\nSheikh Hasina, 79, was ousted following a student-led mass uprising in 2024. She was later sentenced to death in absentia over a deadly crackdown on protesters.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=1VnqXZOD_tk",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/1VnqXZOD_tk",
-      "articleUrl": "https://www.youtube.com/watch?v=1VnqXZOD_tk",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The chief prosecutor of Bangladesh has said the ousted Prime Minister Sheikh Hasina faces immediate arrest if she returns from exile in India.\n\nSecurity across key highways and border areas in Bangladesh has been ramped up ahead of her planned return on Monday.\n\nThousands of her supporters have blocked major roads and the government has deployed army personnel and paramilitary forces amid the continuing unrest.\n\nSheikh Hasina, 79, was ousted following a student-led mass uprising in 2024.\n\nShe was later sentenced to death in absentia over a deadly crackdown on protesters.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "The chief prosecutor of Bangladesh has said the ousted Prime Minister Sheikh Hasina faces immediate arrest if she returns from exile in India.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Security across key highways and border areas in Bangladesh has been ramped up ahead of her planned return on Monday.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Thousands of her supporters have blocked major roads and the government has deployed army personnel and paramilitary forces amid the continuing unrest.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Sheikh Hasina, 79, was ousted following a student-led mass uprising in 2024.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "She was later sentenced to death in absentia over a deadly crackdown on protesters.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Unrest",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "grows",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Bangladesh",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "border",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return | BBC News",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-1anhzMvgQaU",
-      "title": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-28",
-      "minutes": 5,
-      "summary": "Months of rising tension, now with US military activity near the island, leave many Cubans worried about chaos on top of sanctions and shortages. CNN’s Patrick Oppmann reports from Havana.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=1anhzMvgQaU",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/1anhzMvgQaU",
-      "articleUrl": "https://www.youtube.com/watch?v=1anhzMvgQaU",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Months of rising tension, now with US military activity near the island, leave many Cubans worried about chaos on top of sanctions and shortages.\n\nCNN’s Patrick Oppmann reports from Havana.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
-      "sentences": [
-        {
-          "en": "Months of rising tension, now with US military activity near the island, leave many Cubans worried about chaos on top of sanctions and shortages.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Patrick Oppmann reports from Havana.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+          "zh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
@@ -409,17 +35,99 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "uncertain",
+          "word": "Havana",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "share",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "mixed",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
+          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Jo3VxZcPNXE",
+      "title": "Our reporters in Cuba tell us what it's really like there | BBC News",
+      "titleZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-29",
+      "minutes": 5,
+      "summary": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility.\n \nThe two countries have long had a difficult history. But what is life like in Cuba, how have sanctions crippled the community - and what could the future hold?\n\nIn this video...\n\n00:00 Introduction\n00:44 Who is in charge?\n02:10 What is life like inside Cuba?\n03:00 Is there press freedom in Cuba?\n03:53 Cuban sanctions\n05:23 Reaction to strikes in Cuba\n07:39 How does the expat community's reaction differ?\n09:50 What do the strikes mean for the future of Cuba?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Jo3VxZcPNXE",
+      "articleUrl": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility.\n\nThe two countries have long had a difficult history.\n\nBut what is life like in Cuba, how have sanctions crippled the community - and what could the future hold?\n\nIn this video...",
+      "readingTextZh": "美国于周一上午袭击了一个古巴基地，声称该基地是“攻击无人机”设施。\n\n两国长期以来有着一段艰难的历史。\n\n但是，古巴的生活是什么样的？制裁是如何削弱社区的？未来又会怎样？\n\n在这个视频中",
+      "sentences": [
+        {
+          "en": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility.",
+          "zh": "美国于周一上午袭击了一个古巴基地，声称该基地是“攻击无人机”设施。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The two countries have long had a difficult history.",
+          "zh": "两国长期以来有着一段艰难的历史。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "But what is life like in Cuba, how have sanctions crippled the community - and what could the future hold?",
+          "zh": "但是，古巴的生活是什么样的？制裁是如何削弱社区的？未来又会怎样？",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "In this video...",
+          "zh": "在这个视频中",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reporters",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
+          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -427,17 +135,26 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
+          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "tensions",
+          "word": "tell",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
+          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "it's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
+          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -453,72 +170,67 @@
       ]
     },
     {
-      "id": "video-ChQZIJjg7s8",
-      "title": "College students trade full-time studying for ‘vibeschooling’",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
-      "level": "B1",
-      "category": "BUSINESS",
-      "source": "CNN · Official Video",
-      "date": "2026-12-27",
+      "id": "video-UIrJAxh9l0A",
+      "title": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+      "titleZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-29",
       "minutes": 5,
-      "summary": "In a nod to “vibe coding,” the latest Silicon Valley trend is students embracing “vibeschooling;” where they work full-time in tech while finishing their degrees from afar, raising questions about the true value of a traditional college experience. CNN’s Yahya Salem reports.",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ChQZIJjg7s8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ChQZIJjg7s8",
-      "articleUrl": "https://www.youtube.com/watch?v=ChQZIJjg7s8",
+      "videoUrl": "https://www.youtube.com/watch?v=UIrJAxh9l0A",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/UIrJAxh9l0A",
+      "articleUrl": "https://www.youtube.com/watch?v=UIrJAxh9l0A",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "In a nod to “vibe coding,” the latest Silicon Valley trend is students embracing “vibeschooling;” where they work full-time in tech while finishing their degrees from afar, raising questions about the true value of a traditional college experience.\n\nCNN’s Yahya Salem reports.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+      "readingTextZh": "熔岩喷泉从夏威夷基拉韦厄火山喷涌而出。#火山 #夏威夷 #BBC新闻",
       "sentences": [
         {
-          "en": "In a nod to “vibe coding,” the latest Silicon Valley trend is students embracing “vibeschooling;” where they work full-time in tech while finishing their degrees from afar, raising questions about the true value of a traditional college experience.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Yahya Salem reports.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+          "zh": "熔岩喷泉从夏威夷基拉韦厄火山喷涌而出。#火山 #夏威夷 #BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "College",
+          "word": "Fountain",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "College students trade full-time studying for ‘vibeschooling’",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "students",
+          "word": "lava",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "College students trade full-time studying for ‘vibeschooling’",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "trade",
+          "word": "pours",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "College students trade full-time studying for ‘vibeschooling’",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "full",
+          "word": "Hawaii",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "College students trade full-time studying for ‘vibeschooling’",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
+          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -534,72 +246,249 @@
       ]
     },
     {
-      "id": "video-IBwN0qUb0T4",
-      "title": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-JjQrgOQ0UsA",
+      "title": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
+      "titleZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-29",
+      "minutes": 5,
+      "summary": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win. \n \nThis is how seven minutes of 'calculated violence' changed the lives of everyone that was there.\n \nYou can watch more episodes of the Big Cases on BBC iPlayer. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#LiverpoolParade #LiverpoolFC #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=JjQrgOQ0UsA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/JjQrgOQ0UsA",
+      "articleUrl": "https://www.youtube.com/watch?v=JjQrgOQ0UsA",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win.\n\nThis is how seven minutes of 'calculated violence' changed the lives of everyone that was there.\n\nYou can watch more episodes of the Big Cases on BBC iPlayer.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "保罗·多伊尔（Paul Doyle）驾车冲入庆祝利物浦足球俱乐部夺得英超冠军的人群，造成130多人受伤。\n\n这就是“有预谋的暴力”的七分钟如何改变了在场每个人的生活。\n\n您可以在BBC iPlayer上观看更多《大案纪实》的剧集。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win.",
+          "zh": "保罗·多伊尔（Paul Doyle）驾车冲入庆祝利物浦足球俱乐部夺得英超冠军的人群，造成130多人受伤。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "This is how seven minutes of 'calculated violence' changed the lives of everyone that was there.",
+          "zh": "这就是“有预谋的暴力”的七分钟如何改变了在场每个人的生活。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "You can watch more episodes of the Big Cases on BBC iPlayer.",
+          "zh": "您可以在BBC iPlayer上观看更多《大案纪实》的剧集。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Liverpool's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
+          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "biggest",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
+          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "celebration",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
+          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "turn",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
+          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Z_x_KZl4pec",
+      "title": "Trump says he will ‘never apologize’ for using force to defend the US",
+      "titleZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-30",
+      "minutes": 5,
+      "summary": "President Donald Trump addressed the recent US strikes on Cuba during a roundtable at the Shield of the Americas group in Florida, comparing them to President John F. Kennedy's ill-fated Bay of Pigs attack on Cuba in 1961.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Z_x_KZl4pec",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Z_x_KZl4pec",
+      "articleUrl": "https://www.youtube.com/watch?v=Z_x_KZl4pec",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "President Donald Trump addressed the recent US strikes on Cuba during a roundtable at the Shield of the Americas group in Florida, comparing them to President John F.\n\nKennedy's ill-fated Bay of Pigs attack on Cuba in 1961.",
+      "readingTextZh": "唐纳德·特朗普总统在佛罗里达州“美洲之盾”组织的圆桌会议上谈到了美国最近对古巴的打击行动，并将这些行动与约翰·F·肯尼迪总统\n\n肯尼迪1961年对古巴发动的“猪湾”入侵行动以失败告终。",
+      "sentences": [
+        {
+          "en": "President Donald Trump addressed the recent US strikes on Cuba during a roundtable at the Shield of the Americas group in Florida, comparing them to President John F.",
+          "zh": "唐纳德·特朗普总统在佛罗里达州“美洲之盾”组织的圆桌会议上谈到了美国最近对古巴的打击行动，并将这些行动与约翰·F·肯尼迪总统",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Kennedy's ill-fated Bay of Pigs attack on Cuba in 1961.",
+          "zh": "肯尼迪1961年对古巴发动的“猪湾”入侵行动以失败告终。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Trump",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
+          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "never",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
+          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "apologize",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
+          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "using",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
+          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-15uLX8fxyfY",
+      "title": "Live: Trump hosts Shield of the Americas leaders",
+      "titleZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "minutes": 5,
-      "summary": "A third consecutive weekend of protests against Prime Minister Gadi Eisenkot’s government turned violent Saturday night, leaving dozens injured and prompting the prime minister to vow a “firm hand” against those responsible. CNN’s Tal Shalev reports.",
+      "summary": "President Trump hosts leaders of the Shield of the Americas at a summit meeting in Palm Beach, Florida. The meeting comes the day after the US strikes on Havana, Cuba on Monday.\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Americas #News",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=IBwN0qUb0T4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/IBwN0qUb0T4",
-      "articleUrl": "https://www.youtube.com/watch?v=IBwN0qUb0T4",
+      "videoUrl": "https://www.youtube.com/watch?v=15uLX8fxyfY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/15uLX8fxyfY",
+      "articleUrl": "https://www.youtube.com/watch?v=15uLX8fxyfY",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "A third consecutive weekend of protests against Prime Minister Gadi Eisenkot’s government turned violent Saturday night, leaving dozens injured and prompting the prime minister to vow a “firm hand” against those responsible.\n\nCNN’s Tal Shalev reports.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "President Trump hosts leaders of the Shield of the Americas at a summit meeting in Palm Beach, Florida.\n\nThe meeting comes the day after the US strikes on Havana, Cuba on Monday.\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+      "readingTextZh": "特朗普总统在佛罗里达州棕榈滩举行峰会，接待美洲盾牌组织的领导人。\n\n此次会议是在美国周一袭击古巴哈瓦那的次日举行的。\n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
       "sentences": [
         {
-          "en": "A third consecutive weekend of protests against Prime Minister Gadi Eisenkot’s government turned violent Saturday night, leaving dozens injured and prompting the prime minister to vow a “firm hand” against those responsible.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "President Trump hosts leaders of the Shield of the Americas at a summit meeting in Palm Beach, Florida.",
+          "zh": "特朗普总统在佛罗里达州棕榈滩举行峰会，接待美洲盾牌组织的领导人。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Tal Shalev reports.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "The meeting comes the day after the US strikes on Havana, Cuba on Monday.",
+          "zh": "此次会议是在美国周一袭击古巴哈瓦那的次日举行的。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Watch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
+          "zh": "通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Violent",
+          "word": "Live",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Live: Trump hosts Shield of the Americas leaders",
+          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "protests",
+          "word": "Trump",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Live: Trump hosts Shield of the Americas leaders",
+          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Aviv",
+          "word": "hosts",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Live: Trump hosts Shield of the Americas leaders",
+          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "prompt",
+          "word": "Shield",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Live: Trump hosts Shield of the Americas leaders",
+          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -615,92 +504,158 @@
       ]
     },
     {
-      "id": "video-PwEQuQYn0ZY",
-      "title": "Is it too late to slow down the AI race?",
-      "titleZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+      "id": "video-5EDGSATmKTw",
+      "title": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
+      "titleZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "minutes": 5,
-      "summary": "Predictions of superintelligence taking over humanity or AI agents going rogue are just some of the fears AI safety experts have when it comes to developing this technology.  Yet, the global race to become the world’s AI leader continues to charge forward. Many are asking if we should pull the plug on AI entirely, or at the very least slow it down. But can we slow down the AI race, and should we? CNN’s John Berman explains.\n\nIf you want to learn more about what AI is capable of and how it’s evolved already, stream The Whole Story with Anderson Cooper: “Artificial Intelligence: Past, Present and Future” now on the CNN app. https://cnn.it/4wCYFS2\n\n0:00 Can we slow down the AI race?\n1:01 Why tech leaders say they aren’t slowing down AI\n2:41 US vs China: a Prisoner’s Dilemma?\n3:51 Understanding AI: a bike race or a water ski\n4:58 Nuclear arms control as a guide for AI regulation\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #ai",
+      "summary": "Tattoo artists Lynx Higgins and Darcie Brock are giving free Fiona tattoos to zookeepers at the Cincinnati Zoo as they grieve the loss of the hippopotamus. Fiona, the widely loved and internationally famous hippo died in November at age 9 after ingesting a knit hat that accidentally landed in her habitat.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=PwEQuQYn0ZY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/PwEQuQYn0ZY",
-      "articleUrl": "https://www.youtube.com/watch?v=PwEQuQYn0ZY",
+      "videoUrl": "https://www.youtube.com/watch?v=5EDGSATmKTw",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/5EDGSATmKTw",
+      "articleUrl": "https://www.youtube.com/watch?v=5EDGSATmKTw",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Predictions of superintelligence taking over humanity or AI agents going rogue are just some of the fears AI safety experts have when it comes to developing this technology.\n\nYet, the global race to become the world’s AI leader continues to charge forward.\n\nMany are asking if we should pull the plug on AI entirely, or at the very least slow it down.\n\nBut can we slow down the AI race, and should we?\n\nCNN’s John Berman explains.\n\nIf you want to learn more about what AI is capable of and how it’s evolved already, stream The Whole Story with Anderson Cooper: “Artificial Intelligence: Past, Present and Future” now on the CNN app.",
-      "readingTextZh": "该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。\n\n该句中文翻译暂不可用。",
+      "readingText": "Tattoo artists Lynx Higgins and Darcie Brock are giving free Fiona tattoos to zookeepers at the Cincinnati Zoo as they grieve the loss of the hippopotamus.\n\nFiona, the widely loved and internationally famous hippo died in November at age 9 after ingesting a knit hat that accidentally landed in her habitat.",
+      "readingTextZh": "纹身师Lynx Higgins和Darcie Brock正在为辛辛那提动物园的饲养员免费纹Fiona的纹身，因为他们正为失去这只河马而悲痛不已。\n\n备受喜爱、享誉国际的河马菲奥娜（Fiona）于11月去世，享年9岁，死因是误食了掉进其栖息地的针织帽。",
       "sentences": [
         {
-          "en": "Predictions of superintelligence taking over humanity or AI agents going rogue are just some of the fears AI safety experts have when it comes to developing this technology.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Tattoo artists Lynx Higgins and Darcie Brock are giving free Fiona tattoos to zookeepers at the Cincinnati Zoo as they grieve the loss of the hippopotamus.",
+          "zh": "纹身师Lynx Higgins和Darcie Brock正在为辛辛那提动物园的饲养员免费纹Fiona的纹身，因为他们正为失去这只河马而悲痛不已。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "Yet, the global race to become the world’s AI leader continues to charge forward.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Many are asking if we should pull the plug on AI entirely, or at the very least slow it down.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "But can we slow down the AI race, and should we?",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s John Berman explains.",
-          "zh": "该句中文翻译暂不可用。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "If you want to learn more about what AI is capable of and how it’s evolved already, stream The Whole Story with Anderson Cooper: “Artificial Intelligence: Past, Present and Future” now on the CNN app.",
-          "zh": "该句中文翻译暂不可用。",
+          "en": "Fiona, the widely loved and internationally famous hippo died in November at age 9 after ingesting a knit hat that accidentally landed in her habitat.",
+          "zh": "备受喜爱、享誉国际的河马菲奥娜（Fiona）于11月去世，享年9岁，死因是误食了掉进其栖息地的针织帽。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "late",
+          "word": "Artists",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is it too late to slow down the AI race?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
+          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "slow",
+          "word": "help",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is it too late to slow down the AI race?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
+          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "down",
+          "word": "Cincinnati",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is it too late to slow down the AI race?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
+          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "race",
+          "word": "staff",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Is it too late to slow down the AI race?",
-          "exZh": "标题翻译暂不可用，请先听原声并查看视频说明。",
+          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
+          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-vMEvU5_uvmY",
+      "title": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
+      "titleZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-30",
+      "minutes": 5,
+      "summary": "President Trump posted an image on Truth Social Tuesday afternoon suggesting that the strikes on Cuba could help the economy similar to his actions in Venezuela and Iran.\n\nCNN’s Alayna Treene has the latest on the reactions within the Trump administration on the strikes. Later, Ana Navarro and Kate Bedingfield react to Trump’s post that the strikes on Cuba could be good for the economy.\n\n0:00 Trump did not have ‘red-hot letter’ of imminent Cuba threat\n0:55 Trump suggests strikes can help the economy\n2:00 What we’re hearing from the Trump admin on the strikes\n4:07 Ana Navarro reacts to the strikes\n6:01 Can the strikes actually help the economy?\n7:33 Trump’s unpopular moves after the midterms\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #cuba",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=vMEvU5_uvmY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/vMEvU5_uvmY",
+      "articleUrl": "https://www.youtube.com/watch?v=vMEvU5_uvmY",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "President Trump posted an image on Truth Social Tuesday afternoon suggesting that the strikes on Cuba could help the economy similar to his actions in Venezuela and Iran.\n\nCNN’s Alayna Treene has the latest on the reactions within the Trump administration on the strikes.\n\nLater, Ana Navarro and Kate Bedingfield react to Trump’s post that the strikes on Cuba could be good for the economy.",
+      "readingTextZh": "特朗普总统周二下午在Truth Social上发布了一张图片，暗示对古巴的打击可能有助于经济发展，类似于他在委内瑞拉和伊朗的行动。\n\nCNN的Alayna Treene带来了有关特朗普政府对此次空袭的反应的最新消息。\n\n随后，Ana Navarro和Kate Bedingfield对特朗普的帖子做出回应，该帖子称对古巴的打击可能对经济有利。",
+      "sentences": [
+        {
+          "en": "President Trump posted an image on Truth Social Tuesday afternoon suggesting that the strikes on Cuba could help the economy similar to his actions in Venezuela and Iran.",
+          "zh": "特朗普总统周二下午在Truth Social上发布了一张图片，暗示对古巴的打击可能有助于经济发展，类似于他在委内瑞拉和伊朗的行动。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Alayna Treene has the latest on the reactions within the Trump administration on the strikes.",
+          "zh": "CNN的Alayna Treene带来了有关特朗普政府对此次空袭的反应的最新消息。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Later, Ana Navarro and Kate Bedingfield react to Trump’s post that the strikes on Cuba could be good for the economy.",
+          "zh": "随后，Ana Navarro和Kate Bedingfield对特朗普的帖子做出回应，该帖子称对古巴的打击可能对经济有利。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Trump",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
+          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Cuba",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
+          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "strikes",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
+          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "bring",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
+          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
