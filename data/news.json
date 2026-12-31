@@ -1,399 +1,60 @@
 {
-  "updated_at": "2026-12-30T02:41:11.440195+00:00",
+  "updated_at": "2026-12-31T02:38:53.402289+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-FHKzQm4bhpc",
-      "title": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-      "titleZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
-      "level": "B1",
+      "id": "video-HCNr9YKWH_M",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+      "titleZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
+      "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "minutes": 5,
       "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=FHKzQm4bhpc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/FHKzQm4bhpc",
-      "articleUrl": "https://www.youtube.com/watch?v=FHKzQm4bhpc",
+      "videoUrl": "https://www.youtube.com/watch?v=HCNr9YKWH_M",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/HCNr9YKWH_M",
+      "articleUrl": "https://www.youtube.com/watch?v=HCNr9YKWH_M",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-      "readingTextZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+      "readingText": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+      "readingTextZh": "Meta AI负责人就使用污言秽语和称人类“愚蠢”一事道歉。#BBC新闻",
       "sentences": [
         {
-          "en": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-          "zh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+          "en": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+          "zh": "Meta AI负责人就使用污言秽语和称人类“愚蠢”一事道歉。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Cubans",
+          "word": "Meta",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Havana",
+          "word": "boss",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
+          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "share",
+          "word": "apologises",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "mixed",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-          "exZh": "哈瓦那的古巴人对美国的空袭持不同看法。#古巴 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Jo3VxZcPNXE",
-      "title": "Our reporters in Cuba tell us what it's really like there | BBC News",
-      "titleZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-29",
-      "minutes": 5,
-      "summary": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility.\n \nThe two countries have long had a difficult history. But what is life like in Cuba, how have sanctions crippled the community - and what could the future hold?\n\nIn this video...\n\n00:00 Introduction\n00:44 Who is in charge?\n02:10 What is life like inside Cuba?\n03:00 Is there press freedom in Cuba?\n03:53 Cuban sanctions\n05:23 Reaction to strikes in Cuba\n07:39 How does the expat community's reaction differ?\n09:50 What do the strikes mean for the future of Cuba?\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Jo3VxZcPNXE",
-      "articleUrl": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility.\n\nThe two countries have long had a difficult history.\n\nBut what is life like in Cuba, how have sanctions crippled the community - and what could the future hold?\n\nIn this video...",
-      "readingTextZh": "美国于周一上午袭击了一个古巴基地，声称该基地是“攻击无人机”设施。\n\n两国长期以来有着一段艰难的历史。\n\n但是，古巴的生活是什么样的？制裁是如何削弱社区的？未来又会怎样？\n\n在这个视频中",
-      "sentences": [
-        {
-          "en": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility.",
-          "zh": "美国于周一上午袭击了一个古巴基地，声称该基地是“攻击无人机”设施。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The two countries have long had a difficult history.",
-          "zh": "两国长期以来有着一段艰难的历史。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "But what is life like in Cuba, how have sanctions crippled the community - and what could the future hold?",
-          "zh": "但是，古巴的生活是什么样的？制裁是如何削弱社区的？未来又会怎样？",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "In this video...",
-          "zh": "在这个视频中",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "reporters",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
-          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Cuba",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
-          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "tell",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
-          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "it's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Our reporters in Cuba tell us what it's really like there | BBC News",
-          "exZh": "我们的记者从古巴发回报道，讲述那里的真实情况 | BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-UIrJAxh9l0A",
-      "title": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-      "titleZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-29",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=UIrJAxh9l0A",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/UIrJAxh9l0A",
-      "articleUrl": "https://www.youtube.com/watch?v=UIrJAxh9l0A",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-      "readingTextZh": "熔岩喷泉从夏威夷基拉韦厄火山喷涌而出。#火山 #夏威夷 #BBC新闻",
-      "sentences": [
-        {
-          "en": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-          "zh": "熔岩喷泉从夏威夷基拉韦厄火山喷涌而出。#火山 #夏威夷 #BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Fountain",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "lava",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "pours",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Hawaii",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-          "exZh": "熔岩喷泉从夏威夷基拉韦厄火山喷出。#火山 #夏威夷 #BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-JjQrgOQ0UsA",
-      "title": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
-      "titleZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-29",
-      "minutes": 5,
-      "summary": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win. \n \nThis is how seven minutes of 'calculated violence' changed the lives of everyone that was there.\n \nYou can watch more episodes of the Big Cases on BBC iPlayer. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#LiverpoolParade #LiverpoolFC #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=JjQrgOQ0UsA",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/JjQrgOQ0UsA",
-      "articleUrl": "https://www.youtube.com/watch?v=JjQrgOQ0UsA",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win.\n\nThis is how seven minutes of 'calculated violence' changed the lives of everyone that was there.\n\nYou can watch more episodes of the Big Cases on BBC iPlayer.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "保罗·多伊尔（Paul Doyle）驾车冲入庆祝利物浦足球俱乐部夺得英超冠军的人群，造成130多人受伤。\n\n这就是“有预谋的暴力”的七分钟如何改变了在场每个人的生活。\n\n您可以在BBC iPlayer上观看更多《大案纪实》的剧集。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win.",
-          "zh": "保罗·多伊尔（Paul Doyle）驾车冲入庆祝利物浦足球俱乐部夺得英超冠军的人群，造成130多人受伤。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "This is how seven minutes of 'calculated violence' changed the lives of everyone that was there.",
-          "zh": "这就是“有预谋的暴力”的七分钟如何改变了在场每个人的生活。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "You can watch more episodes of the Big Cases on BBC iPlayer.",
-          "zh": "您可以在BBC iPlayer上观看更多《大案纪实》的剧集。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Liverpool's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
-          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "biggest",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
-          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "celebration",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
-          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "turn",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How did Liverpool's biggest celebration turn into a nightmare? | BBC News",
-          "exZh": "利物浦的最大庆祝活动是如何变成一场噩梦的？| BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Z_x_KZl4pec",
-      "title": "Trump says he will ‘never apologize’ for using force to defend the US",
-      "titleZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-30",
-      "minutes": 5,
-      "summary": "President Donald Trump addressed the recent US strikes on Cuba during a roundtable at the Shield of the Americas group in Florida, comparing them to President John F. Kennedy's ill-fated Bay of Pigs attack on Cuba in 1961.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Z_x_KZl4pec",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Z_x_KZl4pec",
-      "articleUrl": "https://www.youtube.com/watch?v=Z_x_KZl4pec",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Donald Trump addressed the recent US strikes on Cuba during a roundtable at the Shield of the Americas group in Florida, comparing them to President John F.\n\nKennedy's ill-fated Bay of Pigs attack on Cuba in 1961.",
-      "readingTextZh": "唐纳德·特朗普总统在佛罗里达州“美洲之盾”组织的圆桌会议上谈到了美国最近对古巴的打击行动，并将这些行动与约翰·F·肯尼迪总统\n\n肯尼迪1961年对古巴发动的“猪湾”入侵行动以失败告终。",
-      "sentences": [
-        {
-          "en": "President Donald Trump addressed the recent US strikes on Cuba during a roundtable at the Shield of the Americas group in Florida, comparing them to President John F.",
-          "zh": "唐纳德·特朗普总统在佛罗里达州“美洲之盾”组织的圆桌会议上谈到了美国最近对古巴的打击行动，并将这些行动与约翰·F·肯尼迪总统",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Kennedy's ill-fated Bay of Pigs attack on Cuba in 1961.",
-          "zh": "肯尼迪1961年对古巴发动的“猪湾”入侵行动以失败告终。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Trump",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
-          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "never",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
-          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "apologize",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
-          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -401,8 +62,8 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump says he will ‘never apologize’ for using force to defend the US",
-          "exZh": "特朗普表示，他“绝不会”为使用武力捍卫美国而道歉。",
+          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -418,50 +79,278 @@
       ]
     },
     {
-      "id": "video-15uLX8fxyfY",
-      "title": "Live: Trump hosts Shield of the Americas leaders",
-      "titleZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
+      "id": "video-6Wjsspf4D8U",
+      "title": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+      "titleZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
       "level": "B1",
       "category": "WORLD",
-      "source": "CNN · Official Video",
+      "source": "BBC News · Official Video",
       "date": "2026-12-30",
       "minutes": 5,
-      "summary": "President Trump hosts leaders of the Shield of the Americas at a summit meeting in Palm Beach, Florida. The meeting comes the day after the US strikes on Havana, Cuba on Monday.\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Americas #News",
+      "summary": "Watch the original report from the publisher's official news video channel.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=15uLX8fxyfY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/15uLX8fxyfY",
-      "articleUrl": "https://www.youtube.com/watch?v=15uLX8fxyfY",
+      "videoUrl": "https://www.youtube.com/watch?v=6Wjsspf4D8U",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/6Wjsspf4D8U",
+      "articleUrl": "https://www.youtube.com/watch?v=6Wjsspf4D8U",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Trump hosts leaders of the Shield of the Americas at a summit meeting in Palm Beach, Florida.\n\nThe meeting comes the day after the US strikes on Havana, Cuba on Monday.\n\nWatch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-      "readingTextZh": "特朗普总统在佛罗里达州棕榈滩举行峰会，接待美洲盾牌组织的领导人。\n\n此次会议是在美国周一袭击古巴哈瓦那的次日举行的。\n\n通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+      "readingText": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+      "readingTextZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
       "sentences": [
         {
-          "en": "President Trump hosts leaders of the Shield of the Americas at a summit meeting in Palm Beach, Florida.",
-          "zh": "特朗普总统在佛罗里达州棕榈滩举行峰会，接待美洲盾牌组织的领导人。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "The meeting comes the day after the US strikes on Havana, Cuba on Monday.",
-          "zh": "此次会议是在美国周一袭击古巴哈瓦那的次日举行的。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Watch 24/7 live news with CNN Headlines: \n\nStream more on CNN with an All Access subscription:",
-          "zh": "通过 CNN Headlines 全天候观看直播新闻： \n\n订阅全方位访问权限，在 CNN 上观看更多内容：",
+          "en": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+          "zh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Live",
+          "word": "fighter",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts Shield of the Americas leaders",
-          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
+          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "jets",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "catch",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "fire",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-7debvk8ATxM",
+      "title": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+      "titleZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-30",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=7debvk8ATxM",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/7debvk8ATxM",
+      "articleUrl": "https://www.youtube.com/watch?v=7debvk8ATxM",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+      "readingTextZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+          "zh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Boss",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Gucci",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "owner",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "apologises",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
+          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-Ee1IBHy2lCA",
+      "title": "Houseboat floats to Boston airport during storm. #BBCNews",
+      "titleZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-30",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=Ee1IBHy2lCA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ee1IBHy2lCA",
+      "articleUrl": "https://www.youtube.com/watch?v=Ee1IBHy2lCA",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Houseboat floats to Boston airport during storm. #BBCNews",
+      "readingTextZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Houseboat floats to Boston airport during storm. #BBCNews",
+          "zh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Houseboat",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
+          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "floats",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
+          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Boston",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
+          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "airport",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
+          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-6_Ms41laHkQ",
+      "title": "2026: The year Trump’s fake image frenzy intensified",
+      "titleZh": "2026 年：特朗普虚假图像热潮加剧的一年",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-31",
+      "minutes": 5,
+      "summary": "If 2026 was the year of AI, there’s perhaps nobody whose slop shoveling had a wider reach than President Donald Trump. Throughout the year, Trump flooded his Truth Social account with AI-generated videos and fake images, bringing some real-world consequences. CNN’s Aleena Fayaz explains.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=6_Ms41laHkQ",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/6_Ms41laHkQ",
+      "articleUrl": "https://www.youtube.com/watch?v=6_Ms41laHkQ",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "If 2026 was the year of AI, there’s perhaps nobody whose slop shoveling had a wider reach than President Donald Trump.\n\nThroughout the year, Trump flooded his Truth Social account with AI-generated videos and fake images, bringing some real-world consequences.\n\nCNN’s Aleena Fayaz explains.",
+      "readingTextZh": "如果说2026年是人工智能元年，那么或许没有人比唐纳德·特朗普总统更广泛地“铲屎”了。\n\n在过去的一年里，特朗普在其Truth Social账户上大量发布由人工智能生成的视频和虚假图片，这带来了一些现实世界的后果。\n\nCNN的Aleena Fayaz为您解读。",
+      "sentences": [
+        {
+          "en": "If 2026 was the year of AI, there’s perhaps nobody whose slop shoveling had a wider reach than President Donald Trump.",
+          "zh": "如果说2026年是人工智能元年，那么或许没有人比唐纳德·特朗普总统更广泛地“铲屎”了。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Throughout the year, Trump flooded his Truth Social account with AI-generated videos and fake images, bringing some real-world consequences.",
+          "zh": "在过去的一年里，特朗普在其Truth Social账户上大量发布由人工智能生成的视频和虚假图片，这带来了一些现实世界的后果。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Aleena Fayaz explains.",
+          "zh": "CNN的Aleena Fayaz为您解读。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "year",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "2026: The year Trump’s fake image frenzy intensified",
+          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
@@ -469,107 +358,26 @@
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts Shield of the Americas leaders",
-          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
+          "ex": "2026: The year Trump’s fake image frenzy intensified",
+          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "hosts",
+          "word": "fake",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts Shield of the Americas leaders",
-          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
+          "ex": "2026: The year Trump’s fake image frenzy intensified",
+          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Shield",
+          "word": "image",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Live: Trump hosts Shield of the Americas leaders",
-          "exZh": "直播：特朗普主持美洲盾牌峰会领导人会议",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-5EDGSATmKTw",
-      "title": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
-      "titleZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2026-12-30",
-      "minutes": 5,
-      "summary": "Tattoo artists Lynx Higgins and Darcie Brock are giving free Fiona tattoos to zookeepers at the Cincinnati Zoo as they grieve the loss of the hippopotamus. Fiona, the widely loved and internationally famous hippo died in November at age 9 after ingesting a knit hat that accidentally landed in her habitat.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=5EDGSATmKTw",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/5EDGSATmKTw",
-      "articleUrl": "https://www.youtube.com/watch?v=5EDGSATmKTw",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Tattoo artists Lynx Higgins and Darcie Brock are giving free Fiona tattoos to zookeepers at the Cincinnati Zoo as they grieve the loss of the hippopotamus.\n\nFiona, the widely loved and internationally famous hippo died in November at age 9 after ingesting a knit hat that accidentally landed in her habitat.",
-      "readingTextZh": "纹身师Lynx Higgins和Darcie Brock正在为辛辛那提动物园的饲养员免费纹Fiona的纹身，因为他们正为失去这只河马而悲痛不已。\n\n备受喜爱、享誉国际的河马菲奥娜（Fiona）于11月去世，享年9岁，死因是误食了掉进其栖息地的针织帽。",
-      "sentences": [
-        {
-          "en": "Tattoo artists Lynx Higgins and Darcie Brock are giving free Fiona tattoos to zookeepers at the Cincinnati Zoo as they grieve the loss of the hippopotamus.",
-          "zh": "纹身师Lynx Higgins和Darcie Brock正在为辛辛那提动物园的饲养员免费纹Fiona的纹身，因为他们正为失去这只河马而悲痛不已。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Fiona, the widely loved and internationally famous hippo died in November at age 9 after ingesting a knit hat that accidentally landed in her habitat.",
-          "zh": "备受喜爱、享誉国际的河马菲奥娜（Fiona）于11月去世，享年9岁，死因是误食了掉进其栖息地的针织帽。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Artists",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
-          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "help",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
-          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Cincinnati",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
-          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "staff",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Artists help Cincinnati Zoo staff mourn Fiona through free tattoos",
-          "exZh": "艺术家通过免费纹身帮助辛辛那提动物园的工作人员悼念Fiona",
+          "ex": "2026: The year Trump’s fake image frenzy intensified",
+          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -585,77 +393,234 @@
       ]
     },
     {
-      "id": "video-vMEvU5_uvmY",
-      "title": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
-      "titleZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+      "id": "video-crLhmfvM8J4",
+      "title": "Rose Parade postponed for first time in 137-year history",
+      "titleZh": "玫瑰花车游行在137年历史上首次延期",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "minutes": 5,
-      "summary": "President Trump posted an image on Truth Social Tuesday afternoon suggesting that the strikes on Cuba could help the economy similar to his actions in Venezuela and Iran.\n\nCNN’s Alayna Treene has the latest on the reactions within the Trump administration on the strikes. Later, Ana Navarro and Kate Bedingfield react to Trump’s post that the strikes on Cuba could be good for the economy.\n\n0:00 Trump did not have ‘red-hot letter’ of imminent Cuba threat\n0:55 Trump suggests strikes can help the economy\n2:00 What we’re hearing from the Trump admin on the strikes\n4:07 Ana Navarro reacts to the strikes\n6:01 Can the strikes actually help the economy?\n7:33 Trump’s unpopular moves after the midterms\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #cuba",
+      "summary": "Pasadena’s annual New Year’s Day Rose Parade has been postponed for the first time in its 137-year history due to powerful winter storms drenching Southern California, organizers said Wednesday. CNN’s Elex Michaelson reports.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=vMEvU5_uvmY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/vMEvU5_uvmY",
-      "articleUrl": "https://www.youtube.com/watch?v=vMEvU5_uvmY",
+      "videoUrl": "https://www.youtube.com/watch?v=crLhmfvM8J4",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/crLhmfvM8J4",
+      "articleUrl": "https://www.youtube.com/watch?v=crLhmfvM8J4",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Trump posted an image on Truth Social Tuesday afternoon suggesting that the strikes on Cuba could help the economy similar to his actions in Venezuela and Iran.\n\nCNN’s Alayna Treene has the latest on the reactions within the Trump administration on the strikes.\n\nLater, Ana Navarro and Kate Bedingfield react to Trump’s post that the strikes on Cuba could be good for the economy.",
-      "readingTextZh": "特朗普总统周二下午在Truth Social上发布了一张图片，暗示对古巴的打击可能有助于经济发展，类似于他在委内瑞拉和伊朗的行动。\n\nCNN的Alayna Treene带来了有关特朗普政府对此次空袭的反应的最新消息。\n\n随后，Ana Navarro和Kate Bedingfield对特朗普的帖子做出回应，该帖子称对古巴的打击可能对经济有利。",
+      "readingText": "Pasadena’s annual New Year’s Day Rose Parade has been postponed for the first time in its 137-year history due to powerful winter storms drenching Southern California, organizers said Wednesday.\n\nCNN’s Elex Michaelson reports.",
+      "readingTextZh": "主办方周三表示，由于强烈的冬季风暴席卷南加州，帕萨迪纳一年一度的元旦玫瑰游行在其137年的历史中首次被推迟。\n\nCNN的Elex Michaelson报道。",
       "sentences": [
         {
-          "en": "President Trump posted an image on Truth Social Tuesday afternoon suggesting that the strikes on Cuba could help the economy similar to his actions in Venezuela and Iran.",
-          "zh": "特朗普总统周二下午在Truth Social上发布了一张图片，暗示对古巴的打击可能有助于经济发展，类似于他在委内瑞拉和伊朗的行动。",
+          "en": "Pasadena’s annual New Year’s Day Rose Parade has been postponed for the first time in its 137-year history due to powerful winter storms drenching Southern California, organizers said Wednesday.",
+          "zh": "主办方周三表示，由于强烈的冬季风暴席卷南加州，帕萨迪纳一年一度的元旦玫瑰游行在其137年的历史中首次被推迟。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Alayna Treene has the latest on the reactions within the Trump administration on the strikes.",
-          "zh": "CNN的Alayna Treene带来了有关特朗普政府对此次空袭的反应的最新消息。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Later, Ana Navarro and Kate Bedingfield react to Trump’s post that the strikes on Cuba could be good for the economy.",
-          "zh": "随后，Ana Navarro和Kate Bedingfield对特朗普的帖子做出回应，该帖子称对古巴的打击可能对经济有利。",
+          "en": "CNN’s Elex Michaelson reports.",
+          "zh": "CNN的Elex Michaelson报道。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Trump",
+          "word": "Rose",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
-          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "ex": "Rose Parade postponed for first time in 137-year history",
+          "exZh": "玫瑰花车游行在137年历史上首次延期",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Cuba",
+          "word": "Parade",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
-          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "ex": "Rose Parade postponed for first time in 137-year history",
+          "exZh": "玫瑰花车游行在137年历史上首次延期",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "strikes",
+          "word": "postponed",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
-          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "ex": "Rose Parade postponed for first time in 137-year history",
+          "exZh": "玫瑰花车游行在137年历史上首次延期",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "bring",
+          "word": "first",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
-          "exZh": "特朗普：古巴罢工可能为投资者带来“机会”",
+          "ex": "Rose Parade postponed for first time in 137-year history",
+          "exZh": "玫瑰花车游行在137年历史上首次延期",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-k4HQcW-B384",
+      "title": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
+      "titleZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+      "level": "B2",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-31",
+      "minutes": 5,
+      "summary": "President Trump had a high level meeting with top cabinet and national security officials to discuss his next steps in the war with Iran. This meeting comes just two days after Trump used the US military to strike another country, Cuba.\n\nTrump is facing mounting criticism from voices on the right that are normally friendly towards him and the administration on the Cuba strikes.\n\n0:00 Trump convenes meeting to discuss next steps on Iran\n0:42 Conservative voices criticize the operation in Cuba\n2:13 Alayna Treene with new details from the meeting\n3:59 This senator sent a letter to Trump demanding answers on Cuba\n5:24 Can the new Democratic majority do anything to stop Trump?\n7:32 Does Hickenlooper expect a response to his letter?\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #trump #iran #cuba",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=k4HQcW-B384",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/k4HQcW-B384",
+      "articleUrl": "https://www.youtube.com/watch?v=k4HQcW-B384",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "President Trump had a high level meeting with top cabinet and national security officials to discuss his next steps in the war with Iran.\n\nThis meeting comes just two days after Trump used the US military to strike another country, Cuba.\n\nTrump is facing mounting criticism from voices on the right that are normally friendly towards him and the administration on the Cuba strikes.",
+      "readingTextZh": "特朗普总统与内阁高层和国家安全官员举行了高规格会议，讨论他与伊朗交战的下一步行动。\n\n这次会议是在特朗普动用美国军队袭击另一个国家——古巴——仅两天后举行的。\n\n特朗普正面临着来自右翼人士的日益严厉的批评，这些人士通常对他和政府在古巴问题上的打击行动持友好态度。",
+      "sentences": [
+        {
+          "en": "President Trump had a high level meeting with top cabinet and national security officials to discuss his next steps in the war with Iran.",
+          "zh": "特朗普总统与内阁高层和国家安全官员举行了高规格会议，讨论他与伊朗交战的下一步行动。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "This meeting comes just two days after Trump used the US military to strike another country, Cuba.",
+          "zh": "这次会议是在特朗普动用美国军队袭击另一个国家——古巴——仅两天后举行的。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Trump is facing mounting criticism from voices on the right that are normally friendly towards him and the administration on the Cuba strikes.",
+          "zh": "特朗普正面临着来自右翼人士的日益严厉的批评，这些人士通常对他和政府在古巴问题上的打击行动持友好态度。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Sorry",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
+          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Newsmax",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
+          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "host",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
+          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "slams",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
+          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-d0JKAtc5LWs",
+      "title": "Cuban president says US attack left ‘psychological scars’ on citizens",
+      "titleZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "CNN · Official Video",
+      "date": "2026-12-31",
+      "minutes": 5,
+      "summary": "Cuban President Miguel Diaz-Canel said Wednesday that the US attack earlier this week had taken a psychological toll on citizens living near the site of the strike.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=d0JKAtc5LWs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/d0JKAtc5LWs",
+      "articleUrl": "https://www.youtube.com/watch?v=d0JKAtc5LWs",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Cuban President Miguel Diaz-Canel said Wednesday that the US attack earlier this week had taken a psychological toll on citizens living near the site of the strike.",
+      "readingTextZh": "古巴总统米格尔·迪亚斯-卡内尔周三表示，本周早些时候的美国袭击对居住在袭击地点附近的公民造成了心理创伤。",
+      "sentences": [
+        {
+          "en": "Cuban President Miguel Diaz-Canel said Wednesday that the US attack earlier this week had taken a psychological toll on citizens living near the site of the strike.",
+          "zh": "古巴总统米格尔·迪亚斯-卡内尔周三表示，本周早些时候的美国袭击对居住在袭击地点附近的公民造成了心理创伤。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Cuban",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
+          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "president",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
+          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "attack",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
+          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "left",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
+          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
