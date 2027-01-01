@@ -1,69 +1,307 @@
 {
-  "updated_at": "2026-12-31T02:38:53.402289+00:00",
+  "updated_at": "2027-01-01T02:43:16.182511+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-HCNr9YKWH_M",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-      "titleZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
+      "id": "video-CwNl5wu32fs",
+      "title": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
+      "titleZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2027-01-01",
+      "minutes": 5,
+      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=CwNl5wu32fs",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/CwNl5wu32fs",
+      "articleUrl": "https://www.youtube.com/watch?v=CwNl5wu32fs",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Happy",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
+          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Year",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
+          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Watch",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
+          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "London's",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
+          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-zaBYQWhoE4w",
+      "title": "How is 2027 being welcomed around the world? | BBC News",
+      "titleZh": "世界各地如何迎接2027年？| BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-31",
+      "minutes": 5,
+      "summary": "Large parts of Asia, including India and Pakistan, are welcoming 2027. \n \nIt's after Sydney held its famous fireworks display.  \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#2027 #NewYear #BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=zaBYQWhoE4w",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/zaBYQWhoE4w",
+      "articleUrl": "https://www.youtube.com/watch?v=zaBYQWhoE4w",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Large parts of Asia, including India and Pakistan, are welcoming 2027.\n\nIt's after Sydney held its famous fireworks display.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "包括印度和巴基斯坦在内的大部分亚洲地区正在喜迎2027年。\n\n这是在悉尼举办著名的烟花表演之后。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "Large parts of Asia, including India and Pakistan, are welcoming 2027.",
+          "zh": "包括印度和巴基斯坦在内的大部分亚洲地区正在喜迎2027年。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "It's after Sydney held its famous fireworks display.",
+          "zh": "这是在悉尼举办著名的烟花表演之后。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "welcomed",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How is 2027 being welcomed around the world? | BBC News",
+          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "around",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How is 2027 being welcomed around the world? | BBC News",
+          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "world",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How is 2027 being welcomed around the world? | BBC News",
+          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "News",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "How is 2027 being welcomed around the world? | BBC News",
+          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-ThjraH79bJo",
+      "title": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+      "titleZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2026-12-31",
+      "minutes": 5,
+      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=ThjraH79bJo",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ThjraH79bJo",
+      "articleUrl": "https://www.youtube.com/watch?v=ThjraH79bJo",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+      "readingTextZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+      "sentences": [
+        {
+          "en": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+          "zh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Hong",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Kong",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "enters",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "huge",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
+          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-jmhVCcnwSjA",
+      "title": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
+      "titleZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
       "date": "2026-12-31",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=HCNr9YKWH_M",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/HCNr9YKWH_M",
-      "articleUrl": "https://www.youtube.com/watch?v=HCNr9YKWH_M",
+      "videoUrl": "https://www.youtube.com/watch?v=jmhVCcnwSjA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/jmhVCcnwSjA",
+      "articleUrl": "https://www.youtube.com/watch?v=jmhVCcnwSjA",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-      "readingTextZh": "Meta AI负责人就使用污言秽语和称人类“愚蠢”一事道歉。#BBC新闻",
+      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-          "zh": "Meta AI负责人就使用污言秽语和称人类“愚蠢”一事道歉。#BBC新闻",
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Meta",
+          "word": "goodbye",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
+          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
+          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "boss",
+          "word": "some",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
+          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
+          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "apologises",
+          "word": "names",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
+          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
+          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "using",
+          "word": "music",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
-          "exZh": "Meta AI负责人就使用污言秽语并称人类“愚蠢”一事道歉。#BBC新闻",
+          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
+          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -79,305 +317,67 @@
       ]
     },
     {
-      "id": "video-6Wjsspf4D8U",
-      "title": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-      "titleZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-30",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=6Wjsspf4D8U",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/6Wjsspf4D8U",
-      "articleUrl": "https://www.youtube.com/watch?v=6Wjsspf4D8U",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-      "readingTextZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-      "sentences": [
-        {
-          "en": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-          "zh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "fighter",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "jets",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "catch",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "fire",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-          "exZh": "两架战斗机在亚利桑那州机场相撞后起火。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-7debvk8ATxM",
-      "title": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-      "titleZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-      "level": "B2",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-30",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=7debvk8ATxM",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/7debvk8ATxM",
-      "articleUrl": "https://www.youtube.com/watch?v=7debvk8ATxM",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-      "readingTextZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-      "sentences": [
-        {
-          "en": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-          "zh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Boss",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Gucci",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "owner",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "apologises",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-          "exZh": "古驰所有者的老板在说他们像挤奶一样“榨取”大额消费者的钱后道歉。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-Ee1IBHy2lCA",
-      "title": "Houseboat floats to Boston airport during storm. #BBCNews",
-      "titleZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-30",
-      "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=Ee1IBHy2lCA",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/Ee1IBHy2lCA",
-      "articleUrl": "https://www.youtube.com/watch?v=Ee1IBHy2lCA",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Houseboat floats to Boston airport during storm. #BBCNews",
-      "readingTextZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-      "sentences": [
-        {
-          "en": "Houseboat floats to Boston airport during storm. #BBCNews",
-          "zh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Houseboat",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
-          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "floats",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
-          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Boston",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
-          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "airport",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Houseboat floats to Boston airport during storm. #BBCNews",
-          "exZh": "在暴风雨中，一艘船屋漂到了波士顿机场。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-6_Ms41laHkQ",
-      "title": "2026: The year Trump’s fake image frenzy intensified",
-      "titleZh": "2026 年：特朗普虚假图像热潮加剧的一年",
+      "id": "video-X7u4qMAOnO8",
+      "title": "Anderson & Andy kick off NYE party with news of Andy's engagement",
+      "titleZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "minutes": 5,
-      "summary": "If 2026 was the year of AI, there’s perhaps nobody whose slop shoveling had a wider reach than President Donald Trump. Throughout the year, Trump flooded his Truth Social account with AI-generated videos and fake images, bringing some real-world consequences. CNN’s Aleena Fayaz explains.",
+      "summary": "CNN's Anderson Cooper and Bravo host Andy Cohen start their New Year's Eve broadcast with their first shot of the night and Andy's engagement news.\n\n0:00 Anderson & Andy kick off the celebration with their first shot of the night \n2:43 Andy dishes details on his recent engagement \n5:10 Anderson tells a story about helping to save a woman's life during his vacation \n\n▶️ Watch CNN New Year’s Eve Live with Anderson Cooper & Andy Cohen: https://cnn.it/4pW4szJ\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#NewYear #TimesSquare #News",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=6_Ms41laHkQ",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/6_Ms41laHkQ",
-      "articleUrl": "https://www.youtube.com/watch?v=6_Ms41laHkQ",
+      "videoUrl": "https://www.youtube.com/watch?v=X7u4qMAOnO8",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/X7u4qMAOnO8",
+      "articleUrl": "https://www.youtube.com/watch?v=X7u4qMAOnO8",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "If 2026 was the year of AI, there’s perhaps nobody whose slop shoveling had a wider reach than President Donald Trump.\n\nThroughout the year, Trump flooded his Truth Social account with AI-generated videos and fake images, bringing some real-world consequences.\n\nCNN’s Aleena Fayaz explains.",
-      "readingTextZh": "如果说2026年是人工智能元年，那么或许没有人比唐纳德·特朗普总统更广泛地“铲屎”了。\n\n在过去的一年里，特朗普在其Truth Social账户上大量发布由人工智能生成的视频和虚假图片，这带来了一些现实世界的后果。\n\nCNN的Aleena Fayaz为您解读。",
+      "readingText": "CNN's Anderson Cooper and Bravo host Andy Cohen start their New Year's Eve broadcast with their first shot of the night and Andy's engagement news.",
+      "readingTextZh": "CNN的安德森·库珀和Bravo的主持人安迪·科恩以当晚的第一杯酒和安迪的订婚消息开启了他们的跨年夜直播。",
       "sentences": [
         {
-          "en": "If 2026 was the year of AI, there’s perhaps nobody whose slop shoveling had a wider reach than President Donald Trump.",
-          "zh": "如果说2026年是人工智能元年，那么或许没有人比唐纳德·特朗普总统更广泛地“铲屎”了。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Throughout the year, Trump flooded his Truth Social account with AI-generated videos and fake images, bringing some real-world consequences.",
-          "zh": "在过去的一年里，特朗普在其Truth Social账户上大量发布由人工智能生成的视频和虚假图片，这带来了一些现实世界的后果。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "CNN’s Aleena Fayaz explains.",
-          "zh": "CNN的Aleena Fayaz为您解读。",
+          "en": "CNN's Anderson Cooper and Bravo host Andy Cohen start their New Year's Eve broadcast with their first shot of the night and Andy's engagement news.",
+          "zh": "CNN的安德森·库珀和Bravo的主持人安迪·科恩以当晚的第一杯酒和安迪的订婚消息开启了他们的跨年夜直播。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "year",
+          "word": "Anderson",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "2026: The year Trump’s fake image frenzy intensified",
-          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
+          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
+          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Trump",
+          "word": "Andy",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "2026: The year Trump’s fake image frenzy intensified",
-          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
+          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
+          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "fake",
+          "word": "kick",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "2026: The year Trump’s fake image frenzy intensified",
-          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
+          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
+          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "image",
+          "word": "party",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "2026: The year Trump’s fake image frenzy intensified",
-          "exZh": "2026 年：特朗普虚假图像热潮加剧的一年",
+          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
+          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -393,72 +393,72 @@
       ]
     },
     {
-      "id": "video-crLhmfvM8J4",
-      "title": "Rose Parade postponed for first time in 137-year history",
-      "titleZh": "玫瑰花车游行在137年历史上首次延期",
-      "level": "B1",
+      "id": "video-UUagM5KJ2uY",
+      "title": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
+      "titleZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
+      "level": "C1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "minutes": 5,
-      "summary": "Pasadena’s annual New Year’s Day Rose Parade has been postponed for the first time in its 137-year history due to powerful winter storms drenching Southern California, organizers said Wednesday. CNN’s Elex Michaelson reports.",
+      "summary": "Just hours after announcing his engagement, Andy Cohen tells Anderson Cooper about his first date with Kevin Sobieski and how his kids feel about his new fiancé.\n\nWatch “New Year’s Eve Live with Anderson Cooper and Andy Cohen,” streaming now with an All Access subscription: https://cnn.it/4g4R5dC",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=crLhmfvM8J4",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/crLhmfvM8J4",
-      "articleUrl": "https://www.youtube.com/watch?v=crLhmfvM8J4",
+      "videoUrl": "https://www.youtube.com/watch?v=UUagM5KJ2uY",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/UUagM5KJ2uY",
+      "articleUrl": "https://www.youtube.com/watch?v=UUagM5KJ2uY",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Pasadena’s annual New Year’s Day Rose Parade has been postponed for the first time in its 137-year history due to powerful winter storms drenching Southern California, organizers said Wednesday.\n\nCNN’s Elex Michaelson reports.",
-      "readingTextZh": "主办方周三表示，由于强烈的冬季风暴席卷南加州，帕萨迪纳一年一度的元旦玫瑰游行在其137年的历史中首次被推迟。\n\nCNN的Elex Michaelson报道。",
+      "readingText": "Just hours after announcing his engagement, Andy Cohen tells Anderson Cooper about his first date with Kevin Sobieski and how his kids feel about his new fiancé.\n\nWatch “New Year’s Eve Live with Anderson Cooper and Andy Cohen,” streaming now with an All Access subscription:",
+      "readingTextZh": "在宣布订婚的几个小时后，Andy Cohen向Anderson Cooper讲述了他与Kevin Sobieski的第一次约会，以及他的孩子们对新未婚夫的看法。\n\n观看“Anderson Cooper和Andy Cohen的新年前夜直播”，现在通过全方位通行证订阅即可观看：",
       "sentences": [
         {
-          "en": "Pasadena’s annual New Year’s Day Rose Parade has been postponed for the first time in its 137-year history due to powerful winter storms drenching Southern California, organizers said Wednesday.",
-          "zh": "主办方周三表示，由于强烈的冬季风暴席卷南加州，帕萨迪纳一年一度的元旦玫瑰游行在其137年的历史中首次被推迟。",
+          "en": "Just hours after announcing his engagement, Andy Cohen tells Anderson Cooper about his first date with Kevin Sobieski and how his kids feel about his new fiancé.",
+          "zh": "在宣布订婚的几个小时后，Andy Cohen向Anderson Cooper讲述了他与Kevin Sobieski的第一次约会，以及他的孩子们对新未婚夫的看法。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "CNN’s Elex Michaelson reports.",
-          "zh": "CNN的Elex Michaelson报道。",
+          "en": "Watch “New Year’s Eve Live with Anderson Cooper and Andy Cohen,” streaming now with an All Access subscription:",
+          "zh": "观看“Anderson Cooper和Andy Cohen的新年前夜直播”，现在通过全方位通行证订阅即可观看：",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Rose",
+          "word": "Andy",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rose Parade postponed for first time in 137-year history",
-          "exZh": "玫瑰花车游行在137年历史上首次延期",
+          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
+          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Parade",
+          "word": "Cohen",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rose Parade postponed for first time in 137-year history",
-          "exZh": "玫瑰花车游行在137年历史上首次延期",
+          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
+          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "postponed",
+          "word": "tells",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rose Parade postponed for first time in 137-year history",
-          "exZh": "玫瑰花车游行在137年历史上首次延期",
+          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
+          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "first",
+          "word": "Anderson",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Rose Parade postponed for first time in 137-year history",
-          "exZh": "玫瑰花车游行在137年历史上首次延期",
+          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
+          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -474,77 +474,54 @@
       ]
     },
     {
-      "id": "video-k4HQcW-B384",
-      "title": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
-      "titleZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
-      "level": "B2",
+      "id": "video-5mtEXg811ro",
+      "title": "London welcomes 2027",
+      "titleZh": "伦敦喜迎2027年",
+      "level": "A1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "minutes": 5,
-      "summary": "President Trump had a high level meeting with top cabinet and national security officials to discuss his next steps in the war with Iran. This meeting comes just two days after Trump used the US military to strike another country, Cuba.\n\nTrump is facing mounting criticism from voices on the right that are normally friendly towards him and the administration on the Cuba strikes.\n\n0:00 Trump convenes meeting to discuss next steps on Iran\n0:42 Conservative voices criticize the operation in Cuba\n2:13 Alayna Treene with new details from the meeting\n3:59 This senator sent a letter to Trump demanding answers on Cuba\n5:24 Can the new Democratic majority do anything to stop Trump?\n7:32 Does Hickenlooper expect a response to his letter?\n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#News #trump #iran #cuba",
+      "summary": "London welcomed the new year with a fireworks show near Big Ben and the London Eye.\n\nJoin us for New Year's Eve Live with Anderson Cooper and Andy Cohen, streaming with an All Access subscription: cnn.com/allaccess",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=k4HQcW-B384",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/k4HQcW-B384",
-      "articleUrl": "https://www.youtube.com/watch?v=k4HQcW-B384",
+      "videoUrl": "https://www.youtube.com/watch?v=5mtEXg811ro",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/5mtEXg811ro",
+      "articleUrl": "https://www.youtube.com/watch?v=5mtEXg811ro",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "President Trump had a high level meeting with top cabinet and national security officials to discuss his next steps in the war with Iran.\n\nThis meeting comes just two days after Trump used the US military to strike another country, Cuba.\n\nTrump is facing mounting criticism from voices on the right that are normally friendly towards him and the administration on the Cuba strikes.",
-      "readingTextZh": "特朗普总统与内阁高层和国家安全官员举行了高规格会议，讨论他与伊朗交战的下一步行动。\n\n这次会议是在特朗普动用美国军队袭击另一个国家——古巴——仅两天后举行的。\n\n特朗普正面临着来自右翼人士的日益严厉的批评，这些人士通常对他和政府在古巴问题上的打击行动持友好态度。",
+      "readingText": "London welcomed the new year with a fireworks show near Big Ben and the London Eye.\n\nJoin us for New Year's Eve Live with Anderson Cooper and Andy Cohen, streaming with an All Access subscription: cnn.com/allaccess",
+      "readingTextZh": "伦敦在大本钟和伦敦眼附近举办烟花秀，迎接新年的到来。\n\n订阅全方位通行证，即可观看安德森·库珀和安迪·科恩主持的《新年夜直播》：cnn.com/allaccess",
       "sentences": [
         {
-          "en": "President Trump had a high level meeting with top cabinet and national security officials to discuss his next steps in the war with Iran.",
-          "zh": "特朗普总统与内阁高层和国家安全官员举行了高规格会议，讨论他与伊朗交战的下一步行动。",
+          "en": "London welcomed the new year with a fireworks show near Big Ben and the London Eye.",
+          "zh": "伦敦在大本钟和伦敦眼附近举办烟花秀，迎接新年的到来。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
-          "en": "This meeting comes just two days after Trump used the US military to strike another country, Cuba.",
-          "zh": "这次会议是在特朗普动用美国军队袭击另一个国家——古巴——仅两天后举行的。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Trump is facing mounting criticism from voices on the right that are normally friendly towards him and the administration on the Cuba strikes.",
-          "zh": "特朗普正面临着来自右翼人士的日益严厉的批评，这些人士通常对他和政府在古巴问题上的打击行动持友好态度。",
+          "en": "Join us for New Year's Eve Live with Anderson Cooper and Andy Cohen, streaming with an All Access subscription: cnn.com/allaccess",
+          "zh": "订阅全方位通行证，即可观看安德森·库珀和安迪·科恩主持的《新年夜直播》：cnn.com/allaccess",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Sorry",
+          "word": "London",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
-          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+          "ex": "London welcomes 2027",
+          "exZh": "伦敦喜迎2027年",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Newsmax",
+          "word": "welcomes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
-          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "host",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
-          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "slams",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
-          "exZh": "“抱歉，我不信这一套”：Newsmax主持人抨击特朗普的古巴打击行动",
+          "ex": "London welcomes 2027",
+          "exZh": "伦敦喜迎2027年",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -560,67 +537,49 @@
       ]
     },
     {
-      "id": "video-d0JKAtc5LWs",
-      "title": "Cuban president says US attack left ‘psychological scars’ on citizens",
-      "titleZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
-      "level": "B1",
+      "id": "video-QaEmYHpwuqc",
+      "title": "Paris rings in 2027",
+      "titleZh": "2027 年巴黎奥运会",
+      "level": "A1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "minutes": 5,
-      "summary": "Cuban President Miguel Diaz-Canel said Wednesday that the US attack earlier this week had taken a psychological toll on citizens living near the site of the strike.",
+      "summary": "Watch Paris ring in the New Year with a spectacular fireworks show.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=d0JKAtc5LWs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/d0JKAtc5LWs",
-      "articleUrl": "https://www.youtube.com/watch?v=d0JKAtc5LWs",
+      "videoUrl": "https://www.youtube.com/watch?v=QaEmYHpwuqc",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/QaEmYHpwuqc",
+      "articleUrl": "https://www.youtube.com/watch?v=QaEmYHpwuqc",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Cuban President Miguel Diaz-Canel said Wednesday that the US attack earlier this week had taken a psychological toll on citizens living near the site of the strike.",
-      "readingTextZh": "古巴总统米格尔·迪亚斯-卡内尔周三表示，本周早些时候的美国袭击对居住在袭击地点附近的公民造成了心理创伤。",
+      "readingText": "Watch Paris ring in the New Year with a spectacular fireworks show.",
+      "readingTextZh": "观看巴黎以壮观的烟花秀喜迎新年。",
       "sentences": [
         {
-          "en": "Cuban President Miguel Diaz-Canel said Wednesday that the US attack earlier this week had taken a psychological toll on citizens living near the site of the strike.",
-          "zh": "古巴总统米格尔·迪亚斯-卡内尔周三表示，本周早些时候的美国袭击对居住在袭击地点附近的公民造成了心理创伤。",
+          "en": "Watch Paris ring in the New Year with a spectacular fireworks show.",
+          "zh": "观看巴黎以壮观的烟花秀喜迎新年。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Cuban",
+          "word": "Paris",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
-          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
+          "ex": "Paris rings in 2027",
+          "exZh": "2027 年巴黎奥运会",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "president",
+          "word": "rings",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
-          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "attack",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
-          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "left",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Cuban president says US attack left ‘psychological scars’ on citizens",
-          "exZh": "古巴总统表示，美国的袭击给古巴公民留下了“心理创伤”",
+          "ex": "Paris rings in 2027",
+          "exZh": "2027 年巴黎奥运会",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
