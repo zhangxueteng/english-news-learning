@@ -1,112 +1,31 @@
 {
-  "updated_at": "2027-01-01T02:43:16.182511+00:00",
+  "updated_at": "2027-01-02T02:41:51.882180+00:00",
   "mode": "official-video-rss",
   "articles": [
     {
-      "id": "video-CwNl5wu32fs",
-      "title": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
-      "titleZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
+      "id": "video-zrwMJOMx7Ss",
+      "title": "US and Israel launch strikes on Iran | BBC News",
+      "titleZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
       "date": "2027-01-01",
       "minutes": 5,
-      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Follow the latest developments with this breaking news, live from the BBC Newsroom. \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=CwNl5wu32fs",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/CwNl5wu32fs",
-      "articleUrl": "https://www.youtube.com/watch?v=CwNl5wu32fs",
+      "videoUrl": "https://www.youtube.com/watch?v=zrwMJOMx7Ss",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/zrwMJOMx7Ss",
+      "articleUrl": "https://www.youtube.com/watch?v=zrwMJOMx7Ss",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "readingText": "Follow the latest developments with this breaking news, live from the BBC Newsroom.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "请关注这条突发新闻的最新进展，BBC新闻中心现场直播。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Happy",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
-          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Year",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
-          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "Watch",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
-          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "London's",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Happy New Year! Watch London's fireworks live as UK welcomes 2027. #BBCNews",
-          "exZh": "新年快乐！观看伦敦烟花直播，见证英国喜迎2027年。#BBC新闻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-zaBYQWhoE4w",
-      "title": "How is 2027 being welcomed around the world? | BBC News",
-      "titleZh": "世界各地如何迎接2027年？| BBC新闻",
-      "level": "B1",
-      "category": "WORLD",
-      "source": "BBC News · Official Video",
-      "date": "2026-12-31",
-      "minutes": 5,
-      "summary": "Large parts of Asia, including India and Pakistan, are welcoming 2027. \n \nIt's after Sydney held its famous fireworks display.  \n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#2027 #NewYear #BBCNews",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=zaBYQWhoE4w",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/zaBYQWhoE4w",
-      "articleUrl": "https://www.youtube.com/watch?v=zaBYQWhoE4w",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Large parts of Asia, including India and Pakistan, are welcoming 2027.\n\nIt's after Sydney held its famous fireworks display.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "包括印度和巴基斯坦在内的大部分亚洲地区正在喜迎2027年。\n\n这是在悉尼举办著名的烟花表演之后。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
-      "sentences": [
-        {
-          "en": "Large parts of Asia, including India and Pakistan, are welcoming 2027.",
-          "zh": "包括印度和巴基斯坦在内的大部分亚洲地区正在喜迎2027年。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "It's after Sydney held its famous fireworks display.",
-          "zh": "这是在悉尼举办著名的烟花表演之后。",
+          "en": "Follow the latest developments with this breaking news, live from the BBC Newsroom.",
+          "zh": "请关注这条突发新闻的最新进展，BBC新闻中心现场直播。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         },
         {
@@ -117,39 +36,39 @@
       ],
       "vocab": [
         {
-          "word": "welcomed",
+          "word": "Israel",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How is 2027 being welcomed around the world? | BBC News",
-          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "around",
+          "word": "launch",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How is 2027 being welcomed around the world? | BBC News",
-          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "world",
+          "word": "strikes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How is 2027 being welcomed around the world? | BBC News",
-          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "News",
+          "word": "Iran",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "How is 2027 being welcomed around the world? | BBC News",
-          "exZh": "世界各地如何迎接2027年？| BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -165,67 +84,97 @@
       ]
     },
     {
-      "id": "video-ThjraH79bJo",
-      "title": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-      "titleZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+      "id": "video-udgug5qRCf0",
+      "title": "US and Israel launch strikes on Iran | BBC News",
+      "titleZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
       "level": "B1",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "minutes": 5,
-      "summary": "Watch the original report from the publisher's official news video channel.",
+      "summary": "The US and Israel have launched a series of military strikes across Iran.\n \nIranian state media is reporting that explosions have been heard across the country, including in Tehran.\n \nPresident Donald Trump says the US launched \"missile, aerial and drone\" attacks. The Israel Defense Forces (IDF) says the strikes targeted \"military commanders, missile launch sites and aerial defence systems in central and western Iran\".\n \nIranian Supreme Leader Mojtaba Khamenei was among those targeted in the strikes, a senior US military official and an intelligence official have told the BBC's US partner CBS News. Khamenei's status and whereabouts remain unclear.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=ThjraH79bJo",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/ThjraH79bJo",
-      "articleUrl": "https://www.youtube.com/watch?v=ThjraH79bJo",
+      "videoUrl": "https://www.youtube.com/watch?v=udgug5qRCf0",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/udgug5qRCf0",
+      "articleUrl": "https://www.youtube.com/watch?v=udgug5qRCf0",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-      "readingTextZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+      "readingText": "The US and Israel have launched a series of military strikes across Iran.\n\nIranian state media is reporting that explosions have been heard across the country, including in Tehran.\n\nPresident Donald Trump says the US launched \"missile, aerial and drone\" attacks.\n\nThe Israel Defense Forces (IDF) says the strikes targeted \"military commanders, missile launch sites and aerial defence systems in central and western Iran\".\n\nIranian Supreme Leader Mojtaba Khamenei was among those targeted in the strikes, a senior US military official and an intelligence official have told the BBC's US partner CBS News.\n\nKhamenei's status and whereabouts remain unclear.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "美国和以色列对伊朗发动了一系列军事打击。\n\n伊朗官方媒体报道称，该国各地（包括德黑兰）都听到了爆炸声。\n\n美国总统唐纳德·特朗普表示，美国发动了“导弹、空中和无人机”袭击。\n\n以色列国防军（IDF）表示，空袭的目标是“伊朗中部和西部的军事指挥官、导弹发射场和防空系统”。\n\n美国一位高级军官和一位情报官员告诉英国广播公司的美国合作伙伴CBS新闻，伊朗最高领袖穆吉塔巴·哈梅内伊是空袭的目标之一。\n\n哈梅内伊的状况和下落仍不清楚。\n\n如需了解最新消息，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
-          "en": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-          "zh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "en": "The US and Israel have launched a series of military strikes across Iran.",
+          "zh": "美国和以色列对伊朗发动了一系列军事打击。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Iranian state media is reporting that explosions have been heard across the country, including in Tehran.",
+          "zh": "伊朗官方媒体报道称，该国各地（包括德黑兰）都听到了爆炸声。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "President Donald Trump says the US launched \"missile, aerial and drone\" attacks.",
+          "zh": "美国总统唐纳德·特朗普表示，美国发动了“导弹、空中和无人机”袭击。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "The Israel Defense Forces (IDF) says the strikes targeted \"military commanders, missile launch sites and aerial defence systems in central and western Iran\".",
+          "zh": "以色列国防军（IDF）表示，空袭的目标是“伊朗中部和西部的军事指挥官、导弹发射场和防空系统”。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Iranian Supreme Leader Mojtaba Khamenei was among those targeted in the strikes, a senior US military official and an intelligence official have told the BBC's US partner CBS News.",
+          "zh": "美国一位高级军官和一位情报官员告诉英国广播公司的美国合作伙伴CBS新闻，伊朗最高领袖穆吉塔巴·哈梅内伊是空袭的目标之一。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Khamenei's status and whereabouts remain unclear.",
+          "zh": "哈梅内伊的状况和下落仍不清楚。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新消息，请下载BBC News应用程序或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Hong",
+          "word": "Israel",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Kong",
+          "word": "launch",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "enters",
+          "word": "strikes",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "huge",
+          "word": "Iran",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Hong Kong enters 2027 with huge fireworks display. #BBCNews",
-          "exZh": "香港以盛大的烟花表演迎接2027年。#BBC新闻",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -241,67 +190,158 @@
       ]
     },
     {
-      "id": "video-jmhVCcnwSjA",
-      "title": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
-      "titleZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
+      "id": "video-YVREj2pcZnk",
+      "title": "US and Israel launch strikes on Iran | BBC News",
+      "titleZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
+      "level": "B1",
+      "category": "WORLD",
+      "source": "BBC News · Official Video",
+      "date": "2027-01-02",
+      "minutes": 5,
+      "summary": "US President Donald Trump posted on social media confirming that the United States is behind the military action taken against Iran, while \nthe Israeli Defence Forces have confirmed that it has launched renewed attacks on Iran - and targets include military commanders.\n\nIran's top joint military command has started what it called a \"crushing and decisive response\" to the attacks.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=YVREj2pcZnk",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/YVREj2pcZnk",
+      "articleUrl": "https://www.youtube.com/watch?v=YVREj2pcZnk",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "US President Donald Trump posted on social media confirming that the United States is behind the military action taken against Iran, while \nthe Israeli Defence Forces have confirmed that it has launched renewed attacks on Iran - and targets include military commanders.\n\nIran's top joint military command has started what it called a \"crushing and decisive response\" to the attacks.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "美国总统唐纳德·特朗普在社交媒体上发帖确认，美国是针对伊朗采取军事行动的幕后黑手，与此同时， \n以色列国防军已确认再次对伊朗发动袭击，目标包括多名军事指挥官。\n\n伊朗最高联合军事指挥部已开始对这些袭击采取其所谓的“毁灭性和决定性反击”。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+      "sentences": [
+        {
+          "en": "US President Donald Trump posted on social media confirming that the United States is behind the military action taken against Iran, while \nthe Israeli Defence Forces have confirmed that it has launched renewed attacks on Iran - and targets include military commanders.",
+          "zh": "美国总统唐纳德·特朗普在社交媒体上发帖确认，美国是针对伊朗采取军事行动的幕后黑手，与此同时， \n以色列国防军已确认再次对伊朗发动袭击，目标包括多名军事指挥官。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Iran's top joint military command has started what it called a \"crushing and decisive response\" to the attacks.",
+          "zh": "伊朗最高联合军事指挥部已开始对这些袭击采取其所谓的“毁灭性和决定性反击”。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "For the latest news download the BBC News app or visit BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Israel",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "launch",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "strikes",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Iran",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "US and Israel launch strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动袭击 | BBC 新闻",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-ttwGInRNCDA",
+      "title": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News",
+      "titleZh": "美国和以色列对伊朗发动空袭后，以色列全境发布紧急警报 | BBC新闻",
       "level": "B2",
       "category": "WORLD",
       "source": "BBC News · Official Video",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "minutes": 5,
-      "summary": "Subscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
+      "summary": "Sirens sounded across Jerusalem as BBC correspondent Shaimaa Khalil reported live, followed by loud bangs and flashes of light in the night sky.\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#BBCNews",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=jmhVCcnwSjA",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/jmhVCcnwSjA",
-      "articleUrl": "https://www.youtube.com/watch?v=jmhVCcnwSjA",
+      "videoUrl": "https://www.youtube.com/watch?v=ttwGInRNCDA",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/ttwGInRNCDA",
+      "articleUrl": "https://www.youtube.com/watch?v=ttwGInRNCDA",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "For the latest news download the BBC News app or visit BBC.com/news",
-      "readingTextZh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+      "readingText": "Sirens sounded across Jerusalem as BBC correspondent Shaimaa Khalil reported live, followed by loud bangs and flashes of light in the night sky.\n\nFor the latest news download the BBC News app or visit BBC.com/news",
+      "readingTextZh": "在BBC记者沙伊玛·哈利勒（Shaimaa Khalil）的现场报道中，耶路撒冷各地响起警报声，随后夜空中传来巨大的爆炸声和闪光。\n\n如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
       "sentences": [
         {
+          "en": "Sirens sounded across Jerusalem as BBC correspondent Shaimaa Khalil reported live, followed by loud bangs and flashes of light in the night sky.",
+          "zh": "在BBC记者沙伊玛·哈利勒（Shaimaa Khalil）的现场报道中，耶路撒冷各地响起警报声，随后夜空中传来巨大的爆炸声和闪光。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
           "en": "For the latest news download the BBC News app or visit BBC.com/news",
-          "zh": "如需了解最新资讯，请下载BBC News应用或访问BBC.com/news",
+          "zh": "如需了解最新资讯，请下载BBC News应用程序或访问BBC.com/news",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "goodbye",
+          "word": "Emergency",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
-          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
+          "ex": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动空袭后，以色列全境发布紧急警报 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "some",
+          "word": "alerts",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
-          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
+          "ex": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动空袭后，以色列全境发布紧急警报 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "names",
+          "word": "issued",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
-          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
+          "ex": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动空袭后，以色列全境发布紧急警报 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "music",
+          "word": "across",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
-          "exZh": "2026年，我们与音乐、电视和电影界的一些大咖告别。#2026 #BBC新闻",
+          "ex": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News",
+          "exZh": "美国和以色列对伊朗发动空袭后，以色列全境发布紧急警报 | BBC新闻",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -317,67 +357,264 @@
       ]
     },
     {
-      "id": "video-X7u4qMAOnO8",
-      "title": "Anderson & Andy kick off NYE party with news of Andy's engagement",
-      "titleZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
+      "id": "video-FVlowAMA-LU",
+      "title": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say",
+      "titleZh": "据卫生官员称，以色列空袭至少造成19名巴勒斯坦人死亡，这是单日死亡人数最多的一次。",
+      "level": "B2",
+      "category": "HEALTH",
+      "source": "CNN · Official Video",
+      "date": "2027-01-02",
+      "minutes": 5,
+      "summary": "On New Year’s Day, the Israeli military continued its campaign in Gaza with near-daily strikes since Gadi Eisenkot took office. Eisenkot has vowed to end Hamas’ rule in Gaza and implement a US-brokered peace plan. CNN’s Nic Robertson reports.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=FVlowAMA-LU",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/FVlowAMA-LU",
+      "articleUrl": "https://www.youtube.com/watch?v=FVlowAMA-LU",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "On New Year’s Day, the Israeli military continued its campaign in Gaza with near-daily strikes since Gadi Eisenkot took office.\n\nEisenkot has vowed to end Hamas’ rule in Gaza and implement a US-brokered peace plan.\n\nCNN’s Nic Robertson reports.",
+      "readingTextZh": "自加迪·艾森科特（Gadi Eisenkot）上任以来，以色列军队几乎每天都在加沙发动空袭，新年第一天也不例外。\n\n艾森科特誓言要结束哈马斯在加沙的统治，并实施由美国斡旋的和平计划。\n\nCNN的尼克·罗伯逊（Nic Robertson）报道。",
+      "sentences": [
+        {
+          "en": "On New Year’s Day, the Israeli military continued its campaign in Gaza with near-daily strikes since Gadi Eisenkot took office.",
+          "zh": "自加迪·艾森科特（Gadi Eisenkot）上任以来，以色列军队几乎每天都在加沙发动空袭，新年第一天也不例外。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Eisenkot has vowed to end Hamas’ rule in Gaza and implement a US-brokered peace plan.",
+          "zh": "艾森科特誓言要结束哈马斯在加沙的统治，并实施由美国斡旋的和平计划。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN’s Nic Robertson reports.",
+          "zh": "CNN的尼克·罗伯逊（Nic Robertson）报道。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "least",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say",
+          "exZh": "据卫生官员称，以色列空袭至少造成19名巴勒斯坦人死亡，这是单日死亡人数最多的一次。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Palestinians",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say",
+          "exZh": "据卫生官员称，以色列空袭至少造成19名巴勒斯坦人死亡，这是单日死亡人数最多的一次。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "killed",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say",
+          "exZh": "据卫生官员称，以色列空袭至少造成19名巴勒斯坦人死亡，这是单日死亡人数最多的一次。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "Israeli",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say",
+          "exZh": "据卫生官员称，以色列空袭至少造成19名巴勒斯坦人死亡，这是单日死亡人数最多的一次。",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-2SULJmI6YAU",
+      "title": "Severe weather forces historic Rose Bowl postponement",
+      "titleZh": "恶劣天气迫使历史悠久的玫瑰碗赛延期",
+      "level": "A2",
+      "category": "SCIENCE",
+      "source": "CNN · Official Video",
+      "date": "2027-01-02",
+      "minutes": 5,
+      "summary": "Heavy rain in Southern California has forced organizers to postpone both the Rose Bowl game and the annual parade for the first time in history. CNN's Elex Michaelson reports.",
+      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
+      "art": "▶",
+      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
+      "videoUrl": "https://www.youtube.com/watch?v=2SULJmI6YAU",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/2SULJmI6YAU",
+      "articleUrl": "https://www.youtube.com/watch?v=2SULJmI6YAU",
+      "demo": false,
+      "sourceNote": "Official publisher video · original English audio",
+      "readingText": "Heavy rain in Southern California has forced organizers to postpone both the Rose Bowl game and the annual parade for the first time in history.\n\nCNN's Elex Michaelson reports.",
+      "readingTextZh": "南加州暴雨迫使主办方有史以来首次推迟玫瑰碗比赛和年度游行。\n\nCNN的Elex Michaelson报道。",
+      "sentences": [
+        {
+          "en": "Heavy rain in Southern California has forced organizers to postpone both the Rose Bowl game and the annual parade for the first time in history.",
+          "zh": "南加州暴雨迫使主办方有史以来首次推迟玫瑰碗比赛和年度游行。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN's Elex Michaelson reports.",
+          "zh": "CNN的Elex Michaelson报道。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Severe",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Severe weather forces historic Rose Bowl postponement",
+          "exZh": "恶劣天气迫使历史悠久的玫瑰碗赛延期",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "weather",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Severe weather forces historic Rose Bowl postponement",
+          "exZh": "恶劣天气迫使历史悠久的玫瑰碗赛延期",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "forces",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Severe weather forces historic Rose Bowl postponement",
+          "exZh": "恶劣天气迫使历史悠久的玫瑰碗赛延期",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        },
+        {
+          "word": "historic",
+          "pos": "headline vocabulary",
+          "ipa": "",
+          "zh": "请结合原声视频标题与语境理解该词。",
+          "ex": "Severe weather forces historic Rose Bowl postponement",
+          "exZh": "恶劣天气迫使历史悠久的玫瑰碗赛延期",
+          "tip": "听原声时留意这个词的重音、发音和上下文。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "听力训练建议",
+          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
+        },
+        {
+          "title": "难度说明",
+          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
+        }
+      ]
+    },
+    {
+      "id": "video-HnjTPZRb344",
+      "title": "Iran retaliates in Israel. Retired colonel reacts to major escalation",
+      "titleZh": "伊朗对以色列进行报复。退役上校对局势严重升级作出回应",
       "level": "B1",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "minutes": 5,
-      "summary": "CNN's Anderson Cooper and Bravo host Andy Cohen start their New Year's Eve broadcast with their first shot of the night and Andy's engagement news.\n\n0:00 Anderson & Andy kick off the celebration with their first shot of the night \n2:43 Andy dishes details on his recent engagement \n5:10 Anderson tells a story about helping to save a woman's life during his vacation \n\n▶️ Watch CNN New Year’s Eve Live with Anderson Cooper & Andy Cohen: https://cnn.it/4pW4szJ\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#NewYear #TimesSquare #News",
+      "summary": "Air raid sirens are sounding in Tel Aviv, Israel, as the country is preparing to intercept incoming missiles from Iran. \n\nWhat appear to be interceptors are seen shooting across the skyline, CNN’s International Diplomatic Editor Nic Robertson, who is in Tel Aviv, described. \n\nIranian state broadcaster IRIB reported that Iran had launched missile strikes against American and Israeli targets in the region. Israel also said it identified incoming missiles. \n\nUS B1 bombers carrying large payloads, including the so-called “Mother of all Bombs,” or MOAB, targeted Iranian sites on Friday night as part of the ongoing joint operations with Israel, according to a US official. \n\nCNN's Jake Tapper discusses the renewed strikes in Iran and Israel with CNN military analyst and retired US Air Force colonel Cedric Leighton. Nic Robertson reports from Tel Aviv on a \"very intensive Iranian barrage.\" Also, CNN global affairs analyst Brett McGurk, CNN global affairs analyst Karim Sadjadpour and CNN Jerusalem correspondent Jeremy Diamond unpack the renewed fighting.\n\n0:00 Military expert reacts to Iran's retaliation strikes on Tel Aviv, Israel \n4:00 CNN's Nic Robertson reports from a bomb shelter in Tel Aviv \n7:15 Retired colonel explains the usage of the \"Mother of all Bombs\" \n10:25 Was the primary goal of renewed strikes to take out Iranian leadership? \n15:00 CNN global affairs analyst says supreme leader's death would be \"hugely significant\" \n\nWatch 24/7 live news with CNN Headlines: https://bit.ly/4eIvlTr\n\nStream more on CNN with an All Access subscription: https://cnn.it/4AZMu54\n\n#Trump #Iran #News",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=X7u4qMAOnO8",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/X7u4qMAOnO8",
-      "articleUrl": "https://www.youtube.com/watch?v=X7u4qMAOnO8",
+      "videoUrl": "https://www.youtube.com/watch?v=HnjTPZRb344",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/HnjTPZRb344",
+      "articleUrl": "https://www.youtube.com/watch?v=HnjTPZRb344",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "CNN's Anderson Cooper and Bravo host Andy Cohen start their New Year's Eve broadcast with their first shot of the night and Andy's engagement news.",
-      "readingTextZh": "CNN的安德森·库珀和Bravo的主持人安迪·科恩以当晚的第一杯酒和安迪的订婚消息开启了他们的跨年夜直播。",
+      "readingText": "Air raid sirens are sounding in Tel Aviv, Israel, as the country is preparing to intercept incoming missiles from Iran.\n\nWhat appear to be interceptors are seen shooting across the skyline, CNN’s International Diplomatic Editor Nic Robertson, who is in Tel Aviv, described.\n\nIranian state broadcaster IRIB reported that Iran had launched missile strikes against American and Israeli targets in the region.\n\nIsrael also said it identified incoming missiles.\n\nUS B1 bombers carrying large payloads, including the so-called “Mother of all Bombs,” or MOAB, targeted Iranian sites on Friday night as part of the ongoing joint operations with Israel, according to a US official.\n\nCNN's Jake Tapper discusses the renewed strikes in Iran and Israel with CNN military analyst and retired US Air Force colonel Cedric Leighton.\n\nNic Robertson reports from Tel Aviv on a \"very intensive Iranian barrage.\" Also, CNN global affairs analyst Brett McGurk, CNN global affairs analyst Karim Sadjadpour and CNN Jerusalem correspondent Jeremy Diamond unpack the renewed fighting.",
+      "readingTextZh": "以色列特拉维夫响起空袭警报，该国正准备拦截来自伊朗的来袭导弹。\n\nCNN国际外交编辑尼克·罗伯逊（Nic Robertson）在特拉维夫报道称，可以看到疑似拦截导弹的物体在天际线上划过。\n\n伊朗国家广播电视台（IRIB）报道称，伊朗对该地区的美国和以色列目标发动了导弹袭击。\n\n以色列还表示，他们识别出了来袭导弹。\n\n据一位美国官员透露，周五晚间，美国B-1轰炸机携带大量载荷，包括所谓的“炸弹之母”（MOAB），对伊朗目标实施打击，这是与以色列正在进行的联合行动的一部分。\n\nCNN的杰克·塔珀与CNN军事分析师、美国空军退役上校塞德里克·莱顿讨论了伊朗和以色列之间新一轮的打击行动。\n\n尼克·罗伯逊（Nic Robertson）从特拉维夫报道“伊朗的密集炮火”。此外，CNN全球事务分析师布雷特·麦格克、CNN全球事务分析师卡里姆·萨贾德普尔和CNN耶路撒冷记者杰里米·戴蒙德对新一轮的战斗进行了剖析。",
       "sentences": [
         {
-          "en": "CNN's Anderson Cooper and Bravo host Andy Cohen start their New Year's Eve broadcast with their first shot of the night and Andy's engagement news.",
-          "zh": "CNN的安德森·库珀和Bravo的主持人安迪·科恩以当晚的第一杯酒和安迪的订婚消息开启了他们的跨年夜直播。",
+          "en": "Air raid sirens are sounding in Tel Aviv, Israel, as the country is preparing to intercept incoming missiles from Iran.",
+          "zh": "以色列特拉维夫响起空袭警报，该国正准备拦截来自伊朗的来袭导弹。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "What appear to be interceptors are seen shooting across the skyline, CNN’s International Diplomatic Editor Nic Robertson, who is in Tel Aviv, described.",
+          "zh": "CNN国际外交编辑尼克·罗伯逊（Nic Robertson）在特拉维夫报道称，可以看到疑似拦截导弹的物体在天际线上划过。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Iranian state broadcaster IRIB reported that Iran had launched missile strikes against American and Israeli targets in the region.",
+          "zh": "伊朗国家广播电视台（IRIB）报道称，伊朗对该地区的美国和以色列目标发动了导弹袭击。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Israel also said it identified incoming missiles.",
+          "zh": "以色列还表示，他们识别出了来袭导弹。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "US B1 bombers carrying large payloads, including the so-called “Mother of all Bombs,” or MOAB, targeted Iranian sites on Friday night as part of the ongoing joint operations with Israel, according to a US official.",
+          "zh": "据一位美国官员透露，周五晚间，美国B-1轰炸机携带大量载荷，包括所谓的“炸弹之母”（MOAB），对伊朗目标实施打击，这是与以色列正在进行的联合行动的一部分。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "CNN's Jake Tapper discusses the renewed strikes in Iran and Israel with CNN military analyst and retired US Air Force colonel Cedric Leighton.",
+          "zh": "CNN的杰克·塔珀与CNN军事分析师、美国空军退役上校塞德里克·莱顿讨论了伊朗和以色列之间新一轮的打击行动。",
+          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
+        },
+        {
+          "en": "Nic Robertson reports from Tel Aviv on a \"very intensive Iranian barrage.\" Also, CNN global affairs analyst Brett McGurk, CNN global affairs analyst Karim Sadjadpour and CNN Jerusalem correspondent Jeremy Diamond unpack the renewed fighting.",
+          "zh": "尼克·罗伯逊（Nic Robertson）从特拉维夫报道“伊朗的密集炮火”。此外，CNN全球事务分析师布雷特·麦格克、CNN全球事务分析师卡里姆·萨贾德普尔和CNN耶路撒冷记者杰里米·戴蒙德对新一轮的战斗进行了剖析。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Anderson",
+          "word": "Iran",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
-          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
+          "ex": "Iran retaliates in Israel. Retired colonel reacts to major escalation",
+          "exZh": "伊朗对以色列进行报复。退役上校对局势严重升级作出回应",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Andy",
+          "word": "retaliates",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
-          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
+          "ex": "Iran retaliates in Israel. Retired colonel reacts to major escalation",
+          "exZh": "伊朗对以色列进行报复。退役上校对局势严重升级作出回应",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "kick",
+          "word": "Israel",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
-          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
+          "ex": "Iran retaliates in Israel. Retired colonel reacts to major escalation",
+          "exZh": "伊朗对以色列进行报复。退役上校对局势严重升级作出回应",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "party",
+          "word": "Retired",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Anderson & Andy kick off NYE party with news of Andy's engagement",
-          "exZh": "Anderson和Andy以Andy订婚的消息拉开跨年派对的序幕",
+          "ex": "Iran retaliates in Israel. Retired colonel reacts to major escalation",
+          "exZh": "伊朗对以色列进行报复。退役上校对局势严重升级作出回应",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
@@ -393,193 +630,67 @@
       ]
     },
     {
-      "id": "video-UUagM5KJ2uY",
-      "title": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
-      "titleZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
-      "level": "C1",
+      "id": "video-luguqYOjHOU",
+      "title": "Box truck explosion rattles Manhattan",
+      "titleZh": "厢式货车爆炸震动曼哈顿",
+      "level": "A2",
       "category": "WORLD",
       "source": "CNN · Official Video",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "minutes": 5,
-      "summary": "Just hours after announcing his engagement, Andy Cohen tells Anderson Cooper about his first date with Kevin Sobieski and how his kids feel about his new fiancé.\n\nWatch “New Year’s Eve Live with Anderson Cooper and Andy Cohen,” streaming now with an All Access subscription: https://cnn.it/4g4R5dC",
+      "summary": "Eight people were injured with two in critical condition after a man accidentally set off an explosion in a box truck on Manhattan’s Lower East Side, officials said.",
       "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
       "art": "▶",
       "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=UUagM5KJ2uY",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/UUagM5KJ2uY",
-      "articleUrl": "https://www.youtube.com/watch?v=UUagM5KJ2uY",
+      "videoUrl": "https://www.youtube.com/watch?v=luguqYOjHOU",
+      "videoEmbed": "https://www.youtube-nocookie.com/embed/luguqYOjHOU",
+      "articleUrl": "https://www.youtube.com/watch?v=luguqYOjHOU",
       "demo": false,
       "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Just hours after announcing his engagement, Andy Cohen tells Anderson Cooper about his first date with Kevin Sobieski and how his kids feel about his new fiancé.\n\nWatch “New Year’s Eve Live with Anderson Cooper and Andy Cohen,” streaming now with an All Access subscription:",
-      "readingTextZh": "在宣布订婚的几个小时后，Andy Cohen向Anderson Cooper讲述了他与Kevin Sobieski的第一次约会，以及他的孩子们对新未婚夫的看法。\n\n观看“Anderson Cooper和Andy Cohen的新年前夜直播”，现在通过全方位通行证订阅即可观看：",
+      "readingText": "Eight people were injured with two in critical condition after a man accidentally set off an explosion in a box truck on Manhattan’s Lower East Side, officials said.",
+      "readingTextZh": "官员表示，一名男子在曼哈顿下东区的厢式货车上意外引发爆炸，造成八人受伤，其中两人伤势危重。",
       "sentences": [
         {
-          "en": "Just hours after announcing his engagement, Andy Cohen tells Anderson Cooper about his first date with Kevin Sobieski and how his kids feel about his new fiancé.",
-          "zh": "在宣布订婚的几个小时后，Andy Cohen向Anderson Cooper讲述了他与Kevin Sobieski的第一次约会，以及他的孩子们对新未婚夫的看法。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Watch “New Year’s Eve Live with Anderson Cooper and Andy Cohen,” streaming now with an All Access subscription:",
-          "zh": "观看“Anderson Cooper和Andy Cohen的新年前夜直播”，现在通过全方位通行证订阅即可观看：",
+          "en": "Eight people were injured with two in critical condition after a man accidentally set off an explosion in a box truck on Manhattan’s Lower East Side, officials said.",
+          "zh": "官员表示，一名男子在曼哈顿下东区的厢式货车上意外引发爆炸，造成八人受伤，其中两人伤势危重。",
           "note": "本句来自视频发布方简介，不是视频逐字字幕。"
         }
       ],
       "vocab": [
         {
-          "word": "Andy",
+          "word": "truck",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
-          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
+          "ex": "Box truck explosion rattles Manhattan",
+          "exZh": "厢式货车爆炸震动曼哈顿",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Cohen",
+          "word": "explosion",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
-          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
+          "ex": "Box truck explosion rattles Manhattan",
+          "exZh": "厢式货车爆炸震动曼哈顿",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "tells",
+          "word": "rattles",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
-          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
+          "ex": "Box truck explosion rattles Manhattan",
+          "exZh": "厢式货车爆炸震动曼哈顿",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         },
         {
-          "word": "Anderson",
+          "word": "Manhattan",
           "pos": "headline vocabulary",
           "ipa": "",
           "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
-          "exZh": "Andy Cohen向Anderson Cooper讲述他意识到自己找到了丈夫的那一刻",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-5mtEXg811ro",
-      "title": "London welcomes 2027",
-      "titleZh": "伦敦喜迎2027年",
-      "level": "A1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2027-01-01",
-      "minutes": 5,
-      "summary": "London welcomed the new year with a fireworks show near Big Ben and the London Eye.\n\nJoin us for New Year's Eve Live with Anderson Cooper and Andy Cohen, streaming with an All Access subscription: cnn.com/allaccess",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=5mtEXg811ro",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/5mtEXg811ro",
-      "articleUrl": "https://www.youtube.com/watch?v=5mtEXg811ro",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "London welcomed the new year with a fireworks show near Big Ben and the London Eye.\n\nJoin us for New Year's Eve Live with Anderson Cooper and Andy Cohen, streaming with an All Access subscription: cnn.com/allaccess",
-      "readingTextZh": "伦敦在大本钟和伦敦眼附近举办烟花秀，迎接新年的到来。\n\n订阅全方位通行证，即可观看安德森·库珀和安迪·科恩主持的《新年夜直播》：cnn.com/allaccess",
-      "sentences": [
-        {
-          "en": "London welcomed the new year with a fireworks show near Big Ben and the London Eye.",
-          "zh": "伦敦在大本钟和伦敦眼附近举办烟花秀，迎接新年的到来。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        },
-        {
-          "en": "Join us for New Year's Eve Live with Anderson Cooper and Andy Cohen, streaming with an All Access subscription: cnn.com/allaccess",
-          "zh": "订阅全方位通行证，即可观看安德森·库珀和安迪·科恩主持的《新年夜直播》：cnn.com/allaccess",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "London",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "London welcomes 2027",
-          "exZh": "伦敦喜迎2027年",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "welcomes",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "London welcomes 2027",
-          "exZh": "伦敦喜迎2027年",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "听力训练建议",
-          "body": "第一遍不暂停，抓主旨；第二遍记录人物、地点、数字和关键动词；第三遍结合词汇解析复听。视频本身为媒体原声，学习正文为辅助训练材料。"
-        },
-        {
-          "title": "难度说明",
-          "body": "A1–C1 等级根据标题长度和部分词汇线索估算，仅供学习参考，并非官方 CEFR 评定。"
-        }
-      ]
-    },
-    {
-      "id": "video-QaEmYHpwuqc",
-      "title": "Paris rings in 2027",
-      "titleZh": "2027 年巴黎奥运会",
-      "level": "A1",
-      "category": "WORLD",
-      "source": "CNN · Official Video",
-      "date": "2027-01-01",
-      "minutes": 5,
-      "summary": "Watch Paris ring in the New Year with a spectacular fireworks show.",
-      "summaryZh": "直接播放媒体官方频道发布的新闻视频，保留记者原声、现场声音及原始语速。",
-      "art": "▶",
-      "color": "linear-gradient(135deg,#173c6a,#5a83bd)",
-      "videoUrl": "https://www.youtube.com/watch?v=QaEmYHpwuqc",
-      "videoEmbed": "https://www.youtube-nocookie.com/embed/QaEmYHpwuqc",
-      "articleUrl": "https://www.youtube.com/watch?v=QaEmYHpwuqc",
-      "demo": false,
-      "sourceNote": "Official publisher video · original English audio",
-      "readingText": "Watch Paris ring in the New Year with a spectacular fireworks show.",
-      "readingTextZh": "观看巴黎以壮观的烟花秀喜迎新年。",
-      "sentences": [
-        {
-          "en": "Watch Paris ring in the New Year with a spectacular fireworks show.",
-          "zh": "观看巴黎以壮观的烟花秀喜迎新年。",
-          "note": "本句来自视频发布方简介，不是视频逐字字幕。"
-        }
-      ],
-      "vocab": [
-        {
-          "word": "Paris",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Paris rings in 2027",
-          "exZh": "2027 年巴黎奥运会",
-          "tip": "听原声时留意这个词的重音、发音和上下文。"
-        },
-        {
-          "word": "rings",
-          "pos": "headline vocabulary",
-          "ipa": "",
-          "zh": "请结合原声视频标题与语境理解该词。",
-          "ex": "Paris rings in 2027",
-          "exZh": "2027 年巴黎奥运会",
+          "ex": "Box truck explosion rattles Manhattan",
+          "exZh": "厢式货车爆炸震动曼哈顿",
           "tip": "听原声时留意这个词的重音、发音和上下文。"
         }
       ],
